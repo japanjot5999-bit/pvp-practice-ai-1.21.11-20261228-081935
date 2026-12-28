@@ -1,0 +1,404 @@
+# Platform Catalog
+
+Total: **128 unique entries**.
+
+- `hub` — **Central Hub**; stone theme, square layout, Beginner. Beginner square platform with stone citadel theme.
+- `platform_002` — **Obsidian Rift Square 002**; obsidian theme, square layout, Intermediate. Intermediate square platform with obsidian rift theme.
+- `platform_003` — **Desert Coliseum Square 003**; desert theme, square layout, Advanced. Advanced square platform with desert coliseum theme.
+- `platform_004` — **Frozen Ring Square 004**; ice theme, square layout, Expert. Expert square platform with frozen ring theme.
+- `platform_005` — **Ocean Temple Square 005**; ocean theme, square layout, Beginner. Beginner square platform with ocean temple theme.
+- `platform_006` — **Nether Forge Square 006**; nether theme, square layout, Intermediate. Intermediate square platform with nether forge theme.
+- `platform_007` — **Crimson Arena Square 007**; crimson theme, square layout, Advanced. Advanced square platform with crimson arena theme.
+- `platform_008` — **Warped Arena Square 008**; warped theme, square layout, Expert. Expert square platform with warped arena theme.
+- `platform_009` — **End Citadel Square 009**; end theme, square layout, Beginner. Beginner square platform with end citadel theme.
+- `platform_010` — **Amethyst Vault Square 010**; amethyst theme, square layout, Intermediate. Intermediate square platform with amethyst vault theme.
+- `platform_011` — **Copper Works Square 011**; copper theme, square layout, Advanced. Advanced square platform with copper works theme.
+- `platform_012` — **Overgrown Ruins Square 012**; moss theme, square layout, Expert. Expert square platform with overgrown ruins theme.
+- `platform_013` — **Cherry Garden Square 013**; cherry theme, square layout, Beginner. Beginner square platform with cherry garden theme.
+- `platform_014` — **Deep Dark Pit Square 014**; deepdark theme, square layout, Intermediate. Intermediate square platform with deep dark pit theme.
+- `platform_015` — **Quartz Palace Square 015**; quartz theme, square layout, Advanced. Advanced square platform with quartz palace theme.
+- `platform_016` — **Mud Bastion Square 016**; mud theme, square layout, Expert. Expert square platform with mud bastion theme.
+- `platform_017` — **Stone Citadel Circle 017**; stone theme, circle layout, Beginner. Beginner circle platform with stone citadel theme.
+- `platform_018` — **Obsidian Rift Circle 018**; obsidian theme, circle layout, Intermediate. Intermediate circle platform with obsidian rift theme.
+- `platform_019` — **Desert Coliseum Circle 019**; desert theme, circle layout, Advanced. Advanced circle platform with desert coliseum theme.
+- `platform_020` — **Frozen Ring Circle 020**; ice theme, circle layout, Expert. Expert circle platform with frozen ring theme.
+- `platform_021` — **Ocean Temple Circle 021**; ocean theme, circle layout, Beginner. Beginner circle platform with ocean temple theme.
+- `platform_022` — **Nether Forge Circle 022**; nether theme, circle layout, Intermediate. Intermediate circle platform with nether forge theme.
+- `platform_023` — **Crimson Arena Circle 023**; crimson theme, circle layout, Advanced. Advanced circle platform with crimson arena theme.
+- `platform_024` — **Warped Arena Circle 024**; warped theme, circle layout, Expert. Expert circle platform with warped arena theme.
+- `platform_025` — **End Citadel Circle 025**; end theme, circle layout, Beginner. Beginner circle platform with end citadel theme.
+- `platform_026` — **Amethyst Vault Circle 026**; amethyst theme, circle layout, Intermediate. Intermediate circle platform with amethyst vault theme.
+- `platform_027` — **Copper Works Circle 027**; copper theme, circle layout, Advanced. Advanced circle platform with copper works theme.
+- `platform_028` — **Overgrown Ruins Circle 028**; moss theme, circle layout, Expert. Expert circle platform with overgrown ruins theme.
+- `platform_029` — **Cherry Garden Circle 029**; cherry theme, circle layout, Beginner. Beginner circle platform with cherry garden theme.
+- `platform_030` — **Deep Dark Pit Circle 030**; deepdark theme, circle layout, Intermediate. Intermediate circle platform with deep dark pit theme.
+- `platform_031` — **Quartz Palace Circle 031**; quartz theme, circle layout, Advanced. Advanced circle platform with quartz palace theme.
+- `platform_032` — **Mud Bastion Circle 032**; mud theme, circle layout, Expert. Expert circle platform with mud bastion theme.
+- `platform_033` — **Stone Citadel Ring 033**; stone theme, ring layout, Beginner. Beginner ring platform with stone citadel theme.
+- `platform_034` — **Obsidian Rift Ring 034**; obsidian theme, ring layout, Intermediate. Intermediate ring platform with obsidian rift theme.
+- `platform_035` — **Desert Coliseum Ring 035**; desert theme, ring layout, Advanced. Advanced ring platform with desert coliseum theme.
+- `platform_036` — **Frozen Ring Ring 036**; ice theme, ring layout, Expert. Expert ring platform with frozen ring theme.
+- `platform_037` — **Ocean Temple Ring 037**; ocean theme, ring layout, Beginner. Beginner ring platform with ocean temple theme.
+- `platform_038` — **Nether Forge Ring 038**; nether theme, ring layout, Intermediate. Intermediate ring platform with nether forge theme.
+- `platform_039` — **Crimson Arena Ring 039**; crimson theme, ring layout, Advanced. Advanced ring platform with crimson arena theme.
+- `platform_040` — **Warped Arena Ring 040**; warped theme, ring layout, Expert. Expert ring platform with warped arena theme.
+- `platform_041` — **End Citadel Ring 041**; end theme, ring layout, Beginner. Beginner ring platform with end citadel theme.
+- `platform_042` — **Amethyst Vault Ring 042**; amethyst theme, ring layout, Intermediate. Intermediate ring platform with amethyst vault theme.
+- `platform_043` — **Copper Works Ring 043**; copper theme, ring layout, Advanced. Advanced ring platform with copper works theme.
+- `platform_044` — **Overgrown Ruins Ring 044**; moss theme, ring layout, Expert. Expert ring platform with overgrown ruins theme.
+- `platform_045` — **Cherry Garden Ring 045**; cherry theme, ring layout, Beginner. Beginner ring platform with cherry garden theme.
+- `platform_046` — **Deep Dark Pit Ring 046**; deepdark theme, ring layout, Intermediate. Intermediate ring platform with deep dark pit theme.
+- `platform_047` — **Quartz Palace Ring 047**; quartz theme, ring layout, Advanced. Advanced ring platform with quartz palace theme.
+- `platform_048` — **Mud Bastion Ring 048**; mud theme, ring layout, Expert. Expert ring platform with mud bastion theme.
+- `platform_049` — **Stone Citadel Bridge 049**; stone theme, bridge layout, Beginner. Beginner bridge platform with stone citadel theme.
+- `platform_050` — **Obsidian Rift Bridge 050**; obsidian theme, bridge layout, Intermediate. Intermediate bridge platform with obsidian rift theme.
+- `platform_051` — **Desert Coliseum Bridge 051**; desert theme, bridge layout, Advanced. Advanced bridge platform with desert coliseum theme.
+- `platform_052` — **Frozen Ring Bridge 052**; ice theme, bridge layout, Expert. Expert bridge platform with frozen ring theme.
+- `platform_053` — **Ocean Temple Bridge 053**; ocean theme, bridge layout, Beginner. Beginner bridge platform with ocean temple theme.
+- `platform_054` — **Nether Forge Bridge 054**; nether theme, bridge layout, Intermediate. Intermediate bridge platform with nether forge theme.
+- `platform_055` — **Crimson Arena Bridge 055**; crimson theme, bridge layout, Advanced. Advanced bridge platform with crimson arena theme.
+- `platform_056` — **Warped Arena Bridge 056**; warped theme, bridge layout, Expert. Expert bridge platform with warped arena theme.
+- `platform_057` — **End Citadel Bridge 057**; end theme, bridge layout, Beginner. Beginner bridge platform with end citadel theme.
+- `platform_058` — **Amethyst Vault Bridge 058**; amethyst theme, bridge layout, Intermediate. Intermediate bridge platform with amethyst vault theme.
+- `platform_059` — **Copper Works Bridge 059**; copper theme, bridge layout, Advanced. Advanced bridge platform with copper works theme.
+- `platform_060` — **Overgrown Ruins Bridge 060**; moss theme, bridge layout, Expert. Expert bridge platform with overgrown ruins theme.
+- `platform_061` — **Cherry Garden Bridge 061**; cherry theme, bridge layout, Beginner. Beginner bridge platform with cherry garden theme.
+- `platform_062` — **Deep Dark Pit Bridge 062**; deepdark theme, bridge layout, Intermediate. Intermediate bridge platform with deep dark pit theme.
+- `platform_063` — **Quartz Palace Bridge 063**; quartz theme, bridge layout, Advanced. Advanced bridge platform with quartz palace theme.
+- `platform_064` — **Mud Bastion Bridge 064**; mud theme, bridge layout, Expert. Expert bridge platform with mud bastion theme.
+- `platform_065` — **Stone Citadel Islands 065**; stone theme, islands layout, Beginner. Beginner islands platform with stone citadel theme.
+- `platform_066` — **Obsidian Rift Islands 066**; obsidian theme, islands layout, Intermediate. Intermediate islands platform with obsidian rift theme.
+- `platform_067` — **Desert Coliseum Islands 067**; desert theme, islands layout, Advanced. Advanced islands platform with desert coliseum theme.
+- `platform_068` — **Frozen Ring Islands 068**; ice theme, islands layout, Expert. Expert islands platform with frozen ring theme.
+- `platform_069` — **Ocean Temple Islands 069**; ocean theme, islands layout, Beginner. Beginner islands platform with ocean temple theme.
+- `platform_070` — **Nether Forge Islands 070**; nether theme, islands layout, Intermediate. Intermediate islands platform with nether forge theme.
+- `platform_071` — **Crimson Arena Islands 071**; crimson theme, islands layout, Advanced. Advanced islands platform with crimson arena theme.
+- `platform_072` — **Warped Arena Islands 072**; warped theme, islands layout, Expert. Expert islands platform with warped arena theme.
+- `platform_073` — **End Citadel Islands 073**; end theme, islands layout, Beginner. Beginner islands platform with end citadel theme.
+- `platform_074` — **Amethyst Vault Islands 074**; amethyst theme, islands layout, Intermediate. Intermediate islands platform with amethyst vault theme.
+- `platform_075` — **Copper Works Islands 075**; copper theme, islands layout, Advanced. Advanced islands platform with copper works theme.
+- `platform_076` — **Overgrown Ruins Islands 076**; moss theme, islands layout, Expert. Expert islands platform with overgrown ruins theme.
+- `platform_077` — **Cherry Garden Islands 077**; cherry theme, islands layout, Beginner. Beginner islands platform with cherry garden theme.
+- `platform_078` — **Deep Dark Pit Islands 078**; deepdark theme, islands layout, Intermediate. Intermediate islands platform with deep dark pit theme.
+- `platform_079` — **Quartz Palace Islands 079**; quartz theme, islands layout, Advanced. Advanced islands platform with quartz palace theme.
+- `platform_080` — **Mud Bastion Islands 080**; mud theme, islands layout, Expert. Expert islands platform with mud bastion theme.
+- `platform_081` — **Stone Citadel Pillars 081**; stone theme, pillars layout, Beginner. Beginner pillars platform with stone citadel theme.
+- `platform_082` — **Obsidian Rift Pillars 082**; obsidian theme, pillars layout, Intermediate. Intermediate pillars platform with obsidian rift theme.
+- `platform_083` — **Desert Coliseum Pillars 083**; desert theme, pillars layout, Advanced. Advanced pillars platform with desert coliseum theme.
+- `platform_084` — **Frozen Ring Pillars 084**; ice theme, pillars layout, Expert. Expert pillars platform with frozen ring theme.
+- `platform_085` — **Ocean Temple Pillars 085**; ocean theme, pillars layout, Beginner. Beginner pillars platform with ocean temple theme.
+- `platform_086` — **Nether Forge Pillars 086**; nether theme, pillars layout, Intermediate. Intermediate pillars platform with nether forge theme.
+- `platform_087` — **Crimson Arena Pillars 087**; crimson theme, pillars layout, Advanced. Advanced pillars platform with crimson arena theme.
+- `platform_088` — **Warped Arena Pillars 088**; warped theme, pillars layout, Expert. Expert pillars platform with warped arena theme.
+- `platform_089` — **End Citadel Pillars 089**; end theme, pillars layout, Beginner. Beginner pillars platform with end citadel theme.
+- `platform_090` — **Amethyst Vault Pillars 090**; amethyst theme, pillars layout, Intermediate. Intermediate pillars platform with amethyst vault theme.
+- `platform_091` — **Copper Works Pillars 091**; copper theme, pillars layout, Advanced. Advanced pillars platform with copper works theme.
+- `platform_092` — **Overgrown Ruins Pillars 092**; moss theme, pillars layout, Expert. Expert pillars platform with overgrown ruins theme.
+- `platform_093` — **Cherry Garden Pillars 093**; cherry theme, pillars layout, Beginner. Beginner pillars platform with cherry garden theme.
+- `platform_094` — **Deep Dark Pit Pillars 094**; deepdark theme, pillars layout, Intermediate. Intermediate pillars platform with deep dark pit theme.
+- `platform_095` — **Quartz Palace Pillars 095**; quartz theme, pillars layout, Advanced. Advanced pillars platform with quartz palace theme.
+- `platform_096` — **Mud Bastion Pillars 096**; mud theme, pillars layout, Expert. Expert pillars platform with mud bastion theme.
+- `platform_097` — **Stone Citadel Parkour 097**; stone theme, parkour layout, Beginner. Beginner parkour platform with stone citadel theme.
+- `platform_098` — **Obsidian Rift Parkour 098**; obsidian theme, parkour layout, Intermediate. Intermediate parkour platform with obsidian rift theme.
+- `platform_099` — **Desert Coliseum Parkour 099**; desert theme, parkour layout, Advanced. Advanced parkour platform with desert coliseum theme.
+- `platform_100` — **Frozen Ring Parkour 100**; ice theme, parkour layout, Expert. Expert parkour platform with frozen ring theme.
+- `platform_101` — **Ocean Temple Parkour 101**; ocean theme, parkour layout, Beginner. Beginner parkour platform with ocean temple theme.
+- `platform_102` — **Nether Forge Parkour 102**; nether theme, parkour layout, Intermediate. Intermediate parkour platform with nether forge theme.
+- `platform_103` — **Crimson Arena Parkour 103**; crimson theme, parkour layout, Advanced. Advanced parkour platform with crimson arena theme.
+- `platform_104` — **Warped Arena Parkour 104**; warped theme, parkour layout, Expert. Expert parkour platform with warped arena theme.
+- `platform_105` — **End Citadel Parkour 105**; end theme, parkour layout, Beginner. Beginner parkour platform with end citadel theme.
+- `platform_106` — **Amethyst Vault Parkour 106**; amethyst theme, parkour layout, Intermediate. Intermediate parkour platform with amethyst vault theme.
+- `platform_107` — **Copper Works Parkour 107**; copper theme, parkour layout, Advanced. Advanced parkour platform with copper works theme.
+- `platform_108` — **Overgrown Ruins Parkour 108**; moss theme, parkour layout, Expert. Expert parkour platform with overgrown ruins theme.
+- `platform_109` — **Cherry Garden Parkour 109**; cherry theme, parkour layout, Beginner. Beginner parkour platform with cherry garden theme.
+- `platform_110` — **Deep Dark Pit Parkour 110**; deepdark theme, parkour layout, Intermediate. Intermediate parkour platform with deep dark pit theme.
+- `platform_111` — **Quartz Palace Parkour 111**; quartz theme, parkour layout, Advanced. Advanced parkour platform with quartz palace theme.
+- `platform_112` — **Mud Bastion Parkour 112**; mud theme, parkour layout, Expert. Expert parkour platform with mud bastion theme.
+- `platform_113` — **Stone Citadel Zigzag 113**; stone theme, zigzag layout, Beginner. Beginner zigzag platform with stone citadel theme.
+- `platform_114` — **Obsidian Rift Zigzag 114**; obsidian theme, zigzag layout, Intermediate. Intermediate zigzag platform with obsidian rift theme.
+- `platform_115` — **Desert Coliseum Zigzag 115**; desert theme, zigzag layout, Advanced. Advanced zigzag platform with desert coliseum theme.
+- `platform_116` — **Frozen Ring Zigzag 116**; ice theme, zigzag layout, Expert. Expert zigzag platform with frozen ring theme.
+- `platform_117` — **Ocean Temple Zigzag 117**; ocean theme, zigzag layout, Beginner. Beginner zigzag platform with ocean temple theme.
+- `platform_118` — **Nether Forge Zigzag 118**; nether theme, zigzag layout, Intermediate. Intermediate zigzag platform with nether forge theme.
+- `platform_119` — **Crimson Arena Zigzag 119**; crimson theme, zigzag layout, Advanced. Advanced zigzag platform with crimson arena theme.
+- `platform_120` — **Warped Arena Zigzag 120**; warped theme, zigzag layout, Expert. Expert zigzag platform with warped arena theme.
+- `platform_121` — **End Citadel Zigzag 121**; end theme, zigzag layout, Beginner. Beginner zigzag platform with end citadel theme.
+- `platform_122` — **Amethyst Vault Zigzag 122**; amethyst theme, zigzag layout, Intermediate. Intermediate zigzag platform with amethyst vault theme.
+- `platform_123` — **Copper Works Zigzag 123**; copper theme, zigzag layout, Advanced. Advanced zigzag platform with copper works theme.
+- `platform_124` — **Overgrown Ruins Zigzag 124**; moss theme, zigzag layout, Expert. Expert zigzag platform with overgrown ruins theme.
+- `platform_125` — **Cherry Garden Zigzag 125**; cherry theme, zigzag layout, Beginner. Beginner zigzag platform with cherry garden theme.
+- `platform_126` — **Deep Dark Pit Zigzag 126**; deepdark theme, zigzag layout, Intermediate. Intermediate zigzag platform with deep dark pit theme.
+- `platform_127` — **Quartz Palace Zigzag 127**; quartz theme, zigzag layout, Advanced. Advanced zigzag platform with quartz palace theme.
+- `platform_128` — **Mud Bastion Zigzag 128**; mud theme, zigzag layout, Expert. Expert zigzag platform with mud bastion theme.
+
+# Drill Catalog
+
+Total: **128 unique entries**.
+
+- `combo_starter_001` — **Combo Starter Drill 001** (60s): Complete 3 clean combo repetitions while maintaining movement and spacing.
+- `aim_standard_002` — **Aim Standard Drill 002** (77s): Complete 4 clean aim repetitions while maintaining movement and spacing.
+- `movement_advanced_003` — **Movement Advanced Drill 003** (94s): Complete 5 clean movement repetitions while maintaining movement and spacing.
+- `defense_expert_004` — **Defense Expert Drill 004** (111s): Complete 6 clean defense repetitions while maintaining movement and spacing.
+- `crystal_starter_005` — **Crystal Starter Drill 005** (128s): Complete 7 clean crystal repetitions while maintaining movement and spacing.
+- `sword_standard_006` — **Sword Standard Drill 006** (145s): Complete 8 clean sword repetitions while maintaining movement and spacing.
+- `axe_advanced_007` — **Axe Advanced Drill 007** (162s): Complete 9 clean axe repetitions while maintaining movement and spacing.
+- `mace_expert_008` — **Mace Expert Drill 008** (179s): Complete 10 clean mace repetitions while maintaining movement and spacing.
+- `bow_starter_009` — **Bow Starter Drill 009** (196s): Complete 3 clean bow repetitions while maintaining movement and spacing.
+- `trident_standard_010` — **Trident Standard Drill 010** (213s): Complete 4 clean trident repetitions while maintaining movement and spacing.
+- `shield_advanced_011` — **Shield Advanced Drill 011** (230s): Complete 5 clean shield repetitions while maintaining movement and spacing.
+- `resource_expert_012` — **Resource Expert Drill 012** (247s): Complete 6 clean resource repetitions while maintaining movement and spacing.
+- `clutch_starter_013` — **Clutch Starter Drill 013** (264s): Complete 7 clean clutch repetitions while maintaining movement and spacing.
+- `parkour_standard_014` — **Parkour Standard Drill 014** (281s): Complete 8 clean parkour repetitions while maintaining movement and spacing.
+- `spacing_advanced_015` — **Spacing Advanced Drill 015** (298s): Complete 9 clean spacing repetitions while maintaining movement and spacing.
+- `reaction_expert_016` — **Reaction Expert Drill 016** (74s): Complete 10 clean reaction repetitions while maintaining movement and spacing.
+- `combo_starter_017` — **Combo Starter Drill 017** (91s): Complete 3 clean combo repetitions while maintaining movement and spacing.
+- `aim_standard_018` — **Aim Standard Drill 018** (108s): Complete 4 clean aim repetitions while maintaining movement and spacing.
+- `movement_advanced_019` — **Movement Advanced Drill 019** (125s): Complete 5 clean movement repetitions while maintaining movement and spacing.
+- `defense_expert_020` — **Defense Expert Drill 020** (142s): Complete 6 clean defense repetitions while maintaining movement and spacing.
+- `crystal_starter_021` — **Crystal Starter Drill 021** (159s): Complete 7 clean crystal repetitions while maintaining movement and spacing.
+- `sword_standard_022` — **Sword Standard Drill 022** (176s): Complete 8 clean sword repetitions while maintaining movement and spacing.
+- `axe_advanced_023` — **Axe Advanced Drill 023** (193s): Complete 9 clean axe repetitions while maintaining movement and spacing.
+- `mace_expert_024` — **Mace Expert Drill 024** (210s): Complete 10 clean mace repetitions while maintaining movement and spacing.
+- `bow_starter_025` — **Bow Starter Drill 025** (227s): Complete 3 clean bow repetitions while maintaining movement and spacing.
+- `trident_standard_026` — **Trident Standard Drill 026** (244s): Complete 4 clean trident repetitions while maintaining movement and spacing.
+- `shield_advanced_027` — **Shield Advanced Drill 027** (261s): Complete 5 clean shield repetitions while maintaining movement and spacing.
+- `resource_expert_028` — **Resource Expert Drill 028** (278s): Complete 6 clean resource repetitions while maintaining movement and spacing.
+- `clutch_starter_029` — **Clutch Starter Drill 029** (295s): Complete 7 clean clutch repetitions while maintaining movement and spacing.
+- `parkour_standard_030` — **Parkour Standard Drill 030** (71s): Complete 8 clean parkour repetitions while maintaining movement and spacing.
+- `spacing_advanced_031` — **Spacing Advanced Drill 031** (88s): Complete 9 clean spacing repetitions while maintaining movement and spacing.
+- `reaction_expert_032` — **Reaction Expert Drill 032** (105s): Complete 10 clean reaction repetitions while maintaining movement and spacing.
+- `combo_starter_033` — **Combo Starter Drill 033** (122s): Complete 3 clean combo repetitions while maintaining movement and spacing.
+- `aim_standard_034` — **Aim Standard Drill 034** (139s): Complete 4 clean aim repetitions while maintaining movement and spacing.
+- `movement_advanced_035` — **Movement Advanced Drill 035** (156s): Complete 5 clean movement repetitions while maintaining movement and spacing.
+- `defense_expert_036` — **Defense Expert Drill 036** (173s): Complete 6 clean defense repetitions while maintaining movement and spacing.
+- `crystal_starter_037` — **Crystal Starter Drill 037** (190s): Complete 7 clean crystal repetitions while maintaining movement and spacing.
+- `sword_standard_038` — **Sword Standard Drill 038** (207s): Complete 8 clean sword repetitions while maintaining movement and spacing.
+- `axe_advanced_039` — **Axe Advanced Drill 039** (224s): Complete 9 clean axe repetitions while maintaining movement and spacing.
+- `mace_expert_040` — **Mace Expert Drill 040** (241s): Complete 10 clean mace repetitions while maintaining movement and spacing.
+- `bow_starter_041` — **Bow Starter Drill 041** (258s): Complete 3 clean bow repetitions while maintaining movement and spacing.
+- `trident_standard_042` — **Trident Standard Drill 042** (275s): Complete 4 clean trident repetitions while maintaining movement and spacing.
+- `shield_advanced_043` — **Shield Advanced Drill 043** (292s): Complete 5 clean shield repetitions while maintaining movement and spacing.
+- `resource_expert_044` — **Resource Expert Drill 044** (68s): Complete 6 clean resource repetitions while maintaining movement and spacing.
+- `clutch_starter_045` — **Clutch Starter Drill 045** (85s): Complete 7 clean clutch repetitions while maintaining movement and spacing.
+- `parkour_standard_046` — **Parkour Standard Drill 046** (102s): Complete 8 clean parkour repetitions while maintaining movement and spacing.
+- `spacing_advanced_047` — **Spacing Advanced Drill 047** (119s): Complete 9 clean spacing repetitions while maintaining movement and spacing.
+- `reaction_expert_048` — **Reaction Expert Drill 048** (136s): Complete 10 clean reaction repetitions while maintaining movement and spacing.
+- `combo_starter_049` — **Combo Starter Drill 049** (153s): Complete 3 clean combo repetitions while maintaining movement and spacing.
+- `aim_standard_050` — **Aim Standard Drill 050** (170s): Complete 4 clean aim repetitions while maintaining movement and spacing.
+- `movement_advanced_051` — **Movement Advanced Drill 051** (187s): Complete 5 clean movement repetitions while maintaining movement and spacing.
+- `defense_expert_052` — **Defense Expert Drill 052** (204s): Complete 6 clean defense repetitions while maintaining movement and spacing.
+- `crystal_starter_053` — **Crystal Starter Drill 053** (221s): Complete 7 clean crystal repetitions while maintaining movement and spacing.
+- `sword_standard_054` — **Sword Standard Drill 054** (238s): Complete 8 clean sword repetitions while maintaining movement and spacing.
+- `axe_advanced_055` — **Axe Advanced Drill 055** (255s): Complete 9 clean axe repetitions while maintaining movement and spacing.
+- `mace_expert_056` — **Mace Expert Drill 056** (272s): Complete 10 clean mace repetitions while maintaining movement and spacing.
+- `bow_starter_057` — **Bow Starter Drill 057** (289s): Complete 3 clean bow repetitions while maintaining movement and spacing.
+- `trident_standard_058` — **Trident Standard Drill 058** (65s): Complete 4 clean trident repetitions while maintaining movement and spacing.
+- `shield_advanced_059` — **Shield Advanced Drill 059** (82s): Complete 5 clean shield repetitions while maintaining movement and spacing.
+- `resource_expert_060` — **Resource Expert Drill 060** (99s): Complete 6 clean resource repetitions while maintaining movement and spacing.
+- `clutch_starter_061` — **Clutch Starter Drill 061** (116s): Complete 7 clean clutch repetitions while maintaining movement and spacing.
+- `parkour_standard_062` — **Parkour Standard Drill 062** (133s): Complete 8 clean parkour repetitions while maintaining movement and spacing.
+- `spacing_advanced_063` — **Spacing Advanced Drill 063** (150s): Complete 9 clean spacing repetitions while maintaining movement and spacing.
+- `reaction_expert_064` — **Reaction Expert Drill 064** (167s): Complete 10 clean reaction repetitions while maintaining movement and spacing.
+- `combo_starter_065` — **Combo Starter Drill 065** (184s): Complete 3 clean combo repetitions while maintaining movement and spacing.
+- `aim_standard_066` — **Aim Standard Drill 066** (201s): Complete 4 clean aim repetitions while maintaining movement and spacing.
+- `movement_advanced_067` — **Movement Advanced Drill 067** (218s): Complete 5 clean movement repetitions while maintaining movement and spacing.
+- `defense_expert_068` — **Defense Expert Drill 068** (235s): Complete 6 clean defense repetitions while maintaining movement and spacing.
+- `crystal_starter_069` — **Crystal Starter Drill 069** (252s): Complete 7 clean crystal repetitions while maintaining movement and spacing.
+- `sword_standard_070` — **Sword Standard Drill 070** (269s): Complete 8 clean sword repetitions while maintaining movement and spacing.
+- `axe_advanced_071` — **Axe Advanced Drill 071** (286s): Complete 9 clean axe repetitions while maintaining movement and spacing.
+- `mace_expert_072` — **Mace Expert Drill 072** (62s): Complete 10 clean mace repetitions while maintaining movement and spacing.
+- `bow_starter_073` — **Bow Starter Drill 073** (79s): Complete 3 clean bow repetitions while maintaining movement and spacing.
+- `trident_standard_074` — **Trident Standard Drill 074** (96s): Complete 4 clean trident repetitions while maintaining movement and spacing.
+- `shield_advanced_075` — **Shield Advanced Drill 075** (113s): Complete 5 clean shield repetitions while maintaining movement and spacing.
+- `resource_expert_076` — **Resource Expert Drill 076** (130s): Complete 6 clean resource repetitions while maintaining movement and spacing.
+- `clutch_starter_077` — **Clutch Starter Drill 077** (147s): Complete 7 clean clutch repetitions while maintaining movement and spacing.
+- `parkour_standard_078` — **Parkour Standard Drill 078** (164s): Complete 8 clean parkour repetitions while maintaining movement and spacing.
+- `spacing_advanced_079` — **Spacing Advanced Drill 079** (181s): Complete 9 clean spacing repetitions while maintaining movement and spacing.
+- `reaction_expert_080` — **Reaction Expert Drill 080** (198s): Complete 10 clean reaction repetitions while maintaining movement and spacing.
+- `combo_starter_081` — **Combo Starter Drill 081** (215s): Complete 3 clean combo repetitions while maintaining movement and spacing.
+- `aim_standard_082` — **Aim Standard Drill 082** (232s): Complete 4 clean aim repetitions while maintaining movement and spacing.
+- `movement_advanced_083` — **Movement Advanced Drill 083** (249s): Complete 5 clean movement repetitions while maintaining movement and spacing.
+- `defense_expert_084` — **Defense Expert Drill 084** (266s): Complete 6 clean defense repetitions while maintaining movement and spacing.
+- `crystal_starter_085` — **Crystal Starter Drill 085** (283s): Complete 7 clean crystal repetitions while maintaining movement and spacing.
+- `sword_standard_086` — **Sword Standard Drill 086** (300s): Complete 8 clean sword repetitions while maintaining movement and spacing.
+- `axe_advanced_087` — **Axe Advanced Drill 087** (76s): Complete 9 clean axe repetitions while maintaining movement and spacing.
+- `mace_expert_088` — **Mace Expert Drill 088** (93s): Complete 10 clean mace repetitions while maintaining movement and spacing.
+- `bow_starter_089` — **Bow Starter Drill 089** (110s): Complete 3 clean bow repetitions while maintaining movement and spacing.
+- `trident_standard_090` — **Trident Standard Drill 090** (127s): Complete 4 clean trident repetitions while maintaining movement and spacing.
+- `shield_advanced_091` — **Shield Advanced Drill 091** (144s): Complete 5 clean shield repetitions while maintaining movement and spacing.
+- `resource_expert_092` — **Resource Expert Drill 092** (161s): Complete 6 clean resource repetitions while maintaining movement and spacing.
+- `clutch_starter_093` — **Clutch Starter Drill 093** (178s): Complete 7 clean clutch repetitions while maintaining movement and spacing.
+- `parkour_standard_094` — **Parkour Standard Drill 094** (195s): Complete 8 clean parkour repetitions while maintaining movement and spacing.
+- `spacing_advanced_095` — **Spacing Advanced Drill 095** (212s): Complete 9 clean spacing repetitions while maintaining movement and spacing.
+- `reaction_expert_096` — **Reaction Expert Drill 096** (229s): Complete 10 clean reaction repetitions while maintaining movement and spacing.
+- `combo_starter_097` — **Combo Starter Drill 097** (246s): Complete 3 clean combo repetitions while maintaining movement and spacing.
+- `aim_standard_098` — **Aim Standard Drill 098** (263s): Complete 4 clean aim repetitions while maintaining movement and spacing.
+- `movement_advanced_099` — **Movement Advanced Drill 099** (280s): Complete 5 clean movement repetitions while maintaining movement and spacing.
+- `defense_expert_100` — **Defense Expert Drill 100** (297s): Complete 6 clean defense repetitions while maintaining movement and spacing.
+- `crystal_starter_101` — **Crystal Starter Drill 101** (73s): Complete 7 clean crystal repetitions while maintaining movement and spacing.
+- `sword_standard_102` — **Sword Standard Drill 102** (90s): Complete 8 clean sword repetitions while maintaining movement and spacing.
+- `axe_advanced_103` — **Axe Advanced Drill 103** (107s): Complete 9 clean axe repetitions while maintaining movement and spacing.
+- `mace_expert_104` — **Mace Expert Drill 104** (124s): Complete 10 clean mace repetitions while maintaining movement and spacing.
+- `bow_starter_105` — **Bow Starter Drill 105** (141s): Complete 3 clean bow repetitions while maintaining movement and spacing.
+- `trident_standard_106` — **Trident Standard Drill 106** (158s): Complete 4 clean trident repetitions while maintaining movement and spacing.
+- `shield_advanced_107` — **Shield Advanced Drill 107** (175s): Complete 5 clean shield repetitions while maintaining movement and spacing.
+- `resource_expert_108` — **Resource Expert Drill 108** (192s): Complete 6 clean resource repetitions while maintaining movement and spacing.
+- `clutch_starter_109` — **Clutch Starter Drill 109** (209s): Complete 7 clean clutch repetitions while maintaining movement and spacing.
+- `parkour_standard_110` — **Parkour Standard Drill 110** (226s): Complete 8 clean parkour repetitions while maintaining movement and spacing.
+- `spacing_advanced_111` — **Spacing Advanced Drill 111** (243s): Complete 9 clean spacing repetitions while maintaining movement and spacing.
+- `reaction_expert_112` — **Reaction Expert Drill 112** (260s): Complete 10 clean reaction repetitions while maintaining movement and spacing.
+- `combo_starter_113` — **Combo Starter Drill 113** (277s): Complete 3 clean combo repetitions while maintaining movement and spacing.
+- `aim_standard_114` — **Aim Standard Drill 114** (294s): Complete 4 clean aim repetitions while maintaining movement and spacing.
+- `movement_advanced_115` — **Movement Advanced Drill 115** (70s): Complete 5 clean movement repetitions while maintaining movement and spacing.
+- `defense_expert_116` — **Defense Expert Drill 116** (87s): Complete 6 clean defense repetitions while maintaining movement and spacing.
+- `crystal_starter_117` — **Crystal Starter Drill 117** (104s): Complete 7 clean crystal repetitions while maintaining movement and spacing.
+- `sword_standard_118` — **Sword Standard Drill 118** (121s): Complete 8 clean sword repetitions while maintaining movement and spacing.
+- `axe_advanced_119` — **Axe Advanced Drill 119** (138s): Complete 9 clean axe repetitions while maintaining movement and spacing.
+- `mace_expert_120` — **Mace Expert Drill 120** (155s): Complete 10 clean mace repetitions while maintaining movement and spacing.
+- `bow_starter_121` — **Bow Starter Drill 121** (172s): Complete 3 clean bow repetitions while maintaining movement and spacing.
+- `trident_standard_122` — **Trident Standard Drill 122** (189s): Complete 4 clean trident repetitions while maintaining movement and spacing.
+- `shield_advanced_123` — **Shield Advanced Drill 123** (206s): Complete 5 clean shield repetitions while maintaining movement and spacing.
+- `resource_expert_124` — **Resource Expert Drill 124** (223s): Complete 6 clean resource repetitions while maintaining movement and spacing.
+- `clutch_starter_125` — **Clutch Starter Drill 125** (240s): Complete 7 clean clutch repetitions while maintaining movement and spacing.
+- `parkour_standard_126` — **Parkour Standard Drill 126** (257s): Complete 8 clean parkour repetitions while maintaining movement and spacing.
+- `spacing_advanced_127` — **Spacing Advanced Drill 127** (274s): Complete 9 clean spacing repetitions while maintaining movement and spacing.
+- `reaction_expert_128` — **Reaction Expert Drill 128** (291s): Complete 10 clean reaction repetitions while maintaining movement and spacing.
+
+# Session Mode Catalog
+
+Total: **64 unique entries**.
+
+- `duel_casual_01` — **Duel Casual 01**: Casual duel session preset for repeatable practice.
+- `combo_ranked_02` — **Combo Ranked 02**: Ranked combo session preset for repeatable practice.
+- `survival_sudden_death_03` — **Survival Sudden Death 03**: Sudden Death survival session preset for repeatable practice.
+- `tournament_marathon_04` — **Tournament Marathon 04**: Marathon tournament session preset for repeatable practice.
+- `warmup_casual_05` — **Warmup Casual 05**: Casual warmup session preset for repeatable practice.
+- `reaction_ranked_06` — **Reaction Ranked 06**: Ranked reaction session preset for repeatable practice.
+- `movement_sudden_death_07` — **Movement Sudden Death 07**: Sudden Death movement session preset for repeatable practice.
+- `endurance_marathon_08` — **Endurance Marathon 08**: Marathon endurance session preset for repeatable practice.
+- `duel_casual_09` — **Duel Casual 09**: Casual duel session preset for repeatable practice.
+- `combo_ranked_10` — **Combo Ranked 10**: Ranked combo session preset for repeatable practice.
+- `survival_sudden_death_11` — **Survival Sudden Death 11**: Sudden Death survival session preset for repeatable practice.
+- `tournament_marathon_12` — **Tournament Marathon 12**: Marathon tournament session preset for repeatable practice.
+- `warmup_casual_13` — **Warmup Casual 13**: Casual warmup session preset for repeatable practice.
+- `reaction_ranked_14` — **Reaction Ranked 14**: Ranked reaction session preset for repeatable practice.
+- `movement_sudden_death_15` — **Movement Sudden Death 15**: Sudden Death movement session preset for repeatable practice.
+- `endurance_marathon_16` — **Endurance Marathon 16**: Marathon endurance session preset for repeatable practice.
+- `duel_casual_17` — **Duel Casual 17**: Casual duel session preset for repeatable practice.
+- `combo_ranked_18` — **Combo Ranked 18**: Ranked combo session preset for repeatable practice.
+- `survival_sudden_death_19` — **Survival Sudden Death 19**: Sudden Death survival session preset for repeatable practice.
+- `tournament_marathon_20` — **Tournament Marathon 20**: Marathon tournament session preset for repeatable practice.
+- `warmup_casual_21` — **Warmup Casual 21**: Casual warmup session preset for repeatable practice.
+- `reaction_ranked_22` — **Reaction Ranked 22**: Ranked reaction session preset for repeatable practice.
+- `movement_sudden_death_23` — **Movement Sudden Death 23**: Sudden Death movement session preset for repeatable practice.
+- `endurance_marathon_24` — **Endurance Marathon 24**: Marathon endurance session preset for repeatable practice.
+- `duel_casual_25` — **Duel Casual 25**: Casual duel session preset for repeatable practice.
+- `combo_ranked_26` — **Combo Ranked 26**: Ranked combo session preset for repeatable practice.
+- `survival_sudden_death_27` — **Survival Sudden Death 27**: Sudden Death survival session preset for repeatable practice.
+- `tournament_marathon_28` — **Tournament Marathon 28**: Marathon tournament session preset for repeatable practice.
+- `warmup_casual_29` — **Warmup Casual 29**: Casual warmup session preset for repeatable practice.
+- `reaction_ranked_30` — **Reaction Ranked 30**: Ranked reaction session preset for repeatable practice.
+- `movement_sudden_death_31` — **Movement Sudden Death 31**: Sudden Death movement session preset for repeatable practice.
+- `endurance_marathon_32` — **Endurance Marathon 32**: Marathon endurance session preset for repeatable practice.
+- `duel_casual_33` — **Duel Casual 33**: Casual duel session preset for repeatable practice.
+- `combo_ranked_34` — **Combo Ranked 34**: Ranked combo session preset for repeatable practice.
+- `survival_sudden_death_35` — **Survival Sudden Death 35**: Sudden Death survival session preset for repeatable practice.
+- `tournament_marathon_36` — **Tournament Marathon 36**: Marathon tournament session preset for repeatable practice.
+- `warmup_casual_37` — **Warmup Casual 37**: Casual warmup session preset for repeatable practice.
+- `reaction_ranked_38` — **Reaction Ranked 38**: Ranked reaction session preset for repeatable practice.
+- `movement_sudden_death_39` — **Movement Sudden Death 39**: Sudden Death movement session preset for repeatable practice.
+- `endurance_marathon_40` — **Endurance Marathon 40**: Marathon endurance session preset for repeatable practice.
+- `duel_casual_41` — **Duel Casual 41**: Casual duel session preset for repeatable practice.
+- `combo_ranked_42` — **Combo Ranked 42**: Ranked combo session preset for repeatable practice.
+- `survival_sudden_death_43` — **Survival Sudden Death 43**: Sudden Death survival session preset for repeatable practice.
+- `tournament_marathon_44` — **Tournament Marathon 44**: Marathon tournament session preset for repeatable practice.
+- `warmup_casual_45` — **Warmup Casual 45**: Casual warmup session preset for repeatable practice.
+- `reaction_ranked_46` — **Reaction Ranked 46**: Ranked reaction session preset for repeatable practice.
+- `movement_sudden_death_47` — **Movement Sudden Death 47**: Sudden Death movement session preset for repeatable practice.
+- `endurance_marathon_48` — **Endurance Marathon 48**: Marathon endurance session preset for repeatable practice.
+- `duel_casual_49` — **Duel Casual 49**: Casual duel session preset for repeatable practice.
+- `combo_ranked_50` — **Combo Ranked 50**: Ranked combo session preset for repeatable practice.
+- `survival_sudden_death_51` — **Survival Sudden Death 51**: Sudden Death survival session preset for repeatable practice.
+- `tournament_marathon_52` — **Tournament Marathon 52**: Marathon tournament session preset for repeatable practice.
+- `warmup_casual_53` — **Warmup Casual 53**: Casual warmup session preset for repeatable practice.
+- `reaction_ranked_54` — **Reaction Ranked 54**: Ranked reaction session preset for repeatable practice.
+- `movement_sudden_death_55` — **Movement Sudden Death 55**: Sudden Death movement session preset for repeatable practice.
+- `endurance_marathon_56` — **Endurance Marathon 56**: Marathon endurance session preset for repeatable practice.
+- `duel_casual_57` — **Duel Casual 57**: Casual duel session preset for repeatable practice.
+- `combo_ranked_58` — **Combo Ranked 58**: Ranked combo session preset for repeatable practice.
+- `survival_sudden_death_59` — **Survival Sudden Death 59**: Sudden Death survival session preset for repeatable practice.
+- `tournament_marathon_60` — **Tournament Marathon 60**: Marathon tournament session preset for repeatable practice.
+- `warmup_casual_61` — **Warmup Casual 61**: Casual warmup session preset for repeatable practice.
+- `reaction_ranked_62` — **Reaction Ranked 62**: Ranked reaction session preset for repeatable practice.
+- `movement_sudden_death_63` — **Movement Sudden Death 63**: Sudden Death movement session preset for repeatable practice.
+- `endurance_marathon_64` — **Endurance Marathon 64**: Marathon endurance session preset for repeatable practice.
+
+# Rule Mutator Catalog
+
+Total: **64 unique entries**.
+
+- `low_gravity_light` — **Low Gravity Light**: Light intensity low gravity training rule.
+- `high_gravity_light` — **High Gravity Light**: Light intensity high gravity training rule.
+- `speed_boost_light` — **Speed Boost Light**: Light intensity speed boost training rule.
+- `slow_movement_light` — **Slow Movement Light**: Light intensity slow movement training rule.
+- `random_knockback_light` — **Random Knockback Light**: Light intensity random knockback training rule.
+- `reduced_healing_light` — **Reduced Healing Light**: Light intensity reduced healing training rule.
+- `extra_healing_light` — **Extra Healing Light**: Light intensity extra healing training rule.
+- `no_shield_light` — **No Shield Light**: Light intensity no shield training rule.
+- `limited_pearl_light` — **Limited Pearl Light**: Light intensity limited pearl training rule.
+- `infinite_pearl_light` — **Infinite Pearl Light**: Light intensity infinite pearl training rule.
+- `low_gear_light` — **Low Gear Light**: Light intensity low gear training rule.
+- `high_gear_light` — **High Gear Light**: Light intensity high gear training rule.
+- `short_reach_light` — **Short Reach Light**: Light intensity short reach training rule.
+- `long_reach_light` — **Long Reach Light**: Light intensity long reach training rule.
+- `fast_cooldown_light` — **Fast Cooldown Light**: Light intensity fast cooldown training rule.
+- `slow_cooldown_light` — **Slow Cooldown Light**: Light intensity slow cooldown training rule.
+- `low_gravity_medium` — **Low Gravity Medium**: Medium intensity low gravity training rule.
+- `high_gravity_medium` — **High Gravity Medium**: Medium intensity high gravity training rule.
+- `speed_boost_medium` — **Speed Boost Medium**: Medium intensity speed boost training rule.
+- `slow_movement_medium` — **Slow Movement Medium**: Medium intensity slow movement training rule.
+- `random_knockback_medium` — **Random Knockback Medium**: Medium intensity random knockback training rule.
+- `reduced_healing_medium` — **Reduced Healing Medium**: Medium intensity reduced healing training rule.
+- `extra_healing_medium` — **Extra Healing Medium**: Medium intensity extra healing training rule.
+- `no_shield_medium` — **No Shield Medium**: Medium intensity no shield training rule.
+- `limited_pearl_medium` — **Limited Pearl Medium**: Medium intensity limited pearl training rule.
+- `infinite_pearl_medium` — **Infinite Pearl Medium**: Medium intensity infinite pearl training rule.
+- `low_gear_medium` — **Low Gear Medium**: Medium intensity low gear training rule.
+- `high_gear_medium` — **High Gear Medium**: Medium intensity high gear training rule.
+- `short_reach_medium` — **Short Reach Medium**: Medium intensity short reach training rule.
+- `long_reach_medium` — **Long Reach Medium**: Medium intensity long reach training rule.
+- `fast_cooldown_medium` — **Fast Cooldown Medium**: Medium intensity fast cooldown training rule.
+- `slow_cooldown_medium` — **Slow Cooldown Medium**: Medium intensity slow cooldown training rule.
+- `low_gravity_heavy` — **Low Gravity Heavy**: Heavy intensity low gravity training rule.
+- `high_gravity_heavy` — **High Gravity Heavy**: Heavy intensity high gravity training rule.
+- `speed_boost_heavy` — **Speed Boost Heavy**: Heavy intensity speed boost training rule.
+- `slow_movement_heavy` — **Slow Movement Heavy**: Heavy intensity slow movement training rule.
+- `random_knockback_heavy` — **Random Knockback Heavy**: Heavy intensity random knockback training rule.
+- `reduced_healing_heavy` — **Reduced Healing Heavy**: Heavy intensity reduced healing training rule.
+- `extra_healing_heavy` — **Extra Healing Heavy**: Heavy intensity extra healing training rule.
+- `no_shield_heavy` — **No Shield Heavy**: Heavy intensity no shield training rule.
+- `limited_pearl_heavy` — **Limited Pearl Heavy**: Heavy intensity limited pearl training rule.
+- `infinite_pearl_heavy` — **Infinite Pearl Heavy**: Heavy intensity infinite pearl training rule.
+- `low_gear_heavy` — **Low Gear Heavy**: Heavy intensity low gear training rule.
+- `high_gear_heavy` — **High Gear Heavy**: Heavy intensity high gear training rule.
+- `short_reach_heavy` — **Short Reach Heavy**: Heavy intensity short reach training rule.
+- `long_reach_heavy` — **Long Reach Heavy**: Heavy intensity long reach training rule.
+- `fast_cooldown_heavy` — **Fast Cooldown Heavy**: Heavy intensity fast cooldown training rule.
+- `slow_cooldown_heavy` — **Slow Cooldown Heavy**: Heavy intensity slow cooldown training rule.
+- `low_gravity_chaotic` — **Low Gravity Chaotic**: Chaotic intensity low gravity training rule.
+- `high_gravity_chaotic` — **High Gravity Chaotic**: Chaotic intensity high gravity training rule.
+- `speed_boost_chaotic` — **Speed Boost Chaotic**: Chaotic intensity speed boost training rule.
+- `slow_movement_chaotic` — **Slow Movement Chaotic**: Chaotic intensity slow movement training rule.
+- `random_knockback_chaotic` — **Random Knockback Chaotic**: Chaotic intensity random knockback training rule.
+- `reduced_healing_chaotic` — **Reduced Healing Chaotic**: Chaotic intensity reduced healing training rule.
+- `extra_healing_chaotic` — **Extra Healing Chaotic**: Chaotic intensity extra healing training rule.
+- `no_shield_chaotic` — **No Shield Chaotic**: Chaotic intensity no shield training rule.
+- `limited_pearl_chaotic` — **Limited Pearl Chaotic**: Chaotic intensity limited pearl training rule.
+- `infinite_pearl_chaotic` — **Infinite Pearl Chaotic**: Chaotic intensity infinite pearl training rule.
+- `low_gear_chaotic` — **Low Gear Chaotic**: Chaotic intensity low gear training rule.
+- `high_gear_chaotic` — **High Gear Chaotic**: Chaotic intensity high gear training rule.
+- `short_reach_chaotic` — **Short Reach Chaotic**: Chaotic intensity short reach training rule.
+- `long_reach_chaotic` — **Long Reach Chaotic**: Chaotic intensity long reach training rule.
+- `fast_cooldown_chaotic` — **Fast Cooldown Chaotic**: Chaotic intensity fast cooldown training rule.
+- `slow_cooldown_chaotic` — **Slow Cooldown Chaotic**: Chaotic intensity slow cooldown training rule.
+

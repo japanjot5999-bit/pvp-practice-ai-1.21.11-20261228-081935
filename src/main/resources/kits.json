@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "sword_classic",
+    "name": "Sword Classic",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Classic Sword training loadout."
+  },
+  {
+    "id": "sword_nodebuff",
+    "name": "Sword NoDebuff",
+    "family": "Sword",
+    "template": "sword",
+    "description": "NoDebuff Sword training loadout."
+  },
+  {
+    "id": "sword_debuff",
+    "name": "Sword Debuff",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Debuff Sword training loadout."
+  },
+  {
+    "id": "sword_combo",
+    "name": "Sword Combo",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Combo Sword training loadout."
+  },
+  {
+    "id": "sword_gapple",
+    "name": "Sword Gapple",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Gapple Sword training loadout."
+  },
+  {
+    "id": "sword_shield",
+    "name": "Sword Shield",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Shield Sword training loadout."
+  },
+  {
+    "id": "sword_iron",
+    "name": "Sword Iron",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Iron Sword training loadout."
+  },
+  {
+    "id": "sword_diamond",
+    "name": "Sword Diamond",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Diamond Sword training loadout."
+  },
+  {
+    "id": "sword_netherite",
+    "name": "Sword Netherite",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Netherite Sword training loadout."
+  },
+  {
+    "id": "sword_speed",
+    "name": "Sword Speed",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Speed Sword training loadout."
+  },
+  {
+    "id": "sword_knockback",
+    "name": "Sword Knockback",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Knockback Sword training loadout."
+  },
+  {
+    "id": "sword_practice",
+    "name": "Sword Practice",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Practice Sword training loadout."
+  },
+  {
+    "id": "axe_classic",
+    "name": "Axe Classic",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Classic Axe training loadout."
+  },
+  {
+    "id": "axe_shield",
+    "name": "Axe Shield",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Shield Axe training loadout."
+  },
+  {
+    "id": "axe_iron",
+    "name": "Axe Iron",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Iron Axe training loadout."
+  },
+  {
+    "id": "axe_diamond",
+    "name": "Axe Diamond",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Diamond Axe training loadout."
+  },
+  {
+    "id": "axe_netherite",
+    "name": "Axe Netherite",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Netherite Axe training loadout."
+  },
+  {
+    "id": "axe_counter",
+    "name": "Axe Counter",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Counter Axe training loadout."
+  },
+  {
+    "id": "axe_combo",
+    "name": "Axe Combo",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Combo Axe training loadout."
+  },
+  {
+    "id": "axe_noshield",
+    "name": "Axe NoShield",
+    "family": "Axe",
+    "template": "axe",
+    "description": "NoShield Axe training loadout."
+  },
+  {
+    "id": "axe_heavy",
+    "name": "Axe Heavy",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Heavy Axe training loadout."
+  },
+  {
+    "id": "axe_speed",
+    "name": "Axe Speed",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Speed Axe training loadout."
+  },
+  {
+    "id": "axe_ranked",
+    "name": "Axe Ranked",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Ranked Axe training loadout."
+  },
+  {
+    "id": "axe_practice",
+    "name": "Axe Practice",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Practice Axe training loadout."
+  },
+  {
+    "id": "crystal_classic",
+    "name": "Crystal Classic",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Classic Crystal training loadout."
+  },
+  {
+    "id": "crystal_anchor",
+    "name": "Crystal Anchor",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Anchor Crystal training loadout."
+  },
+  {
+    "id": "crystal_totem",
+    "name": "Crystal Totem",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Totem Crystal training loadout."
+  },
+  {
+    "id": "crystal_nototem",
+    "name": "Crystal NoTotem",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "NoTotem Crystal training loadout."
+  },
+  {
+    "id": "crystal_obsidian",
+    "name": "Crystal Obsidian",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Obsidian Crystal training loadout."
+  },
+  {
+    "id": "crystal_obbyless",
+    "name": "Crystal Obbyless",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Obbyless Crystal training loadout."
+  },
+  {
+    "id": "crystal_ender",
+    "name": "Crystal Ender",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Ender Crystal training loadout."
+  },
+  {
+    "id": "crystal_speed",
+    "name": "Crystal Speed",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Speed Crystal training loadout."
+  },
+  {
+    "id": "crystal_lowgear",
+    "name": "Crystal LowGear",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "LowGear Crystal training loadout."
+  },
+  {
+    "id": "crystal_fullgear",
+    "name": "Crystal FullGear",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "FullGear Crystal training loadout."
+  },
+  {
+    "id": "crystal_ranked",
+    "name": "Crystal Ranked",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Ranked Crystal training loadout."
+  },
+  {
+    "id": "crystal_practice",
+    "name": "Crystal Practice",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Practice Crystal training loadout."
+  },
+  {
+    "id": "uhc_classic",
+    "name": "UHC Classic",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Classic UHC training loadout."
+  },
+  {
+    "id": "uhc_iron",
+    "name": "UHC Iron",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Iron UHC training loadout."
+  },
+  {
+    "id": "uhc_diamond",
+    "name": "UHC Diamond",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Diamond UHC training loadout."
+  },
+  {
+    "id": "uhc_norod",
+    "name": "UHC NoRod",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "NoRod UHC training loadout."
+  },
+  {
+    "id": "uhc_rod",
+    "name": "UHC Rod",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Rod UHC training loadout."
+  },
+  {
+    "id": "uhc_build",
+    "name": "UHC Build",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Build UHC training loadout."
+  },
+  {
+    "id": "uhc_nobuild",
+    "name": "UHC NoBuild",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "NoBuild UHC training loadout."
+  },
+  {
+    "id": "uhc_archer",
+    "name": "UHC Archer",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Archer UHC training loadout."
+  },
+  {
+    "id": "uhc_gapple",
+    "name": "UHC Gapple",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Gapple UHC training loadout."
+  },
+  {
+    "id": "uhc_speed",
+    "name": "UHC Speed",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Speed UHC training loadout."
+  },
+  {
+    "id": "uhc_ranked",
+    "name": "UHC Ranked",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Ranked UHC training loadout."
+  },
+  {
+    "id": "uhc_practice",
+    "name": "UHC Practice",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Practice UHC training loadout."
+  },
+  {
+    "id": "potion_nodebuff",
+    "name": "Potion NoDebuff",
+    "family": "Potion",
+    "template": "potion",
+    "description": "NoDebuff Potion training loadout."
+  },
+  {
+    "id": "potion_debuff",
+    "name": "Potion Debuff",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Debuff Potion training loadout."
+  },
+  {
+    "id": "potion_archer",
+    "name": "Potion Archer",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Archer Potion training loadout."
+  },
+  {
+    "id": "potion_speed",
+    "name": "Potion Speed",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Speed Potion training loadout."
+  },
+  {
+    "id": "potion_strength",
+    "name": "Potion Strength",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Strength Potion training loadout."
+  },
+  {
+    "id": "potion_slow",
+    "name": "Potion Slow",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Slow Potion training loadout."
+  },
+  {
+    "id": "potion_classic",
+    "name": "Potion Classic",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Classic Potion training loadout."
+  },
+  {
+    "id": "potion_combo",
+    "name": "Potion Combo",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Combo Potion training loadout."
+  },
+  {
+    "id": "potion_iron",
+    "name": "Potion Iron",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Iron Potion training loadout."
+  },
+  {
+    "id": "potion_diamond",
+    "name": "Potion Diamond",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Diamond Potion training loadout."
+  },
+  {
+    "id": "potion_ranked",
+    "name": "Potion Ranked",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Ranked Potion training loadout."
+  },
+  {
+    "id": "potion_practice",
+    "name": "Potion Practice",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Practice Potion training loadout."
+  },
+  {
+    "id": "smp_classic",
+    "name": "SMP Classic",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Classic SMP training loadout."
+  },
+  {
+    "id": "smp_survival",
+    "name": "SMP Survival",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Survival SMP training loadout."
+  },
+  {
+    "id": "smp_diamond",
+    "name": "SMP Diamond",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Diamond SMP training loadout."
+  },
+  {
+    "id": "smp_netherite",
+    "name": "SMP Netherite",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Netherite SMP training loadout."
+  },
+  {
+    "id": "smp_shield",
+    "name": "SMP Shield",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Shield SMP training loadout."
+  },
+  {
+    "id": "smp_trident",
+    "name": "SMP Trident",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Trident SMP training loadout."
+  },
+  {
+    "id": "smp_bow",
+    "name": "SMP Bow",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Bow SMP training loadout."
+  },
+  {
+    "id": "smp_crossbow",
+    "name": "SMP Crossbow",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Crossbow SMP training loadout."
+  },
+  {
+    "id": "smp_pearl",
+    "name": "SMP Pearl",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Pearl SMP training loadout."
+  },
+  {
+    "id": "smp_totem",
+    "name": "SMP Totem",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Totem SMP training loadout."
+  },
+  {
+    "id": "smp_ranked",
+    "name": "SMP Ranked",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Ranked SMP training loadout."
+  },
+  {
+    "id": "smp_practice",
+    "name": "SMP Practice",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Practice SMP training loadout."
+  },
+  {
+    "id": "mace_wind",
+    "name": "Mace Wind",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Wind Mace training loadout."
+  },
+  {
+    "id": "mace_heavy",
+    "name": "Mace Heavy",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Heavy Mace training loadout."
+  },
+  {
+    "id": "mace_shield",
+    "name": "Mace Shield",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Shield Mace training loadout."
+  },
+  {
+    "id": "mace_noshield",
+    "name": "Mace NoShield",
+    "family": "Mace",
+    "template": "mace",
+    "description": "NoShield Mace training loadout."
+  },
+  {
+    "id": "mace_crystal",
+    "name": "Mace Crystal",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Crystal Mace training loadout."
+  },
+  {
+    "id": "mace_clutch",
+    "name": "Mace Clutch",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Clutch Mace training loadout."
+  },
+  {
+    "id": "mace_parkour",
+    "name": "Mace Parkour",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Parkour Mace training loadout."
+  },
+  {
+    "id": "mace_highground",
+    "name": "Mace HighGround",
+    "family": "Mace",
+    "template": "mace",
+    "description": "HighGround Mace training loadout."
+  },
+  {
+    "id": "mace_lowgear",
+    "name": "Mace LowGear",
+    "family": "Mace",
+    "template": "mace",
+    "description": "LowGear Mace training loadout."
+  },
+  {
+    "id": "mace_fullgear",
+    "name": "Mace FullGear",
+    "family": "Mace",
+    "template": "mace",
+    "description": "FullGear Mace training loadout."
+  },
+  {
+    "id": "mace_ranked",
+    "name": "Mace Ranked",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Ranked Mace training loadout."
+  },
+  {
+    "id": "mace_practice",
+    "name": "Mace Practice",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Practice Mace training loadout."
+  },
+  {
+    "id": "trident_classic",
+    "name": "Trident Classic",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Classic Trident training loadout."
+  },
+  {
+    "id": "trident_riptide",
+    "name": "Trident Riptide",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Riptide Trident training loadout."
+  },
+  {
+    "id": "trident_channeling",
+    "name": "Trident Channeling",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Channeling Trident training loadout."
+  },
+  {
+    "id": "trident_loyalty",
+    "name": "Trident Loyalty",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Loyalty Trident training loadout."
+  },
+  {
+    "id": "trident_water",
+    "name": "Trident Water",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Water Trident training loadout."
+  },
+  {
+    "id": "trident_storm",
+    "name": "Trident Storm",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Storm Trident training loadout."
+  },
+  {
+    "id": "trident_shield",
+    "name": "Trident Shield",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Shield Trident training loadout."
+  },
+  {
+    "id": "trident_bow",
+    "name": "Trident Bow",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Bow Trident training loadout."
+  },
+  {
+    "id": "trident_combo",
+    "name": "Trident Combo",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Combo Trident training loadout."
+  },
+  {
+    "id": "trident_ranked",
+    "name": "Trident Ranked",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Ranked Trident training loadout."
+  },
+  {
+    "id": "trident_practice",
+    "name": "Trident Practice",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Practice Trident training loadout."
+  },
+  {
+    "id": "minecart_classic",
+    "name": "Minecart Classic",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Classic Minecart training loadout."
+  },
+  {
+    "id": "minecart_tnt",
+    "name": "Minecart TNT",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "TNT Minecart training loadout."
+  },
+  {
+    "id": "minecart_crystal",
+    "name": "Minecart Crystal",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Crystal Minecart training loadout."
+  },
+  {
+    "id": "minecart_trap",
+    "name": "Minecart Trap",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Trap Minecart training loadout."
+  },
+  {
+    "id": "minecart_quick",
+    "name": "Minecart Quick",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Quick Minecart training loadout."
+  },
+  {
+    "id": "minecart_defensive",
+    "name": "Minecart Defensive",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Defensive Minecart training loadout."
+  },
+  {
+    "id": "minecart_offensive",
+    "name": "Minecart Offensive",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Offensive Minecart training loadout."
+  },
+  {
+    "id": "minecart_nototem",
+    "name": "Minecart NoTotem",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "NoTotem Minecart training loadout."
+  },
+  {
+    "id": "minecart_totem",
+    "name": "Minecart Totem",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Totem Minecart training loadout."
+  },
+  {
+    "id": "minecart_ranked",
+    "name": "Minecart Ranked",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Ranked Minecart training loadout."
+  },
+  {
+    "id": "minecart_practice",
+    "name": "Minecart Practice",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Practice Minecart training loadout."
+  },
+  {
+    "id": "minecart_training",
+    "name": "Minecart Training",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Training Minecart training loadout."
+  },
+  {
+    "id": "bow_classic",
+    "name": "Bow Classic",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Classic Bow training loadout."
+  },
+  {
+    "id": "bow_crossbow",
+    "name": "Bow Crossbow",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Crossbow Bow training loadout."
+  },
+  {
+    "id": "bow_power",
+    "name": "Bow Power",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Power Bow training loadout."
+  },
+  {
+    "id": "bow_multishot",
+    "name": "Bow Multishot",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Multishot Bow training loadout."
+  },
+  {
+    "id": "bow_punch",
+    "name": "Bow Punch",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Punch Bow training loadout."
+  },
+  {
+    "id": "bow_closerange",
+    "name": "Bow CloseRange",
+    "family": "Bow",
+    "template": "bow",
+    "description": "CloseRange Bow training loadout."
+  },
+  {
+    "id": "bow_longrange",
+    "name": "Bow LongRange",
+    "family": "Bow",
+    "template": "bow",
+    "description": "LongRange Bow training loadout."
+  },
+  {
+    "id": "bow_moving",
+    "name": "Bow Moving",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Moving Bow training loadout."
+  },
+  {
+    "id": "bow_jump",
+    "name": "Bow Jump",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Jump Bow training loadout."
+  },
+  {
+    "id": "bow_ranked",
+    "name": "Bow Ranked",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Ranked Bow training loadout."
+  },
+  {
+    "id": "bow_practice",
+    "name": "Bow Practice",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Practice Bow training loadout."
+  },
+  {
+    "id": "bedwars_rush",
+    "name": "BedWars Rush",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Rush BedWars training loadout."
+  },
+  {
+    "id": "bedwars_defence",
+    "name": "BedWars Defence",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Defence BedWars training loadout."
+  },
+  {
+    "id": "bedwars_bridge",
+    "name": "BedWars Bridge",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Bridge BedWars training loadout."
+  },
+  {
+    "id": "bedwars_iron",
+    "name": "BedWars Iron",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Iron BedWars training loadout."
+  },
+  {
+    "id": "bedwars_diamond",
+    "name": "BedWars Diamond",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Diamond BedWars training loadout."
+  },
+  {
+    "id": "bedwars_emerald",
+    "name": "BedWars Emerald",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Emerald BedWars training loadout."
+  },
+  {
+    "id": "bedwars_knockback",
+    "name": "BedWars Knockback",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Knockback BedWars training loadout."
+  },
+  {
+    "id": "bedwars_fireball",
+    "name": "BedWars Fireball",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Fireball BedWars training loadout."
+  },
+  {
+    "id": "bedwars_classic",
+    "name": "BedWars Classic",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Classic BedWars training loadout."
+  },
+  {
+    "id": "bedwars_ranked",
+    "name": "BedWars Ranked",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Ranked BedWars training loadout."
+  },
+  {
+    "id": "sword_classic_expanded",
+    "name": "Sword Classic",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "sword_iron_beginner",
+    "name": "Sword Iron Beginner",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "sword_diamond_practice",
+    "name": "Sword Diamond Practice",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "sword_netherite_ranked",
+    "name": "Sword Netherite Ranked",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "sword_speed_pearl",
+    "name": "Sword Speed Pearl",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "sword_gapple_sustain",
+    "name": "Sword Gapple Sustain",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "sword_shield_defence",
+    "name": "Sword Shield Defence",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "sword_noshield_aggressive",
+    "name": "Sword No Shield Aggressive",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "sword_combo_training",
+    "name": "Sword Combo Training",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "sword_debuff_control",
+    "name": "Sword Debuff Control",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "sword_knockback_spacing",
+    "name": "Sword Knockback Spacing",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "sword_lowgear_clutch",
+    "name": "Sword Lowgear Clutch",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "sword_diamond_gapple",
+    "name": "Sword Diamond Gapple",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "sword_iron_speed",
+    "name": "Sword Iron Speed",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "sword_totem_survival",
+    "name": "Sword Totem Survival",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "sword_nototem_risk",
+    "name": "Sword No Totem Risk",
+    "family": "Sword",
+    "template": "sword",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "sword_anchor_control",
+    "name": "Sword Anchor Control",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "sword_obbyless_precision",
+    "name": "Sword Obbyless Precision",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "sword_bow_crossbow",
+    "name": "Sword Bow Crossbow",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "sword_bridge_rush",
+    "name": "Sword Bridge Rush",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "sword_fireball_defence",
+    "name": "Sword Fireball Defence",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "sword_emerald_economy",
+    "name": "Sword Emerald Economy",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "sword_water_clutch",
+    "name": "Sword Water Clutch",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "sword_parkour_movement",
+    "name": "Sword Parkour Movement",
+    "family": "Sword",
+    "template": "sword",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "axe_classic_expanded",
+    "name": "Axe Classic",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "axe_iron_beginner",
+    "name": "Axe Iron Beginner",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "axe_diamond_practice",
+    "name": "Axe Diamond Practice",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "axe_netherite_ranked",
+    "name": "Axe Netherite Ranked",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "axe_speed_pearl",
+    "name": "Axe Speed Pearl",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "axe_gapple_sustain",
+    "name": "Axe Gapple Sustain",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "axe_shield_defence",
+    "name": "Axe Shield Defence",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "axe_noshield_aggressive",
+    "name": "Axe No Shield Aggressive",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "axe_combo_training",
+    "name": "Axe Combo Training",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "axe_debuff_control",
+    "name": "Axe Debuff Control",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "axe_knockback_spacing",
+    "name": "Axe Knockback Spacing",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "axe_lowgear_clutch",
+    "name": "Axe Lowgear Clutch",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "axe_diamond_gapple",
+    "name": "Axe Diamond Gapple",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "axe_iron_speed",
+    "name": "Axe Iron Speed",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "axe_totem_survival",
+    "name": "Axe Totem Survival",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "axe_nototem_risk",
+    "name": "Axe No Totem Risk",
+    "family": "Axe",
+    "template": "axe",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "axe_anchor_control",
+    "name": "Axe Anchor Control",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "axe_obbyless_precision",
+    "name": "Axe Obbyless Precision",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "axe_bow_crossbow",
+    "name": "Axe Bow Crossbow",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "axe_bridge_rush",
+    "name": "Axe Bridge Rush",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "axe_fireball_defence",
+    "name": "Axe Fireball Defence",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "axe_emerald_economy",
+    "name": "Axe Emerald Economy",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "axe_water_clutch",
+    "name": "Axe Water Clutch",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "axe_parkour_movement",
+    "name": "Axe Parkour Movement",
+    "family": "Axe",
+    "template": "axe",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "crystal_classic_expanded",
+    "name": "Crystal Classic",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "crystal_iron_beginner",
+    "name": "Crystal Iron Beginner",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "crystal_diamond_practice",
+    "name": "Crystal Diamond Practice",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "crystal_netherite_ranked",
+    "name": "Crystal Netherite Ranked",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "crystal_speed_pearl",
+    "name": "Crystal Speed Pearl",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "crystal_gapple_sustain",
+    "name": "Crystal Gapple Sustain",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "crystal_shield_defence",
+    "name": "Crystal Shield Defence",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "crystal_no_shield_aggressive",
+    "name": "Crystal No Shield Aggressive",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "crystal_combo_training",
+    "name": "Crystal Combo Training",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "crystal_debuff_control",
+    "name": "Crystal Debuff Control",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "crystal_knockback_spacing",
+    "name": "Crystal Knockback Spacing",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "crystal_lowgear_clutch",
+    "name": "Crystal Lowgear Clutch",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "crystal_diamond_gapple",
+    "name": "Crystal Diamond Gapple",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "crystal_iron_speed",
+    "name": "Crystal Iron Speed",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "crystal_totem_survival",
+    "name": "Crystal Totem Survival",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "crystal_nototem_risk",
+    "name": "Crystal No Totem Risk",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "crystal_anchor_control",
+    "name": "Crystal Anchor Control",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "crystal_obbyless_precision",
+    "name": "Crystal Obbyless Precision",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "crystal_bow_crossbow",
+    "name": "Crystal Bow Crossbow",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "crystal_bridge_rush",
+    "name": "Crystal Bridge Rush",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "crystal_fireball_defence",
+    "name": "Crystal Fireball Defence",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "crystal_emerald_economy",
+    "name": "Crystal Emerald Economy",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "crystal_water_clutch",
+    "name": "Crystal Water Clutch",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "crystal_parkour_movement",
+    "name": "Crystal Parkour Movement",
+    "family": "Crystal",
+    "template": "crystal",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "uhc_classic_expanded",
+    "name": "UHC Classic",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "uhc_iron_beginner",
+    "name": "UHC Iron Beginner",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "uhc_diamond_practice",
+    "name": "UHC Diamond Practice",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "uhc_netherite_ranked",
+    "name": "UHC Netherite Ranked",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "uhc_speed_pearl",
+    "name": "UHC Speed Pearl",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "uhc_gapple_sustain",
+    "name": "UHC Gapple Sustain",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "uhc_shield_defence",
+    "name": "UHC Shield Defence",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "uhc_no_shield_aggressive",
+    "name": "UHC No Shield Aggressive",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "uhc_combo_training",
+    "name": "UHC Combo Training",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "uhc_debuff_control",
+    "name": "UHC Debuff Control",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "uhc_knockback_spacing",
+    "name": "UHC Knockback Spacing",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "uhc_lowgear_clutch",
+    "name": "UHC Lowgear Clutch",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "uhc_diamond_gapple",
+    "name": "UHC Diamond Gapple",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "uhc_iron_speed",
+    "name": "UHC Iron Speed",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "uhc_totem_survival",
+    "name": "UHC Totem Survival",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "uhc_nototem_risk",
+    "name": "UHC No Totem Risk",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "uhc_anchor_control",
+    "name": "UHC Anchor Control",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "uhc_obbyless_precision",
+    "name": "UHC Obbyless Precision",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "uhc_bow_crossbow",
+    "name": "UHC Bow Crossbow",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "uhc_bridge_rush",
+    "name": "UHC Bridge Rush",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "uhc_fireball_defence",
+    "name": "UHC Fireball Defence",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "uhc_emerald_economy",
+    "name": "UHC Emerald Economy",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "uhc_water_clutch",
+    "name": "UHC Water Clutch",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "uhc_parkour_movement",
+    "name": "UHC Parkour Movement",
+    "family": "UHC",
+    "template": "uhc",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "potion_classic_expanded",
+    "name": "Potion Classic",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "potion_iron_beginner",
+    "name": "Potion Iron Beginner",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "potion_diamond_practice",
+    "name": "Potion Diamond Practice",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "potion_netherite_ranked",
+    "name": "Potion Netherite Ranked",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "potion_speed_pearl",
+    "name": "Potion Speed Pearl",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "potion_gapple_sustain",
+    "name": "Potion Gapple Sustain",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "potion_shield_defence",
+    "name": "Potion Shield Defence",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "potion_no_shield_aggressive",
+    "name": "Potion No Shield Aggressive",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "potion_combo_training",
+    "name": "Potion Combo Training",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "potion_debuff_control",
+    "name": "Potion Debuff Control",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "potion_knockback_spacing",
+    "name": "Potion Knockback Spacing",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "potion_lowgear_clutch",
+    "name": "Potion Lowgear Clutch",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "potion_diamond_gapple",
+    "name": "Potion Diamond Gapple",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "potion_iron_speed",
+    "name": "Potion Iron Speed",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "potion_totem_survival",
+    "name": "Potion Totem Survival",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "potion_nototem_risk",
+    "name": "Potion No Totem Risk",
+    "family": "Potion",
+    "template": "potion",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "potion_anchor_control",
+    "name": "Potion Anchor Control",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "potion_obbyless_precision",
+    "name": "Potion Obbyless Precision",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "potion_bow_crossbow",
+    "name": "Potion Bow Crossbow",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "potion_bridge_rush",
+    "name": "Potion Bridge Rush",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "potion_fireball_defence",
+    "name": "Potion Fireball Defence",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "potion_emerald_economy",
+    "name": "Potion Emerald Economy",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "potion_water_clutch",
+    "name": "Potion Water Clutch",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "potion_parkour_movement",
+    "name": "Potion Parkour Movement",
+    "family": "Potion",
+    "template": "potion",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "smp_classic_expanded",
+    "name": "SMP Classic",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "smp_iron_beginner",
+    "name": "SMP Iron Beginner",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "smp_diamond_practice",
+    "name": "SMP Diamond Practice",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "smp_netherite_ranked",
+    "name": "SMP Netherite Ranked",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "smp_speed_pearl",
+    "name": "SMP Speed Pearl",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "smp_gapple_sustain",
+    "name": "SMP Gapple Sustain",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "smp_shield_defence",
+    "name": "SMP Shield Defence",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "smp_no_shield_aggressive",
+    "name": "SMP No Shield Aggressive",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "smp_combo_training",
+    "name": "SMP Combo Training",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "smp_debuff_control",
+    "name": "SMP Debuff Control",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "smp_knockback_spacing",
+    "name": "SMP Knockback Spacing",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "smp_lowgear_clutch",
+    "name": "SMP Lowgear Clutch",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "smp_diamond_gapple",
+    "name": "SMP Diamond Gapple",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "smp_iron_speed",
+    "name": "SMP Iron Speed",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "smp_totem_survival",
+    "name": "SMP Totem Survival",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "smp_nototem_risk",
+    "name": "SMP No Totem Risk",
+    "family": "SMP",
+    "template": "smp",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "smp_anchor_control",
+    "name": "SMP Anchor Control",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "smp_obbyless_precision",
+    "name": "SMP Obbyless Precision",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "smp_bow_crossbow",
+    "name": "SMP Bow Crossbow",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "smp_bridge_rush",
+    "name": "SMP Bridge Rush",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "smp_fireball_defence",
+    "name": "SMP Fireball Defence",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "smp_emerald_economy",
+    "name": "SMP Emerald Economy",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "smp_water_clutch",
+    "name": "SMP Water Clutch",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "smp_parkour_movement",
+    "name": "SMP Parkour Movement",
+    "family": "SMP",
+    "template": "smp",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "mace_classic",
+    "name": "Mace Classic",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "mace_iron_beginner",
+    "name": "Mace Iron Beginner",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "mace_diamond_practice",
+    "name": "Mace Diamond Practice",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "mace_netherite_ranked",
+    "name": "Mace Netherite Ranked",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "mace_speed_pearl",
+    "name": "Mace Speed Pearl",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "mace_gapple_sustain",
+    "name": "Mace Gapple Sustain",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "mace_shield_defence",
+    "name": "Mace Shield Defence",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "mace_no_shield_aggressive",
+    "name": "Mace No Shield Aggressive",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "mace_combo_training",
+    "name": "Mace Combo Training",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "mace_debuff_control",
+    "name": "Mace Debuff Control",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "mace_knockback_spacing",
+    "name": "Mace Knockback Spacing",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "mace_lowgear_clutch",
+    "name": "Mace Lowgear Clutch",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "mace_diamond_gapple",
+    "name": "Mace Diamond Gapple",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "mace_iron_speed",
+    "name": "Mace Iron Speed",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "mace_totem_survival",
+    "name": "Mace Totem Survival",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "mace_nototem_risk",
+    "name": "Mace No Totem Risk",
+    "family": "Mace",
+    "template": "mace",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "mace_anchor_control",
+    "name": "Mace Anchor Control",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "mace_obbyless_precision",
+    "name": "Mace Obbyless Precision",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "mace_bow_crossbow",
+    "name": "Mace Bow Crossbow",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "mace_bridge_rush",
+    "name": "Mace Bridge Rush",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "mace_fireball_defence",
+    "name": "Mace Fireball Defence",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "mace_emerald_economy",
+    "name": "Mace Emerald Economy",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "mace_water_clutch",
+    "name": "Mace Water Clutch",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "mace_parkour_movement",
+    "name": "Mace Parkour Movement",
+    "family": "Mace",
+    "template": "mace",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "trident_classic_expanded",
+    "name": "Trident Classic",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "trident_iron_beginner",
+    "name": "Trident Iron Beginner",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "trident_diamond_practice",
+    "name": "Trident Diamond Practice",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "trident_netherite_ranked",
+    "name": "Trident Netherite Ranked",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "trident_speed_pearl",
+    "name": "Trident Speed Pearl",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "trident_gapple_sustain",
+    "name": "Trident Gapple Sustain",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "trident_shield_defence",
+    "name": "Trident Shield Defence",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "trident_no_shield_aggressive",
+    "name": "Trident No Shield Aggressive",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "trident_combo_training",
+    "name": "Trident Combo Training",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "trident_debuff_control",
+    "name": "Trident Debuff Control",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "trident_knockback_spacing",
+    "name": "Trident Knockback Spacing",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "trident_lowgear_clutch",
+    "name": "Trident Lowgear Clutch",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "trident_diamond_gapple",
+    "name": "Trident Diamond Gapple",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "trident_iron_speed",
+    "name": "Trident Iron Speed",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "trident_totem_survival",
+    "name": "Trident Totem Survival",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "trident_nototem_risk",
+    "name": "Trident No Totem Risk",
+    "family": "Trident",
+    "template": "trident",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "trident_anchor_control",
+    "name": "Trident Anchor Control",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "trident_obbyless_precision",
+    "name": "Trident Obbyless Precision",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "trident_bow_crossbow",
+    "name": "Trident Bow Crossbow",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "trident_bridge_rush",
+    "name": "Trident Bridge Rush",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "trident_fireball_defence",
+    "name": "Trident Fireball Defence",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "trident_emerald_economy",
+    "name": "Trident Emerald Economy",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "trident_water_clutch",
+    "name": "Trident Water Clutch",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "trident_parkour_movement",
+    "name": "Trident Parkour Movement",
+    "family": "Trident",
+    "template": "trident",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "minecart_classic_expanded",
+    "name": "Minecart Classic",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "minecart_iron_beginner",
+    "name": "Minecart Iron Beginner",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "minecart_diamond_practice",
+    "name": "Minecart Diamond Practice",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "minecart_netherite_ranked",
+    "name": "Minecart Netherite Ranked",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "minecart_speed_pearl",
+    "name": "Minecart Speed Pearl",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "minecart_gapple_sustain",
+    "name": "Minecart Gapple Sustain",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "minecart_shield_defence",
+    "name": "Minecart Shield Defence",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "minecart_no_shield_aggressive",
+    "name": "Minecart No Shield Aggressive",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "minecart_combo_training",
+    "name": "Minecart Combo Training",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "minecart_debuff_control",
+    "name": "Minecart Debuff Control",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "minecart_knockback_spacing",
+    "name": "Minecart Knockback Spacing",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "minecart_lowgear_clutch",
+    "name": "Minecart Lowgear Clutch",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "minecart_diamond_gapple",
+    "name": "Minecart Diamond Gapple",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "minecart_iron_speed",
+    "name": "Minecart Iron Speed",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "minecart_totem_survival",
+    "name": "Minecart Totem Survival",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "minecart_nototem_risk",
+    "name": "Minecart No Totem Risk",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "minecart_anchor_control",
+    "name": "Minecart Anchor Control",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "minecart_obbyless_precision",
+    "name": "Minecart Obbyless Precision",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "minecart_bow_crossbow",
+    "name": "Minecart Bow Crossbow",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "minecart_bridge_rush",
+    "name": "Minecart Bridge Rush",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "minecart_fireball_defence",
+    "name": "Minecart Fireball Defence",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "minecart_emerald_economy",
+    "name": "Minecart Emerald Economy",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "minecart_water_clutch",
+    "name": "Minecart Water Clutch",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "minecart_parkour_movement",
+    "name": "Minecart Parkour Movement",
+    "family": "Minecart",
+    "template": "minecart",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "bow_classic_expanded",
+    "name": "Bow Classic",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "bow_iron_beginner",
+    "name": "Bow Iron Beginner",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "bow_diamond_practice",
+    "name": "Bow Diamond Practice",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "bow_netherite_ranked",
+    "name": "Bow Netherite Ranked",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "bow_speed_pearl",
+    "name": "Bow Speed Pearl",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "bow_gapple_sustain",
+    "name": "Bow Gapple Sustain",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "bow_shield_defence",
+    "name": "Bow Shield Defence",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "bow_no_shield_aggressive",
+    "name": "Bow No Shield Aggressive",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "bow_combo_training",
+    "name": "Bow Combo Training",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "bow_debuff_control",
+    "name": "Bow Debuff Control",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "bow_knockback_spacing",
+    "name": "Bow Knockback Spacing",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "bow_lowgear_clutch",
+    "name": "Bow Lowgear Clutch",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "bow_diamond_gapple",
+    "name": "Bow Diamond Gapple",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "bow_iron_speed",
+    "name": "Bow Iron Speed",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "bow_totem_survival",
+    "name": "Bow Totem Survival",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "bow_nototem_risk",
+    "name": "Bow No Totem Risk",
+    "family": "Bow",
+    "template": "bow",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "bow_anchor_control",
+    "name": "Bow Anchor Control",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "bow_obbyless_precision",
+    "name": "Bow Obbyless Precision",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "bow_bow_crossbow",
+    "name": "Bow Bow Crossbow",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "bow_bridge_rush",
+    "name": "Bow Bridge Rush",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "bow_fireball_defence",
+    "name": "Bow Fireball Defence",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "bow_emerald_economy",
+    "name": "Bow Emerald Economy",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "bow_water_clutch",
+    "name": "Bow Water Clutch",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "bow_parkour_movement",
+    "name": "Bow Parkour Movement",
+    "family": "Bow",
+    "template": "bow",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "bedwars_classic_expanded",
+    "name": "BedWars Classic",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "bedwars_iron_beginner",
+    "name": "BedWars Iron Beginner",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "bedwars_diamond_practice",
+    "name": "BedWars Diamond Practice",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "bedwars_netherite_ranked",
+    "name": "BedWars Netherite Ranked",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "bedwars_speed_pearl",
+    "name": "BedWars Speed Pearl",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "bedwars_gapple_sustain",
+    "name": "BedWars Gapple Sustain",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "bedwars_shield_defence",
+    "name": "BedWars Shield Defence",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "bedwars_no_shield_aggressive",
+    "name": "BedWars No Shield Aggressive",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "bedwars_combo_training",
+    "name": "BedWars Combo Training",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "bedwars_debuff_control",
+    "name": "BedWars Debuff Control",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "bedwars_knockback_spacing",
+    "name": "BedWars Knockback Spacing",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "bedwars_lowgear_clutch",
+    "name": "BedWars Lowgear Clutch",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "bedwars_diamond_gapple",
+    "name": "BedWars Diamond Gapple",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "bedwars_iron_speed",
+    "name": "BedWars Iron Speed",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "bedwars_totem_survival",
+    "name": "BedWars Totem Survival",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "bedwars_nototem_risk",
+    "name": "BedWars No Totem Risk",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "bedwars_anchor_control",
+    "name": "BedWars Anchor Control",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "bedwars_obbyless_precision",
+    "name": "BedWars Obbyless Precision",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "bedwars_bow_crossbow",
+    "name": "BedWars Bow Crossbow",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "bedwars_bridge_rush",
+    "name": "BedWars Bridge Rush",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "bedwars_fireball_defence",
+    "name": "BedWars Fireball Defence",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "bedwars_emerald_economy",
+    "name": "BedWars Emerald Economy",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "bedwars_water_clutch",
+    "name": "BedWars Water Clutch",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "bedwars_parkour_movement",
+    "name": "BedWars Parkour Movement",
+    "family": "BedWars",
+    "template": "bedwars",
+    "description": "Parkour and movement practice setup"
+  },
+  {
+    "id": "skywars_classic",
+    "name": "SkyWars Classic",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Classic balanced setup"
+  },
+  {
+    "id": "skywars_iron_beginner",
+    "name": "SkyWars Iron Beginner",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Lower gear beginner setup"
+  },
+  {
+    "id": "skywars_diamond_practice",
+    "name": "SkyWars Diamond Practice",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Diamond gear practice setup"
+  },
+  {
+    "id": "skywars_netherite_ranked",
+    "name": "SkyWars Netherite Ranked",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Ranked netherite setup"
+  },
+  {
+    "id": "skywars_speed_pearl",
+    "name": "SkyWars Speed Pearl",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Speed and pearl pressure setup"
+  },
+  {
+    "id": "skywars_gapple_sustain",
+    "name": "SkyWars Gapple Sustain",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Golden apple sustain setup"
+  },
+  {
+    "id": "skywars_shield_defence",
+    "name": "SkyWars Shield Defence",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Shield-focused defence setup"
+  },
+  {
+    "id": "skywars_no_shield_aggressive",
+    "name": "SkyWars No Shield Aggressive",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Aggressive no-shield setup"
+  },
+  {
+    "id": "skywars_combo_training",
+    "name": "SkyWars Combo Training",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Combo and movement training setup"
+  },
+  {
+    "id": "skywars_debuff_control",
+    "name": "SkyWars Debuff Control",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Debuff control setup"
+  },
+  {
+    "id": "skywars_knockback_spacing",
+    "name": "SkyWars Knockback Spacing",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Knockback and spacing practice setup"
+  },
+  {
+    "id": "skywars_lowgear_clutch",
+    "name": "SkyWars Lowgear Clutch",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Low gear clutch practice setup"
+  },
+  {
+    "id": "skywars_diamond_gapple",
+    "name": "SkyWars Diamond Gapple",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Diamond gear with extra healing"
+  },
+  {
+    "id": "skywars_iron_speed",
+    "name": "SkyWars Iron Speed",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Iron gear speed practice setup"
+  },
+  {
+    "id": "skywars_totem_survival",
+    "name": "SkyWars Totem Survival",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Totem survival practice setup"
+  },
+  {
+    "id": "skywars_nototem_risk",
+    "name": "SkyWars No Totem Risk",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "High-risk no-totem setup"
+  },
+  {
+    "id": "skywars_anchor_control",
+    "name": "SkyWars Anchor Control",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Anchor and glowstone practice setup"
+  },
+  {
+    "id": "skywars_obbyless_precision",
+    "name": "SkyWars Obbyless Precision",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Precision placement practice setup"
+  },
+  {
+    "id": "skywars_bow_crossbow",
+    "name": "SkyWars Bow Crossbow",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Bow and crossbow pressure setup"
+  },
+  {
+    "id": "skywars_bridge_rush",
+    "name": "SkyWars Bridge Rush",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Bridge and rush practice setup"
+  },
+  {
+    "id": "skywars_fireball_defence",
+    "name": "SkyWars Fireball Defence",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Fireball and defence practice setup"
+  },
+  {
+    "id": "skywars_emerald_economy",
+    "name": "SkyWars Emerald Economy",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Emerald and resource management setup"
+  },
+  {
+    "id": "skywars_water_clutch",
+    "name": "SkyWars Water Clutch",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Water clutch and recovery setup"
+  },
+  {
+    "id": "skywars_parkour_movement",
+    "name": "SkyWars Parkour Movement",
+    "family": "SkyWars",
+    "template": "skywars",
+    "description": "Parkour and movement practice setup"
+  }
+]

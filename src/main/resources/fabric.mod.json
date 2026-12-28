@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "pvppractice",
+  "version": "${version}",
+  "name": "PvP Practice AI",
+  "description": "A 1.21.11 Fabric PvP practice world generator, kit library and human-like fake-player training bots.",
+  "authors": [
+    "OpenAI"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.pvppractice.PvPPracticeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.7"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "project": "PvP Practice AI Fabric Mod",
+  "minecraft_version": "1.21.11",
+  "loader": "Fabric",
+  "java": "21",
+  "built_in_kits": 416,
+  "bot_feature_modifiers": 1024,
+  "world_folder_trigger": "PvP Practice",
+  "build_artifact": "build/libs/pvp-practice-ai-1.1.0.jar",
+  "compiled_in_preparation_environment": false,
+  "practice_platforms": 128,
+  "training_drills": 128,
+  "session_modes": 64,
+  "rule_mutators": 64,
+  "total_catalog_entries": 1824,
+  "bot_limit_default": "unlimited",
+  "bot_limit_configurable": true,
+  "version": "1.1.0-expanded"
+}

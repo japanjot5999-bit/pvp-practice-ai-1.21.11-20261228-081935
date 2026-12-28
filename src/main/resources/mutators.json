@@ -1,0 +1,450 @@
+[
+  {
+    "id": "low_gravity_light",
+    "name": "Low Gravity Light",
+    "category": "low_gravity",
+    "description": "Light intensity low gravity training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "high_gravity_light",
+    "name": "High Gravity Light",
+    "category": "high_gravity",
+    "description": "Light intensity high gravity training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "speed_boost_light",
+    "name": "Speed Boost Light",
+    "category": "speed_boost",
+    "description": "Light intensity speed boost training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "slow_movement_light",
+    "name": "Slow Movement Light",
+    "category": "slow_movement",
+    "description": "Light intensity slow movement training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "random_knockback_light",
+    "name": "Random Knockback Light",
+    "category": "random_knockback",
+    "description": "Light intensity random knockback training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "reduced_healing_light",
+    "name": "Reduced Healing Light",
+    "category": "reduced_healing",
+    "description": "Light intensity reduced healing training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "extra_healing_light",
+    "name": "Extra Healing Light",
+    "category": "extra_healing",
+    "description": "Light intensity extra healing training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "no_shield_light",
+    "name": "No Shield Light",
+    "category": "no_shield",
+    "description": "Light intensity no shield training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "limited_pearl_light",
+    "name": "Limited Pearl Light",
+    "category": "limited_pearl",
+    "description": "Light intensity limited pearl training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "infinite_pearl_light",
+    "name": "Infinite Pearl Light",
+    "category": "infinite_pearl",
+    "description": "Light intensity infinite pearl training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "low_gear_light",
+    "name": "Low Gear Light",
+    "category": "low_gear",
+    "description": "Light intensity low gear training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "high_gear_light",
+    "name": "High Gear Light",
+    "category": "high_gear",
+    "description": "Light intensity high gear training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "short_reach_light",
+    "name": "Short Reach Light",
+    "category": "short_reach",
+    "description": "Light intensity short reach training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "long_reach_light",
+    "name": "Long Reach Light",
+    "category": "long_reach",
+    "description": "Light intensity long reach training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "fast_cooldown_light",
+    "name": "Fast Cooldown Light",
+    "category": "fast_cooldown",
+    "description": "Light intensity fast cooldown training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "slow_cooldown_light",
+    "name": "Slow Cooldown Light",
+    "category": "slow_cooldown",
+    "description": "Light intensity slow cooldown training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "low_gravity_medium",
+    "name": "Low Gravity Medium",
+    "category": "low_gravity",
+    "description": "Medium intensity low gravity training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "high_gravity_medium",
+    "name": "High Gravity Medium",
+    "category": "high_gravity",
+    "description": "Medium intensity high gravity training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "speed_boost_medium",
+    "name": "Speed Boost Medium",
+    "category": "speed_boost",
+    "description": "Medium intensity speed boost training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "slow_movement_medium",
+    "name": "Slow Movement Medium",
+    "category": "slow_movement",
+    "description": "Medium intensity slow movement training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "random_knockback_medium",
+    "name": "Random Knockback Medium",
+    "category": "random_knockback",
+    "description": "Medium intensity random knockback training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "reduced_healing_medium",
+    "name": "Reduced Healing Medium",
+    "category": "reduced_healing",
+    "description": "Medium intensity reduced healing training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "extra_healing_medium",
+    "name": "Extra Healing Medium",
+    "category": "extra_healing",
+    "description": "Medium intensity extra healing training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "no_shield_medium",
+    "name": "No Shield Medium",
+    "category": "no_shield",
+    "description": "Medium intensity no shield training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "limited_pearl_medium",
+    "name": "Limited Pearl Medium",
+    "category": "limited_pearl",
+    "description": "Medium intensity limited pearl training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "infinite_pearl_medium",
+    "name": "Infinite Pearl Medium",
+    "category": "infinite_pearl",
+    "description": "Medium intensity infinite pearl training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "low_gear_medium",
+    "name": "Low Gear Medium",
+    "category": "low_gear",
+    "description": "Medium intensity low gear training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "high_gear_medium",
+    "name": "High Gear Medium",
+    "category": "high_gear",
+    "description": "Medium intensity high gear training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "short_reach_medium",
+    "name": "Short Reach Medium",
+    "category": "short_reach",
+    "description": "Medium intensity short reach training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "long_reach_medium",
+    "name": "Long Reach Medium",
+    "category": "long_reach",
+    "description": "Medium intensity long reach training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "fast_cooldown_medium",
+    "name": "Fast Cooldown Medium",
+    "category": "fast_cooldown",
+    "description": "Medium intensity fast cooldown training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "slow_cooldown_medium",
+    "name": "Slow Cooldown Medium",
+    "category": "slow_cooldown",
+    "description": "Medium intensity slow cooldown training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "low_gravity_heavy",
+    "name": "Low Gravity Heavy",
+    "category": "low_gravity",
+    "description": "Heavy intensity low gravity training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "high_gravity_heavy",
+    "name": "High Gravity Heavy",
+    "category": "high_gravity",
+    "description": "Heavy intensity high gravity training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "speed_boost_heavy",
+    "name": "Speed Boost Heavy",
+    "category": "speed_boost",
+    "description": "Heavy intensity speed boost training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "slow_movement_heavy",
+    "name": "Slow Movement Heavy",
+    "category": "slow_movement",
+    "description": "Heavy intensity slow movement training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "random_knockback_heavy",
+    "name": "Random Knockback Heavy",
+    "category": "random_knockback",
+    "description": "Heavy intensity random knockback training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "reduced_healing_heavy",
+    "name": "Reduced Healing Heavy",
+    "category": "reduced_healing",
+    "description": "Heavy intensity reduced healing training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "extra_healing_heavy",
+    "name": "Extra Healing Heavy",
+    "category": "extra_healing",
+    "description": "Heavy intensity extra healing training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "no_shield_heavy",
+    "name": "No Shield Heavy",
+    "category": "no_shield",
+    "description": "Heavy intensity no shield training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "limited_pearl_heavy",
+    "name": "Limited Pearl Heavy",
+    "category": "limited_pearl",
+    "description": "Heavy intensity limited pearl training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "infinite_pearl_heavy",
+    "name": "Infinite Pearl Heavy",
+    "category": "infinite_pearl",
+    "description": "Heavy intensity infinite pearl training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "low_gear_heavy",
+    "name": "Low Gear Heavy",
+    "category": "low_gear",
+    "description": "Heavy intensity low gear training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "high_gear_heavy",
+    "name": "High Gear Heavy",
+    "category": "high_gear",
+    "description": "Heavy intensity high gear training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "short_reach_heavy",
+    "name": "Short Reach Heavy",
+    "category": "short_reach",
+    "description": "Heavy intensity short reach training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "long_reach_heavy",
+    "name": "Long Reach Heavy",
+    "category": "long_reach",
+    "description": "Heavy intensity long reach training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "fast_cooldown_heavy",
+    "name": "Fast Cooldown Heavy",
+    "category": "fast_cooldown",
+    "description": "Heavy intensity fast cooldown training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "slow_cooldown_heavy",
+    "name": "Slow Cooldown Heavy",
+    "category": "slow_cooldown",
+    "description": "Heavy intensity slow cooldown training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "low_gravity_chaotic",
+    "name": "Low Gravity Chaotic",
+    "category": "low_gravity",
+    "description": "Chaotic intensity low gravity training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "high_gravity_chaotic",
+    "name": "High Gravity Chaotic",
+    "category": "high_gravity",
+    "description": "Chaotic intensity high gravity training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "speed_boost_chaotic",
+    "name": "Speed Boost Chaotic",
+    "category": "speed_boost",
+    "description": "Chaotic intensity speed boost training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "slow_movement_chaotic",
+    "name": "Slow Movement Chaotic",
+    "category": "slow_movement",
+    "description": "Chaotic intensity slow movement training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "random_knockback_chaotic",
+    "name": "Random Knockback Chaotic",
+    "category": "random_knockback",
+    "description": "Chaotic intensity random knockback training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "reduced_healing_chaotic",
+    "name": "Reduced Healing Chaotic",
+    "category": "reduced_healing",
+    "description": "Chaotic intensity reduced healing training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "extra_healing_chaotic",
+    "name": "Extra Healing Chaotic",
+    "category": "extra_healing",
+    "description": "Chaotic intensity extra healing training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "no_shield_chaotic",
+    "name": "No Shield Chaotic",
+    "category": "no_shield",
+    "description": "Chaotic intensity no shield training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "limited_pearl_chaotic",
+    "name": "Limited Pearl Chaotic",
+    "category": "limited_pearl",
+    "description": "Chaotic intensity limited pearl training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "infinite_pearl_chaotic",
+    "name": "Infinite Pearl Chaotic",
+    "category": "infinite_pearl",
+    "description": "Chaotic intensity infinite pearl training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "low_gear_chaotic",
+    "name": "Low Gear Chaotic",
+    "category": "low_gear",
+    "description": "Chaotic intensity low gear training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "high_gear_chaotic",
+    "name": "High Gear Chaotic",
+    "category": "high_gear",
+    "description": "Chaotic intensity high gear training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "short_reach_chaotic",
+    "name": "Short Reach Chaotic",
+    "category": "short_reach",
+    "description": "Chaotic intensity short reach training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "long_reach_chaotic",
+    "name": "Long Reach Chaotic",
+    "category": "long_reach",
+    "description": "Chaotic intensity long reach training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "fast_cooldown_chaotic",
+    "name": "Fast Cooldown Chaotic",
+    "category": "fast_cooldown",
+    "description": "Chaotic intensity fast cooldown training rule.",
+    "default_enabled": false
+  },
+  {
+    "id": "slow_cooldown_chaotic",
+    "name": "Slow Cooldown Chaotic",
+    "category": "slow_cooldown",
+    "description": "Chaotic intensity slow cooldown training rule.",
+    "default_enabled": false
+  }
+]

@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "hub",
+    "name": "Central Hub",
+    "theme": "stone",
+    "layout": "square",
+    "difficulty": "Beginner",
+    "description": "Beginner square platform with stone citadel theme."
+  },
+  {
+    "id": "platform_002",
+    "name": "Obsidian Rift Square 002",
+    "theme": "obsidian",
+    "layout": "square",
+    "difficulty": "Intermediate",
+    "description": "Intermediate square platform with obsidian rift theme."
+  },
+  {
+    "id": "platform_003",
+    "name": "Desert Coliseum Square 003",
+    "theme": "desert",
+    "layout": "square",
+    "difficulty": "Advanced",
+    "description": "Advanced square platform with desert coliseum theme."
+  },
+  {
+    "id": "platform_004",
+    "name": "Frozen Ring Square 004",
+    "theme": "ice",
+    "layout": "square",
+    "difficulty": "Expert",
+    "description": "Expert square platform with frozen ring theme."
+  },
+  {
+    "id": "platform_005",
+    "name": "Ocean Temple Square 005",
+    "theme": "ocean",
+    "layout": "square",
+    "difficulty": "Beginner",
+    "description": "Beginner square platform with ocean temple theme."
+  },
+  {
+    "id": "platform_006",
+    "name": "Nether Forge Square 006",
+    "theme": "nether",
+    "layout": "square",
+    "difficulty": "Intermediate",
+    "description": "Intermediate square platform with nether forge theme."
+  },
+  {
+    "id": "platform_007",
+    "name": "Crimson Arena Square 007",
+    "theme": "crimson",
+    "layout": "square",
+    "difficulty": "Advanced",
+    "description": "Advanced square platform with crimson arena theme."
+  },
+  {
+    "id": "platform_008",
+    "name": "Warped Arena Square 008",
+    "theme": "warped",
+    "layout": "square",
+    "difficulty": "Expert",
+    "description": "Expert square platform with warped arena theme."
+  },
+  {
+    "id": "platform_009",
+    "name": "End Citadel Square 009",
+    "theme": "end",
+    "layout": "square",
+    "difficulty": "Beginner",
+    "description": "Beginner square platform with end citadel theme."
+  },
+  {
+    "id": "platform_010",
+    "name": "Amethyst Vault Square 010",
+    "theme": "amethyst",
+    "layout": "square",
+    "difficulty": "Intermediate",
+    "description": "Intermediate square platform with amethyst vault theme."
+  },
+  {
+    "id": "platform_011",
+    "name": "Copper Works Square 011",
+    "theme": "copper",
+    "layout": "square",
+    "difficulty": "Advanced",
+    "description": "Advanced square platform with copper works theme."
+  },
+  {
+    "id": "platform_012",
+    "name": "Overgrown Ruins Square 012",
+    "theme": "moss",
+    "layout": "square",
+    "difficulty": "Expert",
+    "description": "Expert square platform with overgrown ruins theme."
+  },
+  {
+    "id": "platform_013",
+    "name": "Cherry Garden Square 013",
+    "theme": "cherry",
+    "layout": "square",
+    "difficulty": "Beginner",
+    "description": "Beginner square platform with cherry garden theme."
+  },
+  {
+    "id": "platform_014",
+    "name": "Deep Dark Pit Square 014",
+    "theme": "deepdark",
+    "layout": "square",
+    "difficulty": "Intermediate",
+    "description": "Intermediate square platform with deep dark pit theme."
+  },
+  {
+    "id": "platform_015",
+    "name": "Quartz Palace Square 015",
+    "theme": "quartz",
+    "layout": "square",
+    "difficulty": "Advanced",
+    "description": "Advanced square platform with quartz palace theme."
+  },
+  {
+    "id": "platform_016",
+    "name": "Mud Bastion Square 016",
+    "theme": "mud",
+    "layout": "square",
+    "difficulty": "Expert",
+    "description": "Expert square platform with mud bastion theme."
+  },
+  {
+    "id": "platform_017",
+    "name": "Stone Citadel Circle 017",
+    "theme": "stone",
+    "layout": "circle",
+    "difficulty": "Beginner",
+    "description": "Beginner circle platform with stone citadel theme."
+  },
+  {
+    "id": "platform_018",
+    "name": "Obsidian Rift Circle 018",
+    "theme": "obsidian",
+    "layout": "circle",
+    "difficulty": "Intermediate",
+    "description": "Intermediate circle platform with obsidian rift theme."
+  },
+  {
+    "id": "platform_019",
+    "name": "Desert Coliseum Circle 019",
+    "theme": "desert",
+    "layout": "circle",
+    "difficulty": "Advanced",
+    "description": "Advanced circle platform with desert coliseum theme."
+  },
+  {
+    "id": "platform_020",
+    "name": "Frozen Ring Circle 020",
+    "theme": "ice",
+    "layout": "circle",
+    "difficulty": "Expert",
+    "description": "Expert circle platform with frozen ring theme."
+  },
+  {
+    "id": "platform_021",
+    "name": "Ocean Temple Circle 021",
+    "theme": "ocean",
+    "layout": "circle",
+    "difficulty": "Beginner",
+    "description": "Beginner circle platform with ocean temple theme."
+  },
+  {
+    "id": "platform_022",
+    "name": "Nether Forge Circle 022",
+    "theme": "nether",
+    "layout": "circle",
+    "difficulty": "Intermediate",
+    "description": "Intermediate circle platform with nether forge theme."
+  },
+  {
+    "id": "platform_023",
+    "name": "Crimson Arena Circle 023",
+    "theme": "crimson",
+    "layout": "circle",
+    "difficulty": "Advanced",
+    "description": "Advanced circle platform with crimson arena theme."
+  },
+  {
+    "id": "platform_024",
+    "name": "Warped Arena Circle 024",
+    "theme": "warped",
+    "layout": "circle",
+    "difficulty": "Expert",
+    "description": "Expert circle platform with warped arena theme."
+  },
+  {
+    "id": "platform_025",
+    "name": "End Citadel Circle 025",
+    "theme": "end",
+    "layout": "circle",
+    "difficulty": "Beginner",
+    "description": "Beginner circle platform with end citadel theme."
+  },
+  {
+    "id": "platform_026",
+    "name": "Amethyst Vault Circle 026",
+    "theme": "amethyst",
+    "layout": "circle",
+    "difficulty": "Intermediate",
+    "description": "Intermediate circle platform with amethyst vault theme."
+  },
+  {
+    "id": "platform_027",
+    "name": "Copper Works Circle 027",
+    "theme": "copper",
+    "layout": "circle",
+    "difficulty": "Advanced",
+    "description": "Advanced circle platform with copper works theme."
+  },
+  {
+    "id": "platform_028",
+    "name": "Overgrown Ruins Circle 028",
+    "theme": "moss",
+    "layout": "circle",
+    "difficulty": "Expert",
+    "description": "Expert circle platform with overgrown ruins theme."
+  },
+  {
+    "id": "platform_029",
+    "name": "Cherry Garden Circle 029",
+    "theme": "cherry",
+    "layout": "circle",
+    "difficulty": "Beginner",
+    "description": "Beginner circle platform with cherry garden theme."
+  },
+  {
+    "id": "platform_030",
+    "name": "Deep Dark Pit Circle 030",
+    "theme": "deepdark",
+    "layout": "circle",
+    "difficulty": "Intermediate",
+    "description": "Intermediate circle platform with deep dark pit theme."
+  },
+  {
+    "id": "platform_031",
+    "name": "Quartz Palace Circle 031",
+    "theme": "quartz",
+    "layout": "circle",
+    "difficulty": "Advanced",
+    "description": "Advanced circle platform with quartz palace theme."
+  },
+  {
+    "id": "platform_032",
+    "name": "Mud Bastion Circle 032",
+    "theme": "mud",
+    "layout": "circle",
+    "difficulty": "Expert",
+    "description": "Expert circle platform with mud bastion theme."
+  },
+  {
+    "id": "platform_033",
+    "name": "Stone Citadel Ring 033",
+    "theme": "stone",
+    "layout": "ring",
+    "difficulty": "Beginner",
+    "description": "Beginner ring platform with stone citadel theme."
+  },
+  {
+    "id": "platform_034",
+    "name": "Obsidian Rift Ring 034",
+    "theme": "obsidian",
+    "layout": "ring",
+    "difficulty": "Intermediate",
+    "description": "Intermediate ring platform with obsidian rift theme."
+  },
+  {
+    "id": "platform_035",
+    "name": "Desert Coliseum Ring 035",
+    "theme": "desert",
+    "layout": "ring",
+    "difficulty": "Advanced",
+    "description": "Advanced ring platform with desert coliseum theme."
+  },
+  {
+    "id": "platform_036",
+    "name": "Frozen Ring Ring 036",
+    "theme": "ice",
+    "layout": "ring",
+    "difficulty": "Expert",
+    "description": "Expert ring platform with frozen ring theme."
+  },
+  {
+    "id": "platform_037",
+    "name": "Ocean Temple Ring 037",
+    "theme": "ocean",
+    "layout": "ring",
+    "difficulty": "Beginner",
+    "description": "Beginner ring platform with ocean temple theme."
+  },
+  {
+    "id": "platform_038",
+    "name": "Nether Forge Ring 038",
+    "theme": "nether",
+    "layout": "ring",
+    "difficulty": "Intermediate",
+    "description": "Intermediate ring platform with nether forge theme."
+  },
+  {
+    "id": "platform_039",
+    "name": "Crimson Arena Ring 039",
+    "theme": "crimson",
+    "layout": "ring",
+    "difficulty": "Advanced",
+    "description": "Advanced ring platform with crimson arena theme."
+  },
+  {
+    "id": "platform_040",
+    "name": "Warped Arena Ring 040",
+    "theme": "warped",
+    "layout": "ring",
+    "difficulty": "Expert",
+    "description": "Expert ring platform with warped arena theme."
+  },
+  {
+    "id": "platform_041",
+    "name": "End Citadel Ring 041",
+    "theme": "end",
+    "layout": "ring",
+    "difficulty": "Beginner",
+    "description": "Beginner ring platform with end citadel theme."
+  },
+  {
+    "id": "platform_042",
+    "name": "Amethyst Vault Ring 042",
+    "theme": "amethyst",
+    "layout": "ring",
+    "difficulty": "Intermediate",
+    "description": "Intermediate ring platform with amethyst vault theme."
+  },
+  {
+    "id": "platform_043",
+    "name": "Copper Works Ring 043",
+    "theme": "copper",
+    "layout": "ring",
+    "difficulty": "Advanced",
+    "description": "Advanced ring platform with copper works theme."
+  },
+  {
+    "id": "platform_044",
+    "name": "Overgrown Ruins Ring 044",
+    "theme": "moss",
+    "layout": "ring",
+    "difficulty": "Expert",
+    "description": "Expert ring platform with overgrown ruins theme."
+  },
+  {
+    "id": "platform_045",
+    "name": "Cherry Garden Ring 045",
+    "theme": "cherry",
+    "layout": "ring",
+    "difficulty": "Beginner",
+    "description": "Beginner ring platform with cherry garden theme."
+  },
+  {
+    "id": "platform_046",
+    "name": "Deep Dark Pit Ring 046",
+    "theme": "deepdark",
+    "layout": "ring",
+    "difficulty": "Intermediate",
+    "description": "Intermediate ring platform with deep dark pit theme."
+  },
+  {
+    "id": "platform_047",
+    "name": "Quartz Palace Ring 047",
+    "theme": "quartz",
+    "layout": "ring",
+    "difficulty": "Advanced",
+    "description": "Advanced ring platform with quartz palace theme."
+  },
+  {
+    "id": "platform_048",
+    "name": "Mud Bastion Ring 048",
+    "theme": "mud",
+    "layout": "ring",
+    "difficulty": "Expert",
+    "description": "Expert ring platform with mud bastion theme."
+  },
+  {
+    "id": "platform_049",
+    "name": "Stone Citadel Bridge 049",
+    "theme": "stone",
+    "layout": "bridge",
+    "difficulty": "Beginner",
+    "description": "Beginner bridge platform with stone citadel theme."
+  },
+  {
+    "id": "platform_050",
+    "name": "Obsidian Rift Bridge 050",
+    "theme": "obsidian",
+    "layout": "bridge",
+    "difficulty": "Intermediate",
+    "description": "Intermediate bridge platform with obsidian rift theme."
+  },
+  {
+    "id": "platform_051",
+    "name": "Desert Coliseum Bridge 051",
+    "theme": "desert",
+    "layout": "bridge",
+    "difficulty": "Advanced",
+    "description": "Advanced bridge platform with desert coliseum theme."
+  },
+  {
+    "id": "platform_052",
+    "name": "Frozen Ring Bridge 052",
+    "theme": "ice",
+    "layout": "bridge",
+    "difficulty": "Expert",
+    "description": "Expert bridge platform with frozen ring theme."
+  },
+  {
+    "id": "platform_053",
+    "name": "Ocean Temple Bridge 053",
+    "theme": "ocean",
+    "layout": "bridge",
+    "difficulty": "Beginner",
+    "description": "Beginner bridge platform with ocean temple theme."
+  },
+  {
+    "id": "platform_054",
+    "name": "Nether Forge Bridge 054",
+    "theme": "nether",
+    "layout": "bridge",
+    "difficulty": "Intermediate",
+    "description": "Intermediate bridge platform with nether forge theme."
+  },
+  {
+    "id": "platform_055",
+    "name": "Crimson Arena Bridge 055",
+    "theme": "crimson",
+    "layout": "bridge",
+    "difficulty": "Advanced",
+    "description": "Advanced bridge platform with crimson arena theme."
+  },
+  {
+    "id": "platform_056",
+    "name": "Warped Arena Bridge 056",
+    "theme": "warped",
+    "layout": "bridge",
+    "difficulty": "Expert",
+    "description": "Expert bridge platform with warped arena theme."
+  },
+  {
+    "id": "platform_057",
+    "name": "End Citadel Bridge 057",
+    "theme": "end",
+    "layout": "bridge",
+    "difficulty": "Beginner",
+    "description": "Beginner bridge platform with end citadel theme."
+  },
+  {
+    "id": "platform_058",
+    "name": "Amethyst Vault Bridge 058",
+    "theme": "amethyst",
+    "layout": "bridge",
+    "difficulty": "Intermediate",
+    "description": "Intermediate bridge platform with amethyst vault theme."
+  },
+  {
+    "id": "platform_059",
+    "name": "Copper Works Bridge 059",
+    "theme": "copper",
+    "layout": "bridge",
+    "difficulty": "Advanced",
+    "description": "Advanced bridge platform with copper works theme."
+  },
+  {
+    "id": "platform_060",
+    "name": "Overgrown Ruins Bridge 060",
+    "theme": "moss",
+    "layout": "bridge",
+    "difficulty": "Expert",
+    "description": "Expert bridge platform with overgrown ruins theme."
+  },
+  {
+    "id": "platform_061",
+    "name": "Cherry Garden Bridge 061",
+    "theme": "cherry",
+    "layout": "bridge",
+    "difficulty": "Beginner",
+    "description": "Beginner bridge platform with cherry garden theme."
+  },
+  {
+    "id": "platform_062",
+    "name": "Deep Dark Pit Bridge 062",
+    "theme": "deepdark",
+    "layout": "bridge",
+    "difficulty": "Intermediate",
+    "description": "Intermediate bridge platform with deep dark pit theme."
+  },
+  {
+    "id": "platform_063",
+    "name": "Quartz Palace Bridge 063",
+    "theme": "quartz",
+    "layout": "bridge",
+    "difficulty": "Advanced",
+    "description": "Advanced bridge platform with quartz palace theme."
+  },
+  {
+    "id": "platform_064",
+    "name": "Mud Bastion Bridge 064",
+    "theme": "mud",
+    "layout": "bridge",
+    "difficulty": "Expert",
+    "description": "Expert bridge platform with mud bastion theme."
+  },
+  {
+    "id": "platform_065",
+    "name": "Stone Citadel Islands 065",
+    "theme": "stone",
+    "layout": "islands",
+    "difficulty": "Beginner",
+    "description": "Beginner islands platform with stone citadel theme."
+  },
+  {
+    "id": "platform_066",
+    "name": "Obsidian Rift Islands 066",
+    "theme": "obsidian",
+    "layout": "islands",
+    "difficulty": "Intermediate",
+    "description": "Intermediate islands platform with obsidian rift theme."
+  },
+  {
+    "id": "platform_067",
+    "name": "Desert Coliseum Islands 067",
+    "theme": "desert",
+    "layout": "islands",
+    "difficulty": "Advanced",
+    "description": "Advanced islands platform with desert coliseum theme."
+  },
+  {
+    "id": "platform_068",
+    "name": "Frozen Ring Islands 068",
+    "theme": "ice",
+    "layout": "islands",
+    "difficulty": "Expert",
+    "description": "Expert islands platform with frozen ring theme."
+  },
+  {
+    "id": "platform_069",
+    "name": "Ocean Temple Islands 069",
+    "theme": "ocean",
+    "layout": "islands",
+    "difficulty": "Beginner",
+    "description": "Beginner islands platform with ocean temple theme."
+  },
+  {
+    "id": "platform_070",
+    "name": "Nether Forge Islands 070",
+    "theme": "nether",
+    "layout": "islands",
+    "difficulty": "Intermediate",
+    "description": "Intermediate islands platform with nether forge theme."
+  },
+  {
+    "id": "platform_071",
+    "name": "Crimson Arena Islands 071",
+    "theme": "crimson",
+    "layout": "islands",
+    "difficulty": "Advanced",
+    "description": "Advanced islands platform with crimson arena theme."
+  },
+  {
+    "id": "platform_072",
+    "name": "Warped Arena Islands 072",
+    "theme": "warped",
+    "layout": "islands",
+    "difficulty": "Expert",
+    "description": "Expert islands platform with warped arena theme."
+  },
+  {
+    "id": "platform_073",
+    "name": "End Citadel Islands 073",
+    "theme": "end",
+    "layout": "islands",
+    "difficulty": "Beginner",
+    "description": "Beginner islands platform with end citadel theme."
+  },
+  {
+    "id": "platform_074",
+    "name": "Amethyst Vault Islands 074",
+    "theme": "amethyst",
+    "layout": "islands",
+    "difficulty": "Intermediate",
+    "description": "Intermediate islands platform with amethyst vault theme."
+  },
+  {
+    "id": "platform_075",
+    "name": "Copper Works Islands 075",
+    "theme": "copper",
+    "layout": "islands",
+    "difficulty": "Advanced",
+    "description": "Advanced islands platform with copper works theme."
+  },
+  {
+    "id": "platform_076",
+    "name": "Overgrown Ruins Islands 076",
+    "theme": "moss",
+    "layout": "islands",
+    "difficulty": "Expert",
+    "description": "Expert islands platform with overgrown ruins theme."
+  },
+  {
+    "id": "platform_077",
+    "name": "Cherry Garden Islands 077",
+    "theme": "cherry",
+    "layout": "islands",
+    "difficulty": "Beginner",
+    "description": "Beginner islands platform with cherry garden theme."
+  },
+  {
+    "id": "platform_078",
+    "name": "Deep Dark Pit Islands 078",
+    "theme": "deepdark",
+    "layout": "islands",
+    "difficulty": "Intermediate",
+    "description": "Intermediate islands platform with deep dark pit theme."
+  },
+  {
+    "id": "platform_079",
+    "name": "Quartz Palace Islands 079",
+    "theme": "quartz",
+    "layout": "islands",
+    "difficulty": "Advanced",
+    "description": "Advanced islands platform with quartz palace theme."
+  },
+  {
+    "id": "platform_080",
+    "name": "Mud Bastion Islands 080",
+    "theme": "mud",
+    "layout": "islands",
+    "difficulty": "Expert",
+    "description": "Expert islands platform with mud bastion theme."
+  },
+  {
+    "id": "platform_081",
+    "name": "Stone Citadel Pillars 081",
+    "theme": "stone",
+    "layout": "pillars",
+    "difficulty": "Beginner",
+    "description": "Beginner pillars platform with stone citadel theme."
+  },
+  {
+    "id": "platform_082",
+    "name": "Obsidian Rift Pillars 082",
+    "theme": "obsidian",
+    "layout": "pillars",
+    "difficulty": "Intermediate",
+    "description": "Intermediate pillars platform with obsidian rift theme."
+  },
+  {
+    "id": "platform_083",
+    "name": "Desert Coliseum Pillars 083",
+    "theme": "desert",
+    "layout": "pillars",
+    "difficulty": "Advanced",
+    "description": "Advanced pillars platform with desert coliseum theme."
+  },
+  {
+    "id": "platform_084",
+    "name": "Frozen Ring Pillars 084",
+    "theme": "ice",
+    "layout": "pillars",
+    "difficulty": "Expert",
+    "description": "Expert pillars platform with frozen ring theme."
+  },
+  {
+    "id": "platform_085",
+    "name": "Ocean Temple Pillars 085",
+    "theme": "ocean",
+    "layout": "pillars",
+    "difficulty": "Beginner",
+    "description": "Beginner pillars platform with ocean temple theme."
+  },
+  {
+    "id": "platform_086",
+    "name": "Nether Forge Pillars 086",
+    "theme": "nether",
+    "layout": "pillars",
+    "difficulty": "Intermediate",
+    "description": "Intermediate pillars platform with nether forge theme."
+  },
+  {
+    "id": "platform_087",
+    "name": "Crimson Arena Pillars 087",
+    "theme": "crimson",
+    "layout": "pillars",
+    "difficulty": "Advanced",
+    "description": "Advanced pillars platform with crimson arena theme."
+  },
+  {
+    "id": "platform_088",
+    "name": "Warped Arena Pillars 088",
+    "theme": "warped",
+    "layout": "pillars",
+    "difficulty": "Expert",
+    "description": "Expert pillars platform with warped arena theme."
+  },
+  {
+    "id": "platform_089",
+    "name": "End Citadel Pillars 089",
+    "theme": "end",
+    "layout": "pillars",
+    "difficulty": "Beginner",
+    "description": "Beginner pillars platform with end citadel theme."
+  },
+  {
+    "id": "platform_090",
+    "name": "Amethyst Vault Pillars 090",
+    "theme": "amethyst",
+    "layout": "pillars",
+    "difficulty": "Intermediate",
+    "description": "Intermediate pillars platform with amethyst vault theme."
+  },
+  {
+    "id": "platform_091",
+    "name": "Copper Works Pillars 091",
+    "theme": "copper",
+    "layout": "pillars",
+    "difficulty": "Advanced",
+    "description": "Advanced pillars platform with copper works theme."
+  },
+  {
+    "id": "platform_092",
+    "name": "Overgrown Ruins Pillars 092",
+    "theme": "moss",
+    "layout": "pillars",
+    "difficulty": "Expert",
+    "description": "Expert pillars platform with overgrown ruins theme."
+  },
+  {
+    "id": "platform_093",
+    "name": "Cherry Garden Pillars 093",
+    "theme": "cherry",
+    "layout": "pillars",
+    "difficulty": "Beginner",
+    "description": "Beginner pillars platform with cherry garden theme."
+  },
+  {
+    "id": "platform_094",
+    "name": "Deep Dark Pit Pillars 094",
+    "theme": "deepdark",
+    "layout": "pillars",
+    "difficulty": "Intermediate",
+    "description": "Intermediate pillars platform with deep dark pit theme."
+  },
+  {
+    "id": "platform_095",
+    "name": "Quartz Palace Pillars 095",
+    "theme": "quartz",
+    "layout": "pillars",
+    "difficulty": "Advanced",
+    "description": "Advanced pillars platform with quartz palace theme."
+  },
+  {
+    "id": "platform_096",
+    "name": "Mud Bastion Pillars 096",
+    "theme": "mud",
+    "layout": "pillars",
+    "difficulty": "Expert",
+    "description": "Expert pillars platform with mud bastion theme."
+  },
+  {
+    "id": "platform_097",
+    "name": "Stone Citadel Parkour 097",
+    "theme": "stone",
+    "layout": "parkour",
+    "difficulty": "Beginner",
+    "description": "Beginner parkour platform with stone citadel theme."
+  },
+  {
+    "id": "platform_098",
+    "name": "Obsidian Rift Parkour 098",
+    "theme": "obsidian",
+    "layout": "parkour",
+    "difficulty": "Intermediate",
+    "description": "Intermediate parkour platform with obsidian rift theme."
+  },
+  {
+    "id": "platform_099",
+    "name": "Desert Coliseum Parkour 099",
+    "theme": "desert",
+    "layout": "parkour",
+    "difficulty": "Advanced",
+    "description": "Advanced parkour platform with desert coliseum theme."
+  },
+  {
+    "id": "platform_100",
+    "name": "Frozen Ring Parkour 100",
+    "theme": "ice",
+    "layout": "parkour",
+    "difficulty": "Expert",
+    "description": "Expert parkour platform with frozen ring theme."
+  },
+  {
+    "id": "platform_101",
+    "name": "Ocean Temple Parkour 101",
+    "theme": "ocean",
+    "layout": "parkour",
+    "difficulty": "Beginner",
+    "description": "Beginner parkour platform with ocean temple theme."
+  },
+  {
+    "id": "platform_102",
+    "name": "Nether Forge Parkour 102",
+    "theme": "nether",
+    "layout": "parkour",
+    "difficulty": "Intermediate",
+    "description": "Intermediate parkour platform with nether forge theme."
+  },
+  {
+    "id": "platform_103",
+    "name": "Crimson Arena Parkour 103",
+    "theme": "crimson",
+    "layout": "parkour",
+    "difficulty": "Advanced",
+    "description": "Advanced parkour platform with crimson arena theme."
+  },
+  {
+    "id": "platform_104",
+    "name": "Warped Arena Parkour 104",
+    "theme": "warped",
+    "layout": "parkour",
+    "difficulty": "Expert",
+    "description": "Expert parkour platform with warped arena theme."
+  },
+  {
+    "id": "platform_105",
+    "name": "End Citadel Parkour 105",
+    "theme": "end",
+    "layout": "parkour",
+    "difficulty": "Beginner",
+    "description": "Beginner parkour platform with end citadel theme."
+  },
+  {
+    "id": "platform_106",
+    "name": "Amethyst Vault Parkour 106",
+    "theme": "amethyst",
+    "layout": "parkour",
+    "difficulty": "Intermediate",
+    "description": "Intermediate parkour platform with amethyst vault theme."
+  },
+  {
+    "id": "platform_107",
+    "name": "Copper Works Parkour 107",
+    "theme": "copper",
+    "layout": "parkour",
+    "difficulty": "Advanced",
+    "description": "Advanced parkour platform with copper works theme."
+  },
+  {
+    "id": "platform_108",
+    "name": "Overgrown Ruins Parkour 108",
+    "theme": "moss",
+    "layout": "parkour",
+    "difficulty": "Expert",
+    "description": "Expert parkour platform with overgrown ruins theme."
+  },
+  {
+    "id": "platform_109",
+    "name": "Cherry Garden Parkour 109",
+    "theme": "cherry",
+    "layout": "parkour",
+    "difficulty": "Beginner",
+    "description": "Beginner parkour platform with cherry garden theme."
+  },
+  {
+    "id": "platform_110",
+    "name": "Deep Dark Pit Parkour 110",
+    "theme": "deepdark",
+    "layout": "parkour",
+    "difficulty": "Intermediate",
+    "description": "Intermediate parkour platform with deep dark pit theme."
+  },
+  {
+    "id": "platform_111",
+    "name": "Quartz Palace Parkour 111",
+    "theme": "quartz",
+    "layout": "parkour",
+    "difficulty": "Advanced",
+    "description": "Advanced parkour platform with quartz palace theme."
+  },
+  {
+    "id": "platform_112",
+    "name": "Mud Bastion Parkour 112",
+    "theme": "mud",
+    "layout": "parkour",
+    "difficulty": "Expert",
+    "description": "Expert parkour platform with mud bastion theme."
+  },
+  {
+    "id": "platform_113",
+    "name": "Stone Citadel Zigzag 113",
+    "theme": "stone",
+    "layout": "zigzag",
+    "difficulty": "Beginner",
+    "description": "Beginner zigzag platform with stone citadel theme."
+  },
+  {
+    "id": "platform_114",
+    "name": "Obsidian Rift Zigzag 114",
+    "theme": "obsidian",
+    "layout": "zigzag",
+    "difficulty": "Intermediate",
+    "description": "Intermediate zigzag platform with obsidian rift theme."
+  },
+  {
+    "id": "platform_115",
+    "name": "Desert Coliseum Zigzag 115",
+    "theme": "desert",
+    "layout": "zigzag",
+    "difficulty": "Advanced",
+    "description": "Advanced zigzag platform with desert coliseum theme."
+  },
+  {
+    "id": "platform_116",
+    "name": "Frozen Ring Zigzag 116",
+    "theme": "ice",
+    "layout": "zigzag",
+    "difficulty": "Expert",
+    "description": "Expert zigzag platform with frozen ring theme."
+  },
+  {
+    "id": "platform_117",
+    "name": "Ocean Temple Zigzag 117",
+    "theme": "ocean",
+    "layout": "zigzag",
+    "difficulty": "Beginner",
+    "description": "Beginner zigzag platform with ocean temple theme."
+  },
+  {
+    "id": "platform_118",
+    "name": "Nether Forge Zigzag 118",
+    "theme": "nether",
+    "layout": "zigzag",
+    "difficulty": "Intermediate",
+    "description": "Intermediate zigzag platform with nether forge theme."
+  },
+  {
+    "id": "platform_119",
+    "name": "Crimson Arena Zigzag 119",
+    "theme": "crimson",
+    "layout": "zigzag",
+    "difficulty": "Advanced",
+    "description": "Advanced zigzag platform with crimson arena theme."
+  },
+  {
+    "id": "platform_120",
+    "name": "Warped Arena Zigzag 120",
+    "theme": "warped",
+    "layout": "zigzag",
+    "difficulty": "Expert",
+    "description": "Expert zigzag platform with warped arena theme."
+  },
+  {
+    "id": "platform_121",
+    "name": "End Citadel Zigzag 121",
+    "theme": "end",
+    "layout": "zigzag",
+    "difficulty": "Beginner",
+    "description": "Beginner zigzag platform with end citadel theme."
+  },
+  {
+    "id": "platform_122",
+    "name": "Amethyst Vault Zigzag 122",
+    "theme": "amethyst",
+    "layout": "zigzag",
+    "difficulty": "Intermediate",
+    "description": "Intermediate zigzag platform with amethyst vault theme."
+  },
+  {
+    "id": "platform_123",
+    "name": "Copper Works Zigzag 123",
+    "theme": "copper",
+    "layout": "zigzag",
+    "difficulty": "Advanced",
+    "description": "Advanced zigzag platform with copper works theme."
+  },
+  {
+    "id": "platform_124",
+    "name": "Overgrown Ruins Zigzag 124",
+    "theme": "moss",
+    "layout": "zigzag",
+    "difficulty": "Expert",
+    "description": "Expert zigzag platform with overgrown ruins theme."
+  },
+  {
+    "id": "platform_125",
+    "name": "Cherry Garden Zigzag 125",
+    "theme": "cherry",
+    "layout": "zigzag",
+    "difficulty": "Beginner",
+    "description": "Beginner zigzag platform with cherry garden theme."
+  },
+  {
+    "id": "platform_126",
+    "name": "Deep Dark Pit Zigzag 126",
+    "theme": "deepdark",
+    "layout": "zigzag",
+    "difficulty": "Intermediate",
+    "description": "Intermediate zigzag platform with deep dark pit theme."
+  },
+  {
+    "id": "platform_127",
+    "name": "Quartz Palace Zigzag 127",
+    "theme": "quartz",
+    "layout": "zigzag",
+    "difficulty": "Advanced",
+    "description": "Advanced zigzag platform with quartz palace theme."
+  },
+  {
+    "id": "platform_128",
+    "name": "Mud Bastion Zigzag 128",
+    "theme": "mud",
+    "layout": "zigzag",
+    "difficulty": "Expert",
+    "description": "Expert zigzag platform with mud bastion theme."
+  }
+]

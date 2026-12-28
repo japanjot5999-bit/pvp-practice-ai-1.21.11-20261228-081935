@@ -1,0 +1,1028 @@
+# Bot Behaviour Modifier Catalog
+
+Total: **1024 individually toggleable modifier entries**. Each modifier contributes to one of six shared behaviour domains. Use `/pvp bot features <page>` and `/pvp bot feature <id> <on|off>`.
+
+- `micro_aim_jitter` (aim, power 0.003): Small imperfect aim corrections
+- `late_aim_correction` (aim, power 0.0035): Corrects aim slightly late
+- `early_aim_commit` (aim, power 0.003): Sometimes commits before fully aligned
+- `overshoot_tracking` (aim, power 0.003): Occasionally over-corrects target tracking
+- `undershoot_tracking` (aim, power 0.0025): Occasionally stops short of target tracking
+- `vertical_aim_drift` (aim, power 0.0025): Adds subtle vertical aim error
+- `horizontal_aim_drift` (aim, power 0.0025): Adds subtle horizontal aim error
+- `target_lead_error` (aim, power 0.0035): Predicts movement imperfectly
+- `close_range_panick` (aim, power 0.003): Aim gets less stable at point blank range
+- `far_range_uncertainty` (aim, power 0.0025): Aim confidence falls at range
+- `flick_variation` (aim, power 0.0025): Adds irregular quick aim flicks
+- `smooth_tracking` (aim, power 0.002): Smooths camera tracking instead of snapping
+- `reaction_snap` (aim, power 0.0025): Occasional quick correction after delay
+- `head_level_error` (aim, power 0.002): Small head-height estimation error
+- `strafe_prediction_error` (aim, power 0.0035): Misreads direction changes
+- `jump_prediction_error` (aim, power 0.0035): Misjudges jumping targets
+- `low_health_shake` (aim, power 0.003): Aim becomes less stable at low health
+- `combo_tunnel_vision` (aim, power 0.002): Overfocuses during combos
+- `target_switch_lag` (aim, power 0.0025): Delays target switching
+- `aim_recovery_pause` (aim, power 0.0025): Brief pauses after a missed swing
+- `imperfect_crosshair_center` (aim, power 0.003): Does not always center perfectly
+- `motion_blur_simulation` (aim, power 0.002): Adds tracking uncertainty after fast turns
+- `left_right_strafe` (movement, power 0.005): Alternates left and right strafes
+- `short_strafe_bursts` (movement, power 0.004): Uses short movement bursts
+- `wide_strafe_arcs` (movement, power 0.0035): Makes wider orbiting movements
+- `micro_stops` (movement, power 0.003): Briefly stops before changing direction
+- `sprint_burst` (movement, power 0.0035): Uses intermittent sprint bursts
+- `sprint_reset` (movement, power 0.003): Resets sprint after selected attacks
+- `w_tap_rhythm` (movement, power 0.003): Uses variable forward tap rhythm
+- `s_tap_rhythm` (movement, power 0.0025): Uses occasional backward tap rhythm
+- `jump_timing_variance` (movement, power 0.003): Varies jump timing
+- `low_hop` (movement, power 0.002): Uses short hops sometimes
+- `late_jump` (movement, power 0.002): Jumps slightly late to attacks
+- `early_jump` (movement, power 0.002): Jumps early when approaching
+- `circle_left` (movement, power 0.0025): Sometimes circles left around the target
+- `circle_right` (movement, power 0.0025): Sometimes circles right around the target
+- `backpedal` (movement, power 0.003): Retreats while keeping the target in view
+- `side_step` (movement, power 0.003): Uses single side steps to avoid swings
+- `approach_stutter` (movement, power 0.003): Stutters during approach
+- `distance_feint` (movement, power 0.0035): Approaches then briefly backs away
+- `corner_avoidance` (movement, power 0.0025): Tries not to trap itself in corners
+- `edge_awareness` (movement, power 0.0025): Avoids arena edges
+- `jump_strafe` (movement, power 0.0025): Combines jumps with lateral movement
+- `landing_reposition` (movement, power 0.0025): Repositions after landing
+- `momentum_carry` (movement, power 0.002): Carries movement through turns
+- `movement_noise` (movement, power 0.0035): Adds small non-repeating movement variations
+- `variable_attack_cooldown` (attack, power 0.004): Varies attack timing
+- `late_swing` (attack, power 0.0035): Sometimes swings later than ideal
+- `early_swing` (attack, power 0.003): Sometimes swings early and misses
+- `whiff_recovery` (attack, power 0.003): Pauses briefly after a miss
+- `combo_rhythm_break` (attack, power 0.003): Occasionally breaks its combo rhythm
+- `sprint_hit_burst` (attack, power 0.0025): Uses sprint attacks selectively
+- `crit_attempt` (attack, power 0.0025): Attempts jump-critical timing
+- `crit_mistiming` (attack, power 0.003): Sometimes mistimes a critical attempt
+- `range_check_error` (attack, power 0.0035): Estimates reach imperfectly
+- `attack_cancel` (attack, power 0.002): Occasionally aborts an attack approach
+- `swing_flinch` (attack, power 0.0025): Occasional delayed swing after taking damage
+- `combo_overcommit` (attack, power 0.0025): Sometimes overcommits to a combo
+- `combo_reset` (attack, power 0.0025): Resets spacing after a combo
+- `crosshair_miss` (attack, power 0.005): Intentionally misses some swings
+- `target_movement_miss` (attack, power 0.004): Misses moving targets sometimes
+- `attack_variance` (attack, power 0.004): Adds human-like attack timing variation
+- `weapon_swap_delay` (attack, power 0.002): Delays weapon swaps occasionally
+- `punish_window` (attack, power 0.0025): Looks for brief punish windows
+- `spacing_attack` (attack, power 0.0025): Attacks only at preferred spacing sometimes
+- `fake_swing` (attack, power 0.0035): Performs occasional non-damaging feints
+- `shield_reaction` (defense, power 0.003): Raises shield after a variable delay
+- `shield_fake` (defense, power 0.0025): Occasionally feints a shield raise
+- `shield_drop_error` (defense, power 0.003): Sometimes drops shield too early
+- `axe_respect` (defense, power 0.002): Keeps extra space from axe users
+- `retreat_low_health` (defense, power 0.0035): Retreats when health is low
+- `panic_retreat` (defense, power 0.0025): Sometimes retreats too early
+- `late_retreat` (defense, power 0.0025): Sometimes retreats too late
+- `pearl_escape_decision` (defense, power 0.002): May use an escape item at low health
+- `totem_awareness` (defense, power 0.0015): Adjusts aggression when holding a totem
+- `gapple_window` (defense, power 0.002): Uses healing items between exchanges
+- `block_hit_reaction` (defense, power 0.0025): Changes stance after taking damage
+- `anti_combo_strafe` (defense, power 0.003): Strafes harder when comboed
+- `counter_strafe` (defense, power 0.0025): Counters predictable strafes
+- `guard_break_panic` (defense, power 0.0025): Can panic after shield pressure
+- `defensive_spacing` (defense, power 0.0025): Maintains defensive distance
+- `recovery_window` (defense, power 0.0025): Repositions after taking a hit
+- `damage_confidence_drop` (defense, power 0.0025): Becomes cautious after damage
+- `bait_block` (defense, power 0.0025): Baits an opponent into a premature hit
+- `defense_delay` (defense, power 0.003): Adds imperfect defensive reaction time
+- `resource_conservation` (defense, power 0.002): Conserves limited healing or pearls
+- `opening_feint` (tactics, power 0.003): Uses a fake opening approach
+- `midfight_adaptation` (tactics, power 0.0035): Adjusts after repeated exchanges
+- `repeat_pattern_memory` (tactics, power 0.003): Avoids repeating the same strafe pattern
+- `aggression_switch` (tactics, power 0.003): Switches between passive and aggressive states
+- `target_reacquire` (tactics, power 0.0025): Takes time to reacquire lost targets
+- `target_switch` (tactics, power 0.002): Can switch targets when another is closer
+- `spacing_memory` (tactics, power 0.002): Remembers recent preferred spacing
+- `corner_pressure` (tactics, power 0.0025): Pressures targets near walls
+- `arena_awareness` (tactics, power 0.002): Uses the arena layout in movement choices
+- `risk_taking` (tactics, power 0.003): Takes occasional risky engagements
+- `risk_avoidance` (tactics, power 0.003): Avoids some unfavourable engagements
+- `confidence_swing` (tactics, power 0.003): Confidence varies after hits and misses
+- `tempo_change` (tactics, power 0.0035): Changes combat tempo during a fight
+- `stall_bait` (tactics, power 0.0025): Briefly stalls to bait an attack
+- `counter_window` (tactics, power 0.0025): Looks for counterattack openings
+- `anti_jump_read` (tactics, power 0.0025): Attempts to read jump timing
+- `anti_strafe_read` (tactics, power 0.003): Attempts to read strafe direction
+- `imperfect_prediction` (tactics, power 0.0035): Makes occasional wrong predictions
+- `pressure_release` (tactics, power 0.0025): Creates space after sustained pressure
+- `fight_reset` (tactics, power 0.0025): Can reset distance instead of forcing a fight
+- `reaction_latency` (simulation, power 0.0045): Adds configurable reaction delay
+- `ping_jitter` (simulation, power 0.004): Varies simulated reaction latency
+- `packet_loss_feel` (simulation, power 0.0025): Sometimes delays an action decision
+- `input_queue_delay` (simulation, power 0.0025): Queues decisions for a short delay
+- `turn_rate_limit` (simulation, power 0.003): Limits instant camera turns
+- `movement_update_variance` (simulation, power 0.0025): Varies movement update timing
+- `attack_queue_variance` (simulation, power 0.0025): Varies attack queue timing
+- `human_pause` (simulation, power 0.0035): Adds short irregular pauses
+- `focus_drop` (simulation, power 0.003): Occasional brief focus loss
+- `recovery_pause` (simulation, power 0.0025): Pauses after intense movement
+- `fatigue_curve` (simulation, power 0.002): Slightly degrades consistency during long fights
+- `warmup_curve` (simulation, power 0.002): Starts less consistent then settles
+- `network_correction` (simulation, power 0.002): Occasional small positional correction
+- `latency_compensation_error` (simulation, power 0.003): Predicts latency imperfectly
+- `tick_phase_variance` (simulation, power 0.002): Varies decision phase relative to ticks
+- `action_overlap_error` (simulation, power 0.0025): Sometimes issues conflicting intentions
+- `decision_noise` (simulation, power 0.0035): Adds small decision randomness
+- `observation_delay` (simulation, power 0.003): Acts on slightly stale target movement
+- `visual_reaction_delay` (simulation, power 0.003): Delays reaction to target changes
+- `human_consistency_drift` (simulation, power 0.0025): Varies consistency across a session
+- `micro_idle` (simulation, power 0.002): Brief idle moments between actions
+- `imperfect_input` (simulation, power 0.003): Adds occasional imperfect input timing
+- `advanced_lookahead_underestimate` (aim, power 0.002727): Underestimates the target lead window
+- `advanced_lookahead_overestimate` (aim, power 0.002727): Overestimates the target lead window
+- `advanced_head_bob_aim_error` (aim, power 0.002727): Aim follows a small head-bob pattern
+- `advanced_crosshair_recenter_delay` (aim, power 0.002727): Recentres crosshair a little late
+- `advanced_turn_start_delay` (aim, power 0.002727): Waits briefly before beginning a turn
+- `advanced_turn_stop_overshoot` (aim, power 0.002727): Sometimes stops a turn just past target
+- `advanced_flick_correction_noise` (aim, power 0.002727): Adds noise after quick aim flicks
+- `advanced_target_height_bias` (aim, power 0.002727): Occasionally aims too high or low
+- `advanced_near_target_overadjust` (aim, power 0.002727): Overcorrects aim at very close range
+- `advanced_far_target_underadjust` (aim, power 0.002727): Under-corrects at long range
+- `advanced_strafing_lead_lag` (aim, power 0.002727): Leads strafing targets with a delay
+- `advanced_jump_arc_miscalculation` (aim, power 0.002727): Misreads the peak of a jump
+- `advanced_low_health_aim_penalty` (aim, power 0.002727): Aim becomes less stable at low health
+- `advanced_post_hit_aim_shock` (aim, power 0.002727): Aim briefly shifts after taking a hit
+- `advanced_camera_smoothing_variance` (aim, power 0.002727): Varies camera smoothing each exchange
+- `advanced_angle_commitment_error` (aim, power 0.002727): Commits to an imperfect attack angle
+- `advanced_target_lock_break` (aim, power 0.002727): Briefly loses visual target lock
+- `advanced_reacquire_sweep` (aim, power 0.002727): Uses a small sweep when reacquiring
+- `advanced_micro_flick_frequency` (aim, power 0.002727): Adds occasional tiny aim flicks
+- `advanced_moving_target_tremor` (aim, power 0.002727): Adds aim tremor against moving targets
+- `advanced_vertical_recenter_pause` (aim, power 0.002727): Pauses before correcting vertical aim
+- `advanced_aim_confidence_swing` (aim, power 0.002727): Aim confidence changes during a fight
+- `advanced_sprint_toggle_noise` (movement, power 0.002727): Varies sprint toggles rather than holding it
+- `advanced_strafe_hold_duration` (movement, power 0.002727): Changes how long a strafe is held
+- `advanced_strafe_change_delay` (movement, power 0.002727): Waits before switching strafe direction
+- `advanced_double_tap_burst` (movement, power 0.002727): Uses short double movement bursts
+- `advanced_uneven_step_rhythm` (movement, power 0.002727): Adds uneven step timing
+- `advanced_short_retreat_step` (movement, power 0.002727): Takes short retreating steps
+- `advanced_long_retreat_step` (movement, power 0.002727): Sometimes makes a longer retreat
+- `advanced_forward_commitment_error` (movement, power 0.002727): Occasionally walks too far forward
+- `advanced_spacing_recovery_step` (movement, power 0.002727): Corrects spacing after an exchange
+- `advanced_wide_circle_reset` (movement, power 0.002727): Resets to a wider circle around target
+- `advanced_tight_circle_pressure` (movement, power 0.002727): Uses tighter circles under pressure
+- `advanced_jump_landing_pause` (movement, power 0.002727): Pauses briefly after a jump landing
+- `advanced_jump_strafe_delay` (movement, power 0.002727): Starts strafing late after a jump
+- `advanced_momentum_brake` (movement, power 0.002727): Brakes movement imperfectly
+- `advanced_side_step_burst` (movement, power 0.002727): Adds occasional quick side steps
+- `advanced_backstep_feint` (movement, power 0.002727): Uses a backward step as a feint
+- `advanced_corner_turn_delay` (movement, power 0.002727): Turns late around arena corners
+- `advanced_edge_turn_early` (movement, power 0.002727): Turns early near arena edges
+- `advanced_zigzag_variance` (movement, power 0.002727): Changes zigzag width unpredictably
+- `advanced_sprint_recovery_pause` (movement, power 0.002727): Pauses after a sprint burst
+- `advanced_micro_position_correction` (movement, power 0.002727): Makes small positional corrections
+- `advanced_movement_confidence_drift` (movement, power 0.002727): Movement boldness changes over time
+- `advanced_attack_startup_variance` (attack, power 0.002727): Varies startup delay before an attack
+- `advanced_attack_reach_guess_error` (attack, power 0.002727): Sometimes guesses attack reach incorrectly
+- `advanced_combo_end_early` (attack, power 0.002727): Ends combos earlier than optimal
+- `advanced_combo_extend_greed` (attack, power 0.002727): Sometimes greedily extends a combo
+- `advanced_late_combo_swing` (attack, power 0.002727): Delays a swing near the end of a combo
+- `advanced_early_combo_swing` (attack, power 0.002727): Swings early while target is escaping
+- `advanced_post_whiff_spacing` (attack, power 0.002727): Repositions after a missed attack
+- `advanced_whiff_double_pause` (attack, power 0.002727): Occasionally pauses twice after a whiff
+- `advanced_sprint_reset_inconsistency` (attack, power 0.002727): Resets sprint inconsistently between hits
+- `advanced_crit_jump_delay` (attack, power 0.002727): Jumps late for critical timing
+- `advanced_crit_land_mistime` (attack, power 0.002727): Lands before a critical swing
+- `advanced_target_velocity_misread` (attack, power 0.002727): Misreads target movement velocity
+- `advanced_attack_angle_variance` (attack, power 0.002727): Uses slightly different attack angles
+- `advanced_weapon_commitment_delay` (attack, power 0.002727): Delays committing after a weapon swap
+- `advanced_weapon_swap_mistake` (attack, power 0.002727): Occasionally selects a less ideal weapon
+- `advanced_punish_reaction_delay` (attack, power 0.002727): Reacts late to an opening
+- `advanced_fake_combo_start` (attack, power 0.002727): Starts a combo then hesitates
+- `advanced_attack_cancel_recovery` (attack, power 0.002727): Takes time to recover from cancelled attacks
+- `advanced_hit_confirm_delay` (attack, power 0.002727): Confirms a hit late before next swing
+- `advanced_spacing_reset_after_hit` (attack, power 0.002727): Resets spacing after landing a hit
+- `advanced_panic_swing` (attack, power 0.002727): Sometimes swings under pressure
+- `advanced_overconfident_swing` (attack, power 0.002727): Sometimes attacks from a poor position
+- `advanced_shield_raise_lag` (defense, power 0.003): Raises shield after a short random delay
+- `advanced_shield_lower_lag` (defense, power 0.003): Lowers shield later than intended
+- `advanced_shield_bait_pause` (defense, power 0.003): Hesitates to bait an opponent
+- `advanced_low_health_guard` (defense, power 0.003): Guards more often at low health
+- `advanced_damage_flinch_retreat` (defense, power 0.003): Retreats after a damaging hit
+- `advanced_pearl_decision_delay` (defense, power 0.003): Delays deciding whether to escape with a pearl
+- `advanced_healing_panic` (defense, power 0.003): Sometimes heals at a poor moment
+- `advanced_healing_overwait` (defense, power 0.003): Waits too long before healing
+- `advanced_totem_confidence_error` (defense, power 0.003): Misjudges safety while holding a totem
+- `advanced_anti_combo_reposition` (defense, power 0.003): Repositions after being comboed
+- `advanced_defense_direction_error` (defense, power 0.003): Dodges in a suboptimal direction
+- `advanced_late_dodge` (defense, power 0.003): Dodges after the attack is nearly there
+- `advanced_early_dodge` (defense, power 0.003): Dodges before the opponent commits
+- `advanced_block_cancel_error` (defense, power 0.003): Stops blocking too early
+- `advanced_counterattack_overreach` (defense, power 0.003): Overextends during a counterattack
+- `advanced_retreat_path_noise` (defense, power 0.003): Chooses an imperfect retreat path
+- `advanced_recovery_guard_pause` (defense, power 0.003): Pauses to guard during recovery
+- `advanced_risk_estimation_error` (defense, power 0.003): Misjudges incoming danger
+- `advanced_panic_shield_raise` (defense, power 0.003): Raises shield in a panic
+- `advanced_resource_use_hesitation` (defense, power 0.003): Hesitates before using a limited resource
+- `advanced_opening_read_delay` (tactics, power 0.003): Takes time to read the opponent opening
+- `advanced_pattern_memory_decay` (tactics, power 0.003): Forgets older movement patterns
+- `advanced_counter_pattern_attempt` (tactics, power 0.003): Attempts to counter a repeated pattern
+- `advanced_aggression_cooldown` (tactics, power 0.003): Cools down after aggressive exchanges
+- `advanced_aggression_surge` (tactics, power 0.003): Has occasional aggression surges
+- `advanced_spacing_preference_drift` (tactics, power 0.003): Preferred fighting distance drifts
+- `advanced_arena_route_choice` (tactics, power 0.003): Chooses different routes around arena
+- `advanced_corner_escape_plan` (tactics, power 0.003): Attempts to escape wall pressure
+- `advanced_corner_trap_attempt` (tactics, power 0.003): Tries to pressure near a corner
+- `advanced_risk_switch_delay` (tactics, power 0.003): Changes risk level after a delay
+- `advanced_tempo_break_pause` (tactics, power 0.003): Breaks tempo with a short pause
+- `advanced_bait_retreat` (tactics, power 0.003): Retreats to bait a chase
+- `advanced_bait_approach` (tactics, power 0.003): Approaches to bait an early swing
+- `advanced_repeat_combo_avoidance` (tactics, power 0.003): Avoids repeating the same combo pattern
+- `advanced_target_focus_lag` (tactics, power 0.003): Takes time to regain target focus
+- `advanced_mistake_adaptation` (tactics, power 0.003): Adapts after making a mistake
+- `advanced_success_overconfidence` (tactics, power 0.003): Becomes slightly overconfident after a hit
+- `advanced_miss_caution` (tactics, power 0.003): Becomes cautious after repeated misses
+- `advanced_fight_reset_threshold` (tactics, power 0.003): Sometimes resets a fight instead of forcing it
+- `advanced_opponent_style_guess_error` (tactics, power 0.003): Sometimes guesses the opponent style incorrectly
+- `advanced_latency_spike_burst` (simulation, power 0.002727): Adds occasional short latency spikes
+- `advanced_latency_smooth_recovery` (simulation, power 0.002727): Smoothly recovers after latency spikes
+- `advanced_decision_queue_backlog` (simulation, power 0.002727): Sometimes queues an action behind another
+- `advanced_tick_phase_miss` (simulation, power 0.002727): Sometimes makes decisions on a late tick phase
+- `advanced_action_overlap_pause` (simulation, power 0.002727): Pauses when two actions conflict
+- `advanced_focus_recovery_curve` (simulation, power 0.002727): Focus recovers gradually after a pause
+- `advanced_attention_drop_burst` (simulation, power 0.002727): Briefly loses attention during long fights
+- `advanced_attention_relock_delay` (simulation, power 0.002727): Takes time to refocus after attention drops
+- `advanced_input_hold_variance` (simulation, power 0.002727): Varies the duration of held inputs
+- `advanced_input_release_lag` (simulation, power 0.002727): Releases inputs slightly late
+- `advanced_reaction_floor_variance` (simulation, power 0.002727): Varies minimum reaction delay
+- `advanced_reaction_ceiling_variance` (simulation, power 0.002727): Varies maximum reaction delay
+- `advanced_session_fatigue_noise` (simulation, power 0.002727): Adds small fatigue variation over time
+- `advanced_warmup_inconsistency` (simulation, power 0.002727): Starts a session less consistently
+- `advanced_network_stutter_burst` (simulation, power 0.002727): Adds occasional simulated network stutter
+- `advanced_network_recovery_snap` (simulation, power 0.002727): Makes a small correction after stutter
+- `advanced_position_observation_lag` (simulation, power 0.002727): Observes position a little late
+- `advanced_decision_confidence_noise` (simulation, power 0.002727): Adds noise to decision confidence
+- `advanced_short_idle_window` (simulation, power 0.002727): Has occasional short idle windows
+- `advanced_long_idle_rare` (simulation, power 0.002727): Rarely pauses for a longer moment
+- `advanced_turn_update_variance` (simulation, power 0.002727): Varies turn updates across ticks
+- `advanced_movement_update_lag` (simulation, power 0.002727): Delays some movement updates
+- `strafe_lead_close` (aim, power 0.00021): Adjusts strafe lead when the target is close.
+- `strafe_lead_mid` (aim, power 0.00018): Adjusts strafe lead when the target is mid.
+- `strafe_lead_far` (aim, power 0.00018): Adjusts strafe lead when the target is far.
+- `strafe_lead_left` (aim, power 0.000195): Adjusts strafe lead when the target is left.
+- `strafe_lead_right` (aim, power 0.00021): Adjusts strafe lead when the target is right.
+- `strafe_lead_diagonal` (aim, power 0.00015): Adjusts strafe lead when the target is diagonal.
+- `strafe_lead_sprinting` (aim, power 0.000165): Adjusts strafe lead when the target is sprinting.
+- `strafe_lead_walking` (aim, power 0.000135): Adjusts strafe lead when the target is walking.
+- `strafe_lead_jumping` (aim, power 0.000135): Adjusts strafe lead when the target is jumping.
+- `strafe_lead_falling` (aim, power 0.000135): Adjusts strafe lead when the target is falling.
+- `strafe_lead_stationary` (aim, power 0.00018): Adjusts strafe lead when the target is stationary.
+- `strafe_lead_retreating` (aim, power 0.00018): Adjusts strafe lead when the target is retreating.
+- `strafe_lead_approaching` (aim, power 0.000195): Adjusts strafe lead when the target is approaching.
+- `strafe_lead_low_health` (aim, power 0.00018): Adjusts strafe lead when the target is low_health.
+- `strafe_lead_high_health` (aim, power 0.000195): Adjusts strafe lead when the target is high_health.
+- `strafe_lead_after_hit` (aim, power 0.000165): Adjusts strafe lead when the target is after_hit.
+- `jump_apex_tracking_close` (aim, power 0.00021): Adjusts jump apex tracking when the target is close.
+- `jump_apex_tracking_mid` (aim, power 0.00018): Adjusts jump apex tracking when the target is mid.
+- `jump_apex_tracking_far` (aim, power 0.00018): Adjusts jump apex tracking when the target is far.
+- `jump_apex_tracking_left` (aim, power 0.000195): Adjusts jump apex tracking when the target is left.
+- `jump_apex_tracking_right` (aim, power 0.00021): Adjusts jump apex tracking when the target is right.
+- `jump_apex_tracking_diagonal` (aim, power 0.00015): Adjusts jump apex tracking when the target is diagonal.
+- `jump_apex_tracking_sprinting` (aim, power 0.000165): Adjusts jump apex tracking when the target is sprinting.
+- `jump_apex_tracking_walking` (aim, power 0.000135): Adjusts jump apex tracking when the target is walking.
+- `jump_apex_tracking_jumping` (aim, power 0.000135): Adjusts jump apex tracking when the target is jumping.
+- `jump_apex_tracking_falling` (aim, power 0.000135): Adjusts jump apex tracking when the target is falling.
+- `jump_apex_tracking_stationary` (aim, power 0.00018): Adjusts jump apex tracking when the target is stationary.
+- `jump_apex_tracking_retreating` (aim, power 0.00018): Adjusts jump apex tracking when the target is retreating.
+- `jump_apex_tracking_approaching` (aim, power 0.000195): Adjusts jump apex tracking when the target is approaching.
+- `jump_apex_tracking_low_health` (aim, power 0.00018): Adjusts jump apex tracking when the target is low_health.
+- `jump_apex_tracking_high_health` (aim, power 0.000195): Adjusts jump apex tracking when the target is high_health.
+- `jump_apex_tracking_after_hit` (aim, power 0.000165): Adjusts jump apex tracking when the target is after_hit.
+- `falling_target_compensation_close` (aim, power 0.000135): Adjusts falling target compensation when the target is close.
+- `falling_target_compensation_mid` (aim, power 0.00021): Adjusts falling target compensation when the target is mid.
+- `falling_target_compensation_far` (aim, power 0.00021): Adjusts falling target compensation when the target is far.
+- `falling_target_compensation_left` (aim, power 0.00012): Adjusts falling target compensation when the target is left.
+- `falling_target_compensation_right` (aim, power 0.000135): Adjusts falling target compensation when the target is right.
+- `falling_target_compensation_diagonal` (aim, power 0.00018): Adjusts falling target compensation when the target is diagonal.
+- `falling_target_compensation_sprinting` (aim, power 0.000195): Adjusts falling target compensation when the target is sprinting.
+- `falling_target_compensation_walking` (aim, power 0.000165): Adjusts falling target compensation when the target is walking.
+- `falling_target_compensation_jumping` (aim, power 0.000165): Adjusts falling target compensation when the target is jumping.
+- `falling_target_compensation_falling` (aim, power 0.000165): Adjusts falling target compensation when the target is falling.
+- `falling_target_compensation_stationary` (aim, power 0.00021): Adjusts falling target compensation when the target is stationary.
+- `falling_target_compensation_retreating` (aim, power 0.00021): Adjusts falling target compensation when the target is retreating.
+- `falling_target_compensation_approaching` (aim, power 0.00012): Adjusts falling target compensation when the target is approaching.
+- `falling_target_compensation_low_health` (aim, power 0.00021): Adjusts falling target compensation when the target is low_health.
+- `falling_target_compensation_high_health` (aim, power 0.00012): Adjusts falling target compensation when the target is high_health.
+- `falling_target_compensation_after_hit` (aim, power 0.000195): Adjusts falling target compensation when the target is after_hit.
+- `head_height_bias_close` (aim, power 0.00018): Adjusts head height bias when the target is close.
+- `head_height_bias_mid` (aim, power 0.00015): Adjusts head height bias when the target is mid.
+- `head_height_bias_far` (aim, power 0.00015): Adjusts head height bias when the target is far.
+- `head_height_bias_left` (aim, power 0.000165): Adjusts head height bias when the target is left.
+- `head_height_bias_right` (aim, power 0.00018): Adjusts head height bias when the target is right.
+- `head_height_bias_diagonal` (aim, power 0.00012): Adjusts head height bias when the target is diagonal.
+- `head_height_bias_sprinting` (aim, power 0.000135): Adjusts head height bias when the target is sprinting.
+- `head_height_bias_walking` (aim, power 0.00021): Adjusts head height bias when the target is walking.
+- `head_height_bias_jumping` (aim, power 0.00021): Adjusts head height bias when the target is jumping.
+- `head_height_bias_falling` (aim, power 0.00021): Adjusts head height bias when the target is falling.
+- `head_height_bias_stationary` (aim, power 0.00015): Adjusts head height bias when the target is stationary.
+- `head_height_bias_retreating` (aim, power 0.00015): Adjusts head height bias when the target is retreating.
+- `head_height_bias_approaching` (aim, power 0.000165): Adjusts head height bias when the target is approaching.
+- `head_height_bias_low_health` (aim, power 0.00015): Adjusts head height bias when the target is low_health.
+- `head_height_bias_high_health` (aim, power 0.000165): Adjusts head height bias when the target is high_health.
+- `head_height_bias_after_hit` (aim, power 0.000135): Adjusts head height bias when the target is after_hit.
+- `crosshair_overshoot_close` (aim, power 0.00012): Adjusts crosshair overshoot when the target is close.
+- `crosshair_overshoot_mid` (aim, power 0.000195): Adjusts crosshair overshoot when the target is mid.
+- `crosshair_overshoot_far` (aim, power 0.000195): Adjusts crosshair overshoot when the target is far.
+- `crosshair_overshoot_left` (aim, power 0.00021): Adjusts crosshair overshoot when the target is left.
+- `crosshair_overshoot_right` (aim, power 0.00012): Adjusts crosshair overshoot when the target is right.
+- `crosshair_overshoot_diagonal` (aim, power 0.000165): Adjusts crosshair overshoot when the target is diagonal.
+- `crosshair_overshoot_sprinting` (aim, power 0.00018): Adjusts crosshair overshoot when the target is sprinting.
+- `crosshair_overshoot_walking` (aim, power 0.00015): Adjusts crosshair overshoot when the target is walking.
+- `crosshair_overshoot_jumping` (aim, power 0.00015): Adjusts crosshair overshoot when the target is jumping.
+- `crosshair_overshoot_falling` (aim, power 0.00015): Adjusts crosshair overshoot when the target is falling.
+- `crosshair_overshoot_stationary` (aim, power 0.000195): Adjusts crosshair overshoot when the target is stationary.
+- `crosshair_overshoot_retreating` (aim, power 0.000195): Adjusts crosshair overshoot when the target is retreating.
+- `crosshair_overshoot_approaching` (aim, power 0.00021): Adjusts crosshair overshoot when the target is approaching.
+- `crosshair_overshoot_low_health` (aim, power 0.000195): Adjusts crosshair overshoot when the target is low_health.
+- `crosshair_overshoot_high_health` (aim, power 0.00021): Adjusts crosshair overshoot when the target is high_health.
+- `crosshair_overshoot_after_hit` (aim, power 0.00018): Adjusts crosshair overshoot when the target is after_hit.
+- `crosshair_undershoot_close` (aim, power 0.000135): Adjusts crosshair undershoot when the target is close.
+- `crosshair_undershoot_mid` (aim, power 0.00021): Adjusts crosshair undershoot when the target is mid.
+- `crosshair_undershoot_far` (aim, power 0.00021): Adjusts crosshair undershoot when the target is far.
+- `crosshair_undershoot_left` (aim, power 0.00012): Adjusts crosshair undershoot when the target is left.
+- `crosshair_undershoot_right` (aim, power 0.000135): Adjusts crosshair undershoot when the target is right.
+- `crosshair_undershoot_diagonal` (aim, power 0.00018): Adjusts crosshair undershoot when the target is diagonal.
+- `crosshair_undershoot_sprinting` (aim, power 0.000195): Adjusts crosshair undershoot when the target is sprinting.
+- `crosshair_undershoot_walking` (aim, power 0.000165): Adjusts crosshair undershoot when the target is walking.
+- `crosshair_undershoot_jumping` (aim, power 0.000165): Adjusts crosshair undershoot when the target is jumping.
+- `crosshair_undershoot_falling` (aim, power 0.000165): Adjusts crosshair undershoot when the target is falling.
+- `crosshair_undershoot_stationary` (aim, power 0.00021): Adjusts crosshair undershoot when the target is stationary.
+- `crosshair_undershoot_retreating` (aim, power 0.00021): Adjusts crosshair undershoot when the target is retreating.
+- `crosshair_undershoot_approaching` (aim, power 0.00012): Adjusts crosshair undershoot when the target is approaching.
+- `crosshair_undershoot_low_health` (aim, power 0.00021): Adjusts crosshair undershoot when the target is low_health.
+- `crosshair_undershoot_high_health` (aim, power 0.00012): Adjusts crosshair undershoot when the target is high_health.
+- `crosshair_undershoot_after_hit` (aim, power 0.000195): Adjusts crosshair undershoot when the target is after_hit.
+- `target_velocity_smoothing_close` (aim, power 0.00021): Adjusts target velocity smoothing when the target is close.
+- `target_velocity_smoothing_mid` (aim, power 0.00018): Adjusts target velocity smoothing when the target is mid.
+- `target_velocity_smoothing_far` (aim, power 0.00018): Adjusts target velocity smoothing when the target is far.
+- `target_velocity_smoothing_left` (aim, power 0.000195): Adjusts target velocity smoothing when the target is left.
+- `target_velocity_smoothing_right` (aim, power 0.00021): Adjusts target velocity smoothing when the target is right.
+- `target_velocity_smoothing_diagonal` (aim, power 0.00015): Adjusts target velocity smoothing when the target is diagonal.
+- `target_velocity_smoothing_sprinting` (aim, power 0.000165): Adjusts target velocity smoothing when the target is sprinting.
+- `target_velocity_smoothing_walking` (aim, power 0.000135): Adjusts target velocity smoothing when the target is walking.
+- `target_velocity_smoothing_jumping` (aim, power 0.000135): Adjusts target velocity smoothing when the target is jumping.
+- `target_velocity_smoothing_falling` (aim, power 0.000135): Adjusts target velocity smoothing when the target is falling.
+- `target_velocity_smoothing_stationary` (aim, power 0.00018): Adjusts target velocity smoothing when the target is stationary.
+- `target_velocity_smoothing_retreating` (aim, power 0.00018): Adjusts target velocity smoothing when the target is retreating.
+- `target_velocity_smoothing_approaching` (aim, power 0.000195): Adjusts target velocity smoothing when the target is approaching.
+- `target_velocity_smoothing_low_health` (aim, power 0.00018): Adjusts target velocity smoothing when the target is low_health.
+- `target_velocity_smoothing_high_health` (aim, power 0.000195): Adjusts target velocity smoothing when the target is high_health.
+- `target_velocity_smoothing_after_hit` (aim, power 0.000165): Adjusts target velocity smoothing when the target is after_hit.
+- `range_recheck_close` (aim, power 0.000135): Adjusts range recheck when the target is close.
+- `range_recheck_mid` (aim, power 0.00021): Adjusts range recheck when the target is mid.
+- `range_recheck_far` (aim, power 0.00021): Adjusts range recheck when the target is far.
+- `range_recheck_left` (aim, power 0.00012): Adjusts range recheck when the target is left.
+- `range_recheck_right` (aim, power 0.000135): Adjusts range recheck when the target is right.
+- `range_recheck_diagonal` (aim, power 0.00018): Adjusts range recheck when the target is diagonal.
+- `range_recheck_sprinting` (aim, power 0.000195): Adjusts range recheck when the target is sprinting.
+- `range_recheck_walking` (aim, power 0.000165): Adjusts range recheck when the target is walking.
+- `range_recheck_jumping` (aim, power 0.000165): Adjusts range recheck when the target is jumping.
+- `range_recheck_falling` (aim, power 0.000165): Adjusts range recheck when the target is falling.
+- `range_recheck_stationary` (aim, power 0.00021): Adjusts range recheck when the target is stationary.
+- `range_recheck_retreating` (aim, power 0.00021): Adjusts range recheck when the target is retreating.
+- `range_recheck_approaching` (aim, power 0.00012): Adjusts range recheck when the target is approaching.
+- `range_recheck_low_health` (aim, power 0.00021): Adjusts range recheck when the target is low_health.
+- `range_recheck_high_health` (aim, power 0.00012): Adjusts range recheck when the target is high_health.
+- `range_recheck_after_hit` (aim, power 0.000195): Adjusts range recheck when the target is after_hit.
+- `short_orbit_close` (movement, power 0.00018): Adjusts short orbit when the target is close.
+- `short_orbit_mid` (movement, power 0.00015): Adjusts short orbit when the target is mid.
+- `short_orbit_far` (movement, power 0.00015): Adjusts short orbit when the target is far.
+- `short_orbit_left` (movement, power 0.000165): Adjusts short orbit when the target is left.
+- `short_orbit_right` (movement, power 0.00018): Adjusts short orbit when the target is right.
+- `short_orbit_diagonal` (movement, power 0.00012): Adjusts short orbit when the target is diagonal.
+- `short_orbit_sprinting` (movement, power 0.000135): Adjusts short orbit when the target is sprinting.
+- `short_orbit_walking` (movement, power 0.00021): Adjusts short orbit when the target is walking.
+- `short_orbit_jumping` (movement, power 0.00021): Adjusts short orbit when the target is jumping.
+- `short_orbit_falling` (movement, power 0.00021): Adjusts short orbit when the target is falling.
+- `short_orbit_stationary` (movement, power 0.00015): Adjusts short orbit when the target is stationary.
+- `short_orbit_retreating` (movement, power 0.00015): Adjusts short orbit when the target is retreating.
+- `short_orbit_approaching` (movement, power 0.000165): Adjusts short orbit when the target is approaching.
+- `short_orbit_low_health` (movement, power 0.00015): Adjusts short orbit when the target is low_health.
+- `short_orbit_high_health` (movement, power 0.000165): Adjusts short orbit when the target is high_health.
+- `short_orbit_after_hit` (movement, power 0.000135): Adjusts short orbit when the target is after_hit.
+- `wide_orbit_close` (movement, power 0.000165): Adjusts wide orbit when the target is close.
+- `wide_orbit_mid` (movement, power 0.000135): Adjusts wide orbit when the target is mid.
+- `wide_orbit_far` (movement, power 0.000135): Adjusts wide orbit when the target is far.
+- `wide_orbit_left` (movement, power 0.00015): Adjusts wide orbit when the target is left.
+- `wide_orbit_right` (movement, power 0.000165): Adjusts wide orbit when the target is right.
+- `wide_orbit_diagonal` (movement, power 0.00021): Adjusts wide orbit when the target is diagonal.
+- `wide_orbit_sprinting` (movement, power 0.00012): Adjusts wide orbit when the target is sprinting.
+- `wide_orbit_walking` (movement, power 0.000195): Adjusts wide orbit when the target is walking.
+- `wide_orbit_jumping` (movement, power 0.000195): Adjusts wide orbit when the target is jumping.
+- `wide_orbit_falling` (movement, power 0.000195): Adjusts wide orbit when the target is falling.
+- `wide_orbit_stationary` (movement, power 0.000135): Adjusts wide orbit when the target is stationary.
+- `wide_orbit_retreating` (movement, power 0.000135): Adjusts wide orbit when the target is retreating.
+- `wide_orbit_approaching` (movement, power 0.00015): Adjusts wide orbit when the target is approaching.
+- `wide_orbit_low_health` (movement, power 0.000135): Adjusts wide orbit when the target is low_health.
+- `wide_orbit_high_health` (movement, power 0.00015): Adjusts wide orbit when the target is high_health.
+- `wide_orbit_after_hit` (movement, power 0.00012): Adjusts wide orbit when the target is after_hit.
+- `left_right_strafe_close` (movement, power 0.000165): Adjusts left right strafe when the target is close.
+- `left_right_strafe_mid` (movement, power 0.000135): Adjusts left right strafe when the target is mid.
+- `left_right_strafe_far` (movement, power 0.000135): Adjusts left right strafe when the target is far.
+- `left_right_strafe_left` (movement, power 0.00015): Adjusts left right strafe when the target is left.
+- `left_right_strafe_right` (movement, power 0.000165): Adjusts left right strafe when the target is right.
+- `left_right_strafe_diagonal` (movement, power 0.00021): Adjusts left right strafe when the target is diagonal.
+- `left_right_strafe_sprinting` (movement, power 0.00012): Adjusts left right strafe when the target is sprinting.
+- `left_right_strafe_walking` (movement, power 0.000195): Adjusts left right strafe when the target is walking.
+- `left_right_strafe_jumping` (movement, power 0.000195): Adjusts left right strafe when the target is jumping.
+- `left_right_strafe_falling` (movement, power 0.000195): Adjusts left right strafe when the target is falling.
+- `left_right_strafe_stationary` (movement, power 0.000135): Adjusts left right strafe when the target is stationary.
+- `left_right_strafe_retreating` (movement, power 0.000135): Adjusts left right strafe when the target is retreating.
+- `left_right_strafe_approaching` (movement, power 0.00015): Adjusts left right strafe when the target is approaching.
+- `left_right_strafe_low_health` (movement, power 0.000135): Adjusts left right strafe when the target is low_health.
+- `left_right_strafe_high_health` (movement, power 0.00015): Adjusts left right strafe when the target is high_health.
+- `left_right_strafe_after_hit` (movement, power 0.00012): Adjusts left right strafe when the target is after_hit.
+- `backstep_spacing_close` (movement, power 0.00015): Adjusts backstep spacing when the target is close.
+- `backstep_spacing_mid` (movement, power 0.00012): Adjusts backstep spacing when the target is mid.
+- `backstep_spacing_far` (movement, power 0.00012): Adjusts backstep spacing when the target is far.
+- `backstep_spacing_left` (movement, power 0.000135): Adjusts backstep spacing when the target is left.
+- `backstep_spacing_right` (movement, power 0.00015): Adjusts backstep spacing when the target is right.
+- `backstep_spacing_diagonal` (movement, power 0.000195): Adjusts backstep spacing when the target is diagonal.
+- `backstep_spacing_sprinting` (movement, power 0.00021): Adjusts backstep spacing when the target is sprinting.
+- `backstep_spacing_walking` (movement, power 0.00018): Adjusts backstep spacing when the target is walking.
+- `backstep_spacing_jumping` (movement, power 0.00018): Adjusts backstep spacing when the target is jumping.
+- `backstep_spacing_falling` (movement, power 0.00018): Adjusts backstep spacing when the target is falling.
+- `backstep_spacing_stationary` (movement, power 0.00012): Adjusts backstep spacing when the target is stationary.
+- `backstep_spacing_retreating` (movement, power 0.00012): Adjusts backstep spacing when the target is retreating.
+- `backstep_spacing_approaching` (movement, power 0.000135): Adjusts backstep spacing when the target is approaching.
+- `backstep_spacing_low_health` (movement, power 0.00012): Adjusts backstep spacing when the target is low_health.
+- `backstep_spacing_high_health` (movement, power 0.000135): Adjusts backstep spacing when the target is high_health.
+- `backstep_spacing_after_hit` (movement, power 0.00021): Adjusts backstep spacing when the target is after_hit.
+- `micro_stutter_close` (movement, power 0.00021): Adjusts micro stutter when the target is close.
+- `micro_stutter_mid` (movement, power 0.00018): Adjusts micro stutter when the target is mid.
+- `micro_stutter_far` (movement, power 0.00018): Adjusts micro stutter when the target is far.
+- `micro_stutter_left` (movement, power 0.000195): Adjusts micro stutter when the target is left.
+- `micro_stutter_right` (movement, power 0.00021): Adjusts micro stutter when the target is right.
+- `micro_stutter_diagonal` (movement, power 0.00015): Adjusts micro stutter when the target is diagonal.
+- `micro_stutter_sprinting` (movement, power 0.000165): Adjusts micro stutter when the target is sprinting.
+- `micro_stutter_walking` (movement, power 0.000135): Adjusts micro stutter when the target is walking.
+- `micro_stutter_jumping` (movement, power 0.000135): Adjusts micro stutter when the target is jumping.
+- `micro_stutter_falling` (movement, power 0.000135): Adjusts micro stutter when the target is falling.
+- `micro_stutter_stationary` (movement, power 0.00018): Adjusts micro stutter when the target is stationary.
+- `micro_stutter_retreating` (movement, power 0.00018): Adjusts micro stutter when the target is retreating.
+- `micro_stutter_approaching` (movement, power 0.000195): Adjusts micro stutter when the target is approaching.
+- `micro_stutter_low_health` (movement, power 0.00018): Adjusts micro stutter when the target is low_health.
+- `micro_stutter_high_health` (movement, power 0.000195): Adjusts micro stutter when the target is high_health.
+- `micro_stutter_after_hit` (movement, power 0.000165): Adjusts micro stutter when the target is after_hit.
+- `false_retreat_close` (movement, power 0.00021): Adjusts false retreat when the target is close.
+- `false_retreat_mid` (movement, power 0.00018): Adjusts false retreat when the target is mid.
+- `false_retreat_far` (movement, power 0.00018): Adjusts false retreat when the target is far.
+- `false_retreat_left` (movement, power 0.000195): Adjusts false retreat when the target is left.
+- `false_retreat_right` (movement, power 0.00021): Adjusts false retreat when the target is right.
+- `false_retreat_diagonal` (movement, power 0.00015): Adjusts false retreat when the target is diagonal.
+- `false_retreat_sprinting` (movement, power 0.000165): Adjusts false retreat when the target is sprinting.
+- `false_retreat_walking` (movement, power 0.000135): Adjusts false retreat when the target is walking.
+- `false_retreat_jumping` (movement, power 0.000135): Adjusts false retreat when the target is jumping.
+- `false_retreat_falling` (movement, power 0.000135): Adjusts false retreat when the target is falling.
+- `false_retreat_stationary` (movement, power 0.00018): Adjusts false retreat when the target is stationary.
+- `false_retreat_retreating` (movement, power 0.00018): Adjusts false retreat when the target is retreating.
+- `false_retreat_approaching` (movement, power 0.000195): Adjusts false retreat when the target is approaching.
+- `false_retreat_low_health` (movement, power 0.00018): Adjusts false retreat when the target is low_health.
+- `false_retreat_high_health` (movement, power 0.000195): Adjusts false retreat when the target is high_health.
+- `false_retreat_after_hit` (movement, power 0.000165): Adjusts false retreat when the target is after_hit.
+- `late_sprint_close` (movement, power 0.00018): Adjusts late sprint when the target is close.
+- `late_sprint_mid` (movement, power 0.00015): Adjusts late sprint when the target is mid.
+- `late_sprint_far` (movement, power 0.00015): Adjusts late sprint when the target is far.
+- `late_sprint_left` (movement, power 0.000165): Adjusts late sprint when the target is left.
+- `late_sprint_right` (movement, power 0.00018): Adjusts late sprint when the target is right.
+- `late_sprint_diagonal` (movement, power 0.00012): Adjusts late sprint when the target is diagonal.
+- `late_sprint_sprinting` (movement, power 0.000135): Adjusts late sprint when the target is sprinting.
+- `late_sprint_walking` (movement, power 0.00021): Adjusts late sprint when the target is walking.
+- `late_sprint_jumping` (movement, power 0.00021): Adjusts late sprint when the target is jumping.
+- `late_sprint_falling` (movement, power 0.00021): Adjusts late sprint when the target is falling.
+- `late_sprint_stationary` (movement, power 0.00015): Adjusts late sprint when the target is stationary.
+- `late_sprint_retreating` (movement, power 0.00015): Adjusts late sprint when the target is retreating.
+- `late_sprint_approaching` (movement, power 0.000165): Adjusts late sprint when the target is approaching.
+- `late_sprint_low_health` (movement, power 0.00015): Adjusts late sprint when the target is low_health.
+- `late_sprint_high_health` (movement, power 0.000165): Adjusts late sprint when the target is high_health.
+- `late_sprint_after_hit` (movement, power 0.000135): Adjusts late sprint when the target is after_hit.
+- `sprint_reset_timing_close` (movement, power 0.000195): Adjusts sprint reset timing when the target is close.
+- `sprint_reset_timing_mid` (movement, power 0.000165): Adjusts sprint reset timing when the target is mid.
+- `sprint_reset_timing_far` (movement, power 0.000165): Adjusts sprint reset timing when the target is far.
+- `sprint_reset_timing_left` (movement, power 0.00018): Adjusts sprint reset timing when the target is left.
+- `sprint_reset_timing_right` (movement, power 0.000195): Adjusts sprint reset timing when the target is right.
+- `sprint_reset_timing_diagonal` (movement, power 0.000135): Adjusts sprint reset timing when the target is diagonal.
+- `sprint_reset_timing_sprinting` (movement, power 0.00015): Adjusts sprint reset timing when the target is sprinting.
+- `sprint_reset_timing_walking` (movement, power 0.00012): Adjusts sprint reset timing when the target is walking.
+- `sprint_reset_timing_jumping` (movement, power 0.00012): Adjusts sprint reset timing when the target is jumping.
+- `sprint_reset_timing_falling` (movement, power 0.00012): Adjusts sprint reset timing when the target is falling.
+- `sprint_reset_timing_stationary` (movement, power 0.000165): Adjusts sprint reset timing when the target is stationary.
+- `sprint_reset_timing_retreating` (movement, power 0.000165): Adjusts sprint reset timing when the target is retreating.
+- `sprint_reset_timing_approaching` (movement, power 0.00018): Adjusts sprint reset timing when the target is approaching.
+- `sprint_reset_timing_low_health` (movement, power 0.000165): Adjusts sprint reset timing when the target is low_health.
+- `sprint_reset_timing_high_health` (movement, power 0.00018): Adjusts sprint reset timing when the target is high_health.
+- `sprint_reset_timing_after_hit` (movement, power 0.00015): Adjusts sprint reset timing when the target is after_hit.
+- `combo_delay_variation_close` (attack, power 0.000195): Adjusts combo delay variation when the target is close.
+- `combo_delay_variation_mid` (attack, power 0.000165): Adjusts combo delay variation when the target is mid.
+- `combo_delay_variation_far` (attack, power 0.000165): Adjusts combo delay variation when the target is far.
+- `combo_delay_variation_left` (attack, power 0.00018): Adjusts combo delay variation when the target is left.
+- `combo_delay_variation_right` (attack, power 0.000195): Adjusts combo delay variation when the target is right.
+- `combo_delay_variation_diagonal` (attack, power 0.000135): Adjusts combo delay variation when the target is diagonal.
+- `combo_delay_variation_sprinting` (attack, power 0.00015): Adjusts combo delay variation when the target is sprinting.
+- `combo_delay_variation_walking` (attack, power 0.00012): Adjusts combo delay variation when the target is walking.
+- `combo_delay_variation_jumping` (attack, power 0.00012): Adjusts combo delay variation when the target is jumping.
+- `combo_delay_variation_falling` (attack, power 0.00012): Adjusts combo delay variation when the target is falling.
+- `combo_delay_variation_stationary` (attack, power 0.000165): Adjusts combo delay variation when the target is stationary.
+- `combo_delay_variation_retreating` (attack, power 0.000165): Adjusts combo delay variation when the target is retreating.
+- `combo_delay_variation_approaching` (attack, power 0.00018): Adjusts combo delay variation when the target is approaching.
+- `combo_delay_variation_low_health` (attack, power 0.000165): Adjusts combo delay variation when the target is low_health.
+- `combo_delay_variation_high_health` (attack, power 0.00018): Adjusts combo delay variation when the target is high_health.
+- `combo_delay_variation_after_hit` (attack, power 0.00015): Adjusts combo delay variation when the target is after_hit.
+- `pre_swing_pause_close` (attack, power 0.00021): Adjusts pre swing pause when the target is close.
+- `pre_swing_pause_mid` (attack, power 0.00018): Adjusts pre swing pause when the target is mid.
+- `pre_swing_pause_far` (attack, power 0.00018): Adjusts pre swing pause when the target is far.
+- `pre_swing_pause_left` (attack, power 0.000195): Adjusts pre swing pause when the target is left.
+- `pre_swing_pause_right` (attack, power 0.00021): Adjusts pre swing pause when the target is right.
+- `pre_swing_pause_diagonal` (attack, power 0.00015): Adjusts pre swing pause when the target is diagonal.
+- `pre_swing_pause_sprinting` (attack, power 0.000165): Adjusts pre swing pause when the target is sprinting.
+- `pre_swing_pause_walking` (attack, power 0.000135): Adjusts pre swing pause when the target is walking.
+- `pre_swing_pause_jumping` (attack, power 0.000135): Adjusts pre swing pause when the target is jumping.
+- `pre_swing_pause_falling` (attack, power 0.000135): Adjusts pre swing pause when the target is falling.
+- `pre_swing_pause_stationary` (attack, power 0.00018): Adjusts pre swing pause when the target is stationary.
+- `pre_swing_pause_retreating` (attack, power 0.00018): Adjusts pre swing pause when the target is retreating.
+- `pre_swing_pause_approaching` (attack, power 0.000195): Adjusts pre swing pause when the target is approaching.
+- `pre_swing_pause_low_health` (attack, power 0.00018): Adjusts pre swing pause when the target is low_health.
+- `pre_swing_pause_high_health` (attack, power 0.000195): Adjusts pre swing pause when the target is high_health.
+- `pre_swing_pause_after_hit` (attack, power 0.000165): Adjusts pre swing pause when the target is after_hit.
+- `post_swing_recovery_close` (attack, power 0.000165): Adjusts post swing recovery when the target is close.
+- `post_swing_recovery_mid` (attack, power 0.000135): Adjusts post swing recovery when the target is mid.
+- `post_swing_recovery_far` (attack, power 0.000135): Adjusts post swing recovery when the target is far.
+- `post_swing_recovery_left` (attack, power 0.00015): Adjusts post swing recovery when the target is left.
+- `post_swing_recovery_right` (attack, power 0.000165): Adjusts post swing recovery when the target is right.
+- `post_swing_recovery_diagonal` (attack, power 0.00021): Adjusts post swing recovery when the target is diagonal.
+- `post_swing_recovery_sprinting` (attack, power 0.00012): Adjusts post swing recovery when the target is sprinting.
+- `post_swing_recovery_walking` (attack, power 0.000195): Adjusts post swing recovery when the target is walking.
+- `post_swing_recovery_jumping` (attack, power 0.000195): Adjusts post swing recovery when the target is jumping.
+- `post_swing_recovery_falling` (attack, power 0.000195): Adjusts post swing recovery when the target is falling.
+- `post_swing_recovery_stationary` (attack, power 0.000135): Adjusts post swing recovery when the target is stationary.
+- `post_swing_recovery_retreating` (attack, power 0.000135): Adjusts post swing recovery when the target is retreating.
+- `post_swing_recovery_approaching` (attack, power 0.00015): Adjusts post swing recovery when the target is approaching.
+- `post_swing_recovery_low_health` (attack, power 0.000135): Adjusts post swing recovery when the target is low_health.
+- `post_swing_recovery_high_health` (attack, power 0.00015): Adjusts post swing recovery when the target is high_health.
+- `post_swing_recovery_after_hit` (attack, power 0.00012): Adjusts post swing recovery when the target is after_hit.
+- `randomized_click_gap_close` (attack, power 0.00018): Adjusts randomized click gap when the target is close.
+- `randomized_click_gap_mid` (attack, power 0.00015): Adjusts randomized click gap when the target is mid.
+- `randomized_click_gap_far` (attack, power 0.00015): Adjusts randomized click gap when the target is far.
+- `randomized_click_gap_left` (attack, power 0.000165): Adjusts randomized click gap when the target is left.
+- `randomized_click_gap_right` (attack, power 0.00018): Adjusts randomized click gap when the target is right.
+- `randomized_click_gap_diagonal` (attack, power 0.00012): Adjusts randomized click gap when the target is diagonal.
+- `randomized_click_gap_sprinting` (attack, power 0.000135): Adjusts randomized click gap when the target is sprinting.
+- `randomized_click_gap_walking` (attack, power 0.00021): Adjusts randomized click gap when the target is walking.
+- `randomized_click_gap_jumping` (attack, power 0.00021): Adjusts randomized click gap when the target is jumping.
+- `randomized_click_gap_falling` (attack, power 0.00021): Adjusts randomized click gap when the target is falling.
+- `randomized_click_gap_stationary` (attack, power 0.00015): Adjusts randomized click gap when the target is stationary.
+- `randomized_click_gap_retreating` (attack, power 0.00015): Adjusts randomized click gap when the target is retreating.
+- `randomized_click_gap_approaching` (attack, power 0.000165): Adjusts randomized click gap when the target is approaching.
+- `randomized_click_gap_low_health` (attack, power 0.00015): Adjusts randomized click gap when the target is low_health.
+- `randomized_click_gap_high_health` (attack, power 0.000165): Adjusts randomized click gap when the target is high_health.
+- `randomized_click_gap_after_hit` (attack, power 0.000135): Adjusts randomized click gap when the target is after_hit.
+- `false_swing_close` (attack, power 0.00015): Adjusts false swing when the target is close.
+- `false_swing_mid` (attack, power 0.00012): Adjusts false swing when the target is mid.
+- `false_swing_far` (attack, power 0.00012): Adjusts false swing when the target is far.
+- `false_swing_left` (attack, power 0.000135): Adjusts false swing when the target is left.
+- `false_swing_right` (attack, power 0.00015): Adjusts false swing when the target is right.
+- `false_swing_diagonal` (attack, power 0.000195): Adjusts false swing when the target is diagonal.
+- `false_swing_sprinting` (attack, power 0.00021): Adjusts false swing when the target is sprinting.
+- `false_swing_walking` (attack, power 0.00018): Adjusts false swing when the target is walking.
+- `false_swing_jumping` (attack, power 0.00018): Adjusts false swing when the target is jumping.
+- `false_swing_falling` (attack, power 0.00018): Adjusts false swing when the target is falling.
+- `false_swing_stationary` (attack, power 0.00012): Adjusts false swing when the target is stationary.
+- `false_swing_retreating` (attack, power 0.00012): Adjusts false swing when the target is retreating.
+- `false_swing_approaching` (attack, power 0.000135): Adjusts false swing when the target is approaching.
+- `false_swing_low_health` (attack, power 0.00012): Adjusts false swing when the target is low_health.
+- `false_swing_high_health` (attack, power 0.000135): Adjusts false swing when the target is high_health.
+- `false_swing_after_hit` (attack, power 0.00021): Adjusts false swing when the target is after_hit.
+- `reach_recheck_close` (attack, power 0.00018): Adjusts reach recheck when the target is close.
+- `reach_recheck_mid` (attack, power 0.00015): Adjusts reach recheck when the target is mid.
+- `reach_recheck_far` (attack, power 0.00015): Adjusts reach recheck when the target is far.
+- `reach_recheck_left` (attack, power 0.000165): Adjusts reach recheck when the target is left.
+- `reach_recheck_right` (attack, power 0.00018): Adjusts reach recheck when the target is right.
+- `reach_recheck_diagonal` (attack, power 0.00012): Adjusts reach recheck when the target is diagonal.
+- `reach_recheck_sprinting` (attack, power 0.000135): Adjusts reach recheck when the target is sprinting.
+- `reach_recheck_walking` (attack, power 0.00021): Adjusts reach recheck when the target is walking.
+- `reach_recheck_jumping` (attack, power 0.00021): Adjusts reach recheck when the target is jumping.
+- `reach_recheck_falling` (attack, power 0.00021): Adjusts reach recheck when the target is falling.
+- `reach_recheck_stationary` (attack, power 0.00015): Adjusts reach recheck when the target is stationary.
+- `reach_recheck_retreating` (attack, power 0.00015): Adjusts reach recheck when the target is retreating.
+- `reach_recheck_approaching` (attack, power 0.000165): Adjusts reach recheck when the target is approaching.
+- `reach_recheck_low_health` (attack, power 0.00015): Adjusts reach recheck when the target is low_health.
+- `reach_recheck_high_health` (attack, power 0.000165): Adjusts reach recheck when the target is high_health.
+- `reach_recheck_after_hit` (attack, power 0.000135): Adjusts reach recheck when the target is after_hit.
+- `cooldown_patience_close` (attack, power 0.000135): Adjusts cooldown patience when the target is close.
+- `cooldown_patience_mid` (attack, power 0.00021): Adjusts cooldown patience when the target is mid.
+- `cooldown_patience_far` (attack, power 0.00021): Adjusts cooldown patience when the target is far.
+- `cooldown_patience_left` (attack, power 0.00012): Adjusts cooldown patience when the target is left.
+- `cooldown_patience_right` (attack, power 0.000135): Adjusts cooldown patience when the target is right.
+- `cooldown_patience_diagonal` (attack, power 0.00018): Adjusts cooldown patience when the target is diagonal.
+- `cooldown_patience_sprinting` (attack, power 0.000195): Adjusts cooldown patience when the target is sprinting.
+- `cooldown_patience_walking` (attack, power 0.000165): Adjusts cooldown patience when the target is walking.
+- `cooldown_patience_jumping` (attack, power 0.000165): Adjusts cooldown patience when the target is jumping.
+- `cooldown_patience_falling` (attack, power 0.000165): Adjusts cooldown patience when the target is falling.
+- `cooldown_patience_stationary` (attack, power 0.00021): Adjusts cooldown patience when the target is stationary.
+- `cooldown_patience_retreating` (attack, power 0.00021): Adjusts cooldown patience when the target is retreating.
+- `cooldown_patience_approaching` (attack, power 0.00012): Adjusts cooldown patience when the target is approaching.
+- `cooldown_patience_low_health` (attack, power 0.00021): Adjusts cooldown patience when the target is low_health.
+- `cooldown_patience_high_health` (attack, power 0.00012): Adjusts cooldown patience when the target is high_health.
+- `cooldown_patience_after_hit` (attack, power 0.000195): Adjusts cooldown patience when the target is after_hit.
+- `opportunity_commit_close` (attack, power 0.00015): Adjusts opportunity commit when the target is close.
+- `opportunity_commit_mid` (attack, power 0.00012): Adjusts opportunity commit when the target is mid.
+- `opportunity_commit_far` (attack, power 0.00012): Adjusts opportunity commit when the target is far.
+- `opportunity_commit_left` (attack, power 0.000135): Adjusts opportunity commit when the target is left.
+- `opportunity_commit_right` (attack, power 0.00015): Adjusts opportunity commit when the target is right.
+- `opportunity_commit_diagonal` (attack, power 0.000195): Adjusts opportunity commit when the target is diagonal.
+- `opportunity_commit_sprinting` (attack, power 0.00021): Adjusts opportunity commit when the target is sprinting.
+- `opportunity_commit_walking` (attack, power 0.00018): Adjusts opportunity commit when the target is walking.
+- `opportunity_commit_jumping` (attack, power 0.00018): Adjusts opportunity commit when the target is jumping.
+- `opportunity_commit_falling` (attack, power 0.00018): Adjusts opportunity commit when the target is falling.
+- `opportunity_commit_stationary` (attack, power 0.00012): Adjusts opportunity commit when the target is stationary.
+- `opportunity_commit_retreating` (attack, power 0.00012): Adjusts opportunity commit when the target is retreating.
+- `opportunity_commit_approaching` (attack, power 0.000135): Adjusts opportunity commit when the target is approaching.
+- `opportunity_commit_low_health` (attack, power 0.00012): Adjusts opportunity commit when the target is low_health.
+- `opportunity_commit_high_health` (attack, power 0.000135): Adjusts opportunity commit when the target is high_health.
+- `opportunity_commit_after_hit` (attack, power 0.00021): Adjusts opportunity commit when the target is after_hit.
+- `shield_raise_delay_close` (defense, power 0.000165): Adjusts shield raise delay when the target is close.
+- `shield_raise_delay_mid` (defense, power 0.000135): Adjusts shield raise delay when the target is mid.
+- `shield_raise_delay_far` (defense, power 0.000135): Adjusts shield raise delay when the target is far.
+- `shield_raise_delay_left` (defense, power 0.00015): Adjusts shield raise delay when the target is left.
+- `shield_raise_delay_right` (defense, power 0.000165): Adjusts shield raise delay when the target is right.
+- `shield_raise_delay_diagonal` (defense, power 0.00021): Adjusts shield raise delay when the target is diagonal.
+- `shield_raise_delay_sprinting` (defense, power 0.00012): Adjusts shield raise delay when the target is sprinting.
+- `shield_raise_delay_walking` (defense, power 0.000195): Adjusts shield raise delay when the target is walking.
+- `shield_raise_delay_jumping` (defense, power 0.000195): Adjusts shield raise delay when the target is jumping.
+- `shield_raise_delay_falling` (defense, power 0.000195): Adjusts shield raise delay when the target is falling.
+- `shield_raise_delay_stationary` (defense, power 0.000135): Adjusts shield raise delay when the target is stationary.
+- `shield_raise_delay_retreating` (defense, power 0.000135): Adjusts shield raise delay when the target is retreating.
+- `shield_raise_delay_approaching` (defense, power 0.00015): Adjusts shield raise delay when the target is approaching.
+- `shield_raise_delay_low_health` (defense, power 0.000135): Adjusts shield raise delay when the target is low_health.
+- `shield_raise_delay_high_health` (defense, power 0.00015): Adjusts shield raise delay when the target is high_health.
+- `shield_raise_delay_after_hit` (defense, power 0.00012): Adjusts shield raise delay when the target is after_hit.
+- `shield_drop_variation_close` (defense, power 0.00021): Adjusts shield drop variation when the target is close.
+- `shield_drop_variation_mid` (defense, power 0.00018): Adjusts shield drop variation when the target is mid.
+- `shield_drop_variation_far` (defense, power 0.00018): Adjusts shield drop variation when the target is far.
+- `shield_drop_variation_left` (defense, power 0.000195): Adjusts shield drop variation when the target is left.
+- `shield_drop_variation_right` (defense, power 0.00021): Adjusts shield drop variation when the target is right.
+- `shield_drop_variation_diagonal` (defense, power 0.00015): Adjusts shield drop variation when the target is diagonal.
+- `shield_drop_variation_sprinting` (defense, power 0.000165): Adjusts shield drop variation when the target is sprinting.
+- `shield_drop_variation_walking` (defense, power 0.000135): Adjusts shield drop variation when the target is walking.
+- `shield_drop_variation_jumping` (defense, power 0.000135): Adjusts shield drop variation when the target is jumping.
+- `shield_drop_variation_falling` (defense, power 0.000135): Adjusts shield drop variation when the target is falling.
+- `shield_drop_variation_stationary` (defense, power 0.00018): Adjusts shield drop variation when the target is stationary.
+- `shield_drop_variation_retreating` (defense, power 0.00018): Adjusts shield drop variation when the target is retreating.
+- `shield_drop_variation_approaching` (defense, power 0.000195): Adjusts shield drop variation when the target is approaching.
+- `shield_drop_variation_low_health` (defense, power 0.00018): Adjusts shield drop variation when the target is low_health.
+- `shield_drop_variation_high_health` (defense, power 0.000195): Adjusts shield drop variation when the target is high_health.
+- `shield_drop_variation_after_hit` (defense, power 0.000165): Adjusts shield drop variation when the target is after_hit.
+- `retreat_on_low_health_close` (defense, power 0.00021): Adjusts retreat on low health when the target is close.
+- `retreat_on_low_health_mid` (defense, power 0.00018): Adjusts retreat on low health when the target is mid.
+- `retreat_on_low_health_far` (defense, power 0.00018): Adjusts retreat on low health when the target is far.
+- `retreat_on_low_health_left` (defense, power 0.000195): Adjusts retreat on low health when the target is left.
+- `retreat_on_low_health_right` (defense, power 0.00021): Adjusts retreat on low health when the target is right.
+- `retreat_on_low_health_diagonal` (defense, power 0.00015): Adjusts retreat on low health when the target is diagonal.
+- `retreat_on_low_health_sprinting` (defense, power 0.000165): Adjusts retreat on low health when the target is sprinting.
+- `retreat_on_low_health_walking` (defense, power 0.000135): Adjusts retreat on low health when the target is walking.
+- `retreat_on_low_health_jumping` (defense, power 0.000135): Adjusts retreat on low health when the target is jumping.
+- `retreat_on_low_health_falling` (defense, power 0.000135): Adjusts retreat on low health when the target is falling.
+- `retreat_on_low_health_stationary` (defense, power 0.00018): Adjusts retreat on low health when the target is stationary.
+- `retreat_on_low_health_retreating` (defense, power 0.00018): Adjusts retreat on low health when the target is retreating.
+- `retreat_on_low_health_approaching` (defense, power 0.000195): Adjusts retreat on low health when the target is approaching.
+- `retreat_on_low_health_low_health` (defense, power 0.00018): Adjusts retreat on low health when the target is low_health.
+- `retreat_on_low_health_high_health` (defense, power 0.000195): Adjusts retreat on low health when the target is high_health.
+- `retreat_on_low_health_after_hit` (defense, power 0.000165): Adjusts retreat on low health when the target is after_hit.
+- `strafe_while_blocking_close` (defense, power 0.00021): Adjusts strafe while blocking when the target is close.
+- `strafe_while_blocking_mid` (defense, power 0.00018): Adjusts strafe while blocking when the target is mid.
+- `strafe_while_blocking_far` (defense, power 0.00018): Adjusts strafe while blocking when the target is far.
+- `strafe_while_blocking_left` (defense, power 0.000195): Adjusts strafe while blocking when the target is left.
+- `strafe_while_blocking_right` (defense, power 0.00021): Adjusts strafe while blocking when the target is right.
+- `strafe_while_blocking_diagonal` (defense, power 0.00015): Adjusts strafe while blocking when the target is diagonal.
+- `strafe_while_blocking_sprinting` (defense, power 0.000165): Adjusts strafe while blocking when the target is sprinting.
+- `strafe_while_blocking_walking` (defense, power 0.000135): Adjusts strafe while blocking when the target is walking.
+- `strafe_while_blocking_jumping` (defense, power 0.000135): Adjusts strafe while blocking when the target is jumping.
+- `strafe_while_blocking_falling` (defense, power 0.000135): Adjusts strafe while blocking when the target is falling.
+- `strafe_while_blocking_stationary` (defense, power 0.00018): Adjusts strafe while blocking when the target is stationary.
+- `strafe_while_blocking_retreating` (defense, power 0.00018): Adjusts strafe while blocking when the target is retreating.
+- `strafe_while_blocking_approaching` (defense, power 0.000195): Adjusts strafe while blocking when the target is approaching.
+- `strafe_while_blocking_low_health` (defense, power 0.00018): Adjusts strafe while blocking when the target is low_health.
+- `strafe_while_blocking_high_health` (defense, power 0.000195): Adjusts strafe while blocking when the target is high_health.
+- `strafe_while_blocking_after_hit` (defense, power 0.000165): Adjusts strafe while blocking when the target is after_hit.
+- `damage_flinch_close` (defense, power 0.000195): Adjusts damage flinch when the target is close.
+- `damage_flinch_mid` (defense, power 0.000165): Adjusts damage flinch when the target is mid.
+- `damage_flinch_far` (defense, power 0.000165): Adjusts damage flinch when the target is far.
+- `damage_flinch_left` (defense, power 0.00018): Adjusts damage flinch when the target is left.
+- `damage_flinch_right` (defense, power 0.000195): Adjusts damage flinch when the target is right.
+- `damage_flinch_diagonal` (defense, power 0.000135): Adjusts damage flinch when the target is diagonal.
+- `damage_flinch_sprinting` (defense, power 0.00015): Adjusts damage flinch when the target is sprinting.
+- `damage_flinch_walking` (defense, power 0.00012): Adjusts damage flinch when the target is walking.
+- `damage_flinch_jumping` (defense, power 0.00012): Adjusts damage flinch when the target is jumping.
+- `damage_flinch_falling` (defense, power 0.00012): Adjusts damage flinch when the target is falling.
+- `damage_flinch_stationary` (defense, power 0.000165): Adjusts damage flinch when the target is stationary.
+- `damage_flinch_retreating` (defense, power 0.000165): Adjusts damage flinch when the target is retreating.
+- `damage_flinch_approaching` (defense, power 0.00018): Adjusts damage flinch when the target is approaching.
+- `damage_flinch_low_health` (defense, power 0.000165): Adjusts damage flinch when the target is low_health.
+- `damage_flinch_high_health` (defense, power 0.00018): Adjusts damage flinch when the target is high_health.
+- `damage_flinch_after_hit` (defense, power 0.00015): Adjusts damage flinch when the target is after_hit.
+- `defensive_reset_close` (defense, power 0.00012): Adjusts defensive reset when the target is close.
+- `defensive_reset_mid` (defense, power 0.000195): Adjusts defensive reset when the target is mid.
+- `defensive_reset_far` (defense, power 0.000195): Adjusts defensive reset when the target is far.
+- `defensive_reset_left` (defense, power 0.00021): Adjusts defensive reset when the target is left.
+- `defensive_reset_right` (defense, power 0.00012): Adjusts defensive reset when the target is right.
+- `defensive_reset_diagonal` (defense, power 0.000165): Adjusts defensive reset when the target is diagonal.
+- `defensive_reset_sprinting` (defense, power 0.00018): Adjusts defensive reset when the target is sprinting.
+- `defensive_reset_walking` (defense, power 0.00015): Adjusts defensive reset when the target is walking.
+- `defensive_reset_jumping` (defense, power 0.00015): Adjusts defensive reset when the target is jumping.
+- `defensive_reset_falling` (defense, power 0.00015): Adjusts defensive reset when the target is falling.
+- `defensive_reset_stationary` (defense, power 0.000195): Adjusts defensive reset when the target is stationary.
+- `defensive_reset_retreating` (defense, power 0.000195): Adjusts defensive reset when the target is retreating.
+- `defensive_reset_approaching` (defense, power 0.00021): Adjusts defensive reset when the target is approaching.
+- `defensive_reset_low_health` (defense, power 0.000195): Adjusts defensive reset when the target is low_health.
+- `defensive_reset_high_health` (defense, power 0.00021): Adjusts defensive reset when the target is high_health.
+- `defensive_reset_after_hit` (defense, power 0.00018): Adjusts defensive reset when the target is after_hit.
+- `gap_close_guard_close` (defense, power 0.00012): Adjusts gap close guard when the target is close.
+- `gap_close_guard_mid` (defense, power 0.000195): Adjusts gap close guard when the target is mid.
+- `gap_close_guard_far` (defense, power 0.000195): Adjusts gap close guard when the target is far.
+- `gap_close_guard_left` (defense, power 0.00021): Adjusts gap close guard when the target is left.
+- `gap_close_guard_right` (defense, power 0.00012): Adjusts gap close guard when the target is right.
+- `gap_close_guard_diagonal` (defense, power 0.000165): Adjusts gap close guard when the target is diagonal.
+- `gap_close_guard_sprinting` (defense, power 0.00018): Adjusts gap close guard when the target is sprinting.
+- `gap_close_guard_walking` (defense, power 0.00015): Adjusts gap close guard when the target is walking.
+- `gap_close_guard_jumping` (defense, power 0.00015): Adjusts gap close guard when the target is jumping.
+- `gap_close_guard_falling` (defense, power 0.00015): Adjusts gap close guard when the target is falling.
+- `gap_close_guard_stationary` (defense, power 0.000195): Adjusts gap close guard when the target is stationary.
+- `gap_close_guard_retreating` (defense, power 0.000195): Adjusts gap close guard when the target is retreating.
+- `gap_close_guard_approaching` (defense, power 0.00021): Adjusts gap close guard when the target is approaching.
+- `gap_close_guard_low_health` (defense, power 0.000195): Adjusts gap close guard when the target is low_health.
+- `gap_close_guard_high_health` (defense, power 0.00021): Adjusts gap close guard when the target is high_health.
+- `gap_close_guard_after_hit` (defense, power 0.00018): Adjusts gap close guard when the target is after_hit.
+- `projectile_respect_close` (defense, power 0.000165): Adjusts projectile respect when the target is close.
+- `projectile_respect_mid` (defense, power 0.000135): Adjusts projectile respect when the target is mid.
+- `projectile_respect_far` (defense, power 0.000135): Adjusts projectile respect when the target is far.
+- `projectile_respect_left` (defense, power 0.00015): Adjusts projectile respect when the target is left.
+- `projectile_respect_right` (defense, power 0.000165): Adjusts projectile respect when the target is right.
+- `projectile_respect_diagonal` (defense, power 0.00021): Adjusts projectile respect when the target is diagonal.
+- `projectile_respect_sprinting` (defense, power 0.00012): Adjusts projectile respect when the target is sprinting.
+- `projectile_respect_walking` (defense, power 0.000195): Adjusts projectile respect when the target is walking.
+- `projectile_respect_jumping` (defense, power 0.000195): Adjusts projectile respect when the target is jumping.
+- `projectile_respect_falling` (defense, power 0.000195): Adjusts projectile respect when the target is falling.
+- `projectile_respect_stationary` (defense, power 0.000135): Adjusts projectile respect when the target is stationary.
+- `projectile_respect_retreating` (defense, power 0.000135): Adjusts projectile respect when the target is retreating.
+- `projectile_respect_approaching` (defense, power 0.00015): Adjusts projectile respect when the target is approaching.
+- `projectile_respect_low_health` (defense, power 0.000135): Adjusts projectile respect when the target is low_health.
+- `projectile_respect_high_health` (defense, power 0.00015): Adjusts projectile respect when the target is high_health.
+- `projectile_respect_after_hit` (defense, power 0.00012): Adjusts projectile respect when the target is after_hit.
+- `pressure_burst_close` (tactics, power 0.00021): Adjusts pressure burst when the target is close.
+- `pressure_burst_mid` (tactics, power 0.00018): Adjusts pressure burst when the target is mid.
+- `pressure_burst_far` (tactics, power 0.00018): Adjusts pressure burst when the target is far.
+- `pressure_burst_left` (tactics, power 0.000195): Adjusts pressure burst when the target is left.
+- `pressure_burst_right` (tactics, power 0.00021): Adjusts pressure burst when the target is right.
+- `pressure_burst_diagonal` (tactics, power 0.00015): Adjusts pressure burst when the target is diagonal.
+- `pressure_burst_sprinting` (tactics, power 0.000165): Adjusts pressure burst when the target is sprinting.
+- `pressure_burst_walking` (tactics, power 0.000135): Adjusts pressure burst when the target is walking.
+- `pressure_burst_jumping` (tactics, power 0.000135): Adjusts pressure burst when the target is jumping.
+- `pressure_burst_falling` (tactics, power 0.000135): Adjusts pressure burst when the target is falling.
+- `pressure_burst_stationary` (tactics, power 0.00018): Adjusts pressure burst when the target is stationary.
+- `pressure_burst_retreating` (tactics, power 0.00018): Adjusts pressure burst when the target is retreating.
+- `pressure_burst_approaching` (tactics, power 0.000195): Adjusts pressure burst when the target is approaching.
+- `pressure_burst_low_health` (tactics, power 0.00018): Adjusts pressure burst when the target is low_health.
+- `pressure_burst_high_health` (tactics, power 0.000195): Adjusts pressure burst when the target is high_health.
+- `pressure_burst_after_hit` (tactics, power 0.000165): Adjusts pressure burst when the target is after_hit.
+- `pressure_release_close` (tactics, power 0.000135): Adjusts pressure release when the target is close.
+- `pressure_release_mid` (tactics, power 0.00021): Adjusts pressure release when the target is mid.
+- `pressure_release_far` (tactics, power 0.00021): Adjusts pressure release when the target is far.
+- `pressure_release_left` (tactics, power 0.00012): Adjusts pressure release when the target is left.
+- `pressure_release_right` (tactics, power 0.000135): Adjusts pressure release when the target is right.
+- `pressure_release_diagonal` (tactics, power 0.00018): Adjusts pressure release when the target is diagonal.
+- `pressure_release_sprinting` (tactics, power 0.000195): Adjusts pressure release when the target is sprinting.
+- `pressure_release_walking` (tactics, power 0.000165): Adjusts pressure release when the target is walking.
+- `pressure_release_jumping` (tactics, power 0.000165): Adjusts pressure release when the target is jumping.
+- `pressure_release_falling` (tactics, power 0.000165): Adjusts pressure release when the target is falling.
+- `pressure_release_stationary` (tactics, power 0.00021): Adjusts pressure release when the target is stationary.
+- `pressure_release_retreating` (tactics, power 0.00021): Adjusts pressure release when the target is retreating.
+- `pressure_release_approaching` (tactics, power 0.00012): Adjusts pressure release when the target is approaching.
+- `pressure_release_low_health` (tactics, power 0.00021): Adjusts pressure release when the target is low_health.
+- `pressure_release_high_health` (tactics, power 0.00012): Adjusts pressure release when the target is high_health.
+- `pressure_release_after_hit` (tactics, power 0.000195): Adjusts pressure release when the target is after_hit.
+- `corner_pressure_close` (tactics, power 0.00012): Adjusts corner pressure when the target is close.
+- `corner_pressure_mid` (tactics, power 0.000195): Adjusts corner pressure when the target is mid.
+- `corner_pressure_far` (tactics, power 0.000195): Adjusts corner pressure when the target is far.
+- `corner_pressure_left` (tactics, power 0.00021): Adjusts corner pressure when the target is left.
+- `corner_pressure_right` (tactics, power 0.00012): Adjusts corner pressure when the target is right.
+- `corner_pressure_diagonal` (tactics, power 0.000165): Adjusts corner pressure when the target is diagonal.
+- `corner_pressure_sprinting` (tactics, power 0.00018): Adjusts corner pressure when the target is sprinting.
+- `corner_pressure_walking` (tactics, power 0.00015): Adjusts corner pressure when the target is walking.
+- `corner_pressure_jumping` (tactics, power 0.00015): Adjusts corner pressure when the target is jumping.
+- `corner_pressure_falling` (tactics, power 0.00015): Adjusts corner pressure when the target is falling.
+- `corner_pressure_stationary` (tactics, power 0.000195): Adjusts corner pressure when the target is stationary.
+- `corner_pressure_retreating` (tactics, power 0.000195): Adjusts corner pressure when the target is retreating.
+- `corner_pressure_approaching` (tactics, power 0.00021): Adjusts corner pressure when the target is approaching.
+- `corner_pressure_low_health` (tactics, power 0.000195): Adjusts corner pressure when the target is low_health.
+- `corner_pressure_high_health` (tactics, power 0.00021): Adjusts corner pressure when the target is high_health.
+- `corner_pressure_after_hit` (tactics, power 0.00018): Adjusts corner pressure when the target is after_hit.
+- `center_control_close` (tactics, power 0.00021): Adjusts center control when the target is close.
+- `center_control_mid` (tactics, power 0.00018): Adjusts center control when the target is mid.
+- `center_control_far` (tactics, power 0.00018): Adjusts center control when the target is far.
+- `center_control_left` (tactics, power 0.000195): Adjusts center control when the target is left.
+- `center_control_right` (tactics, power 0.00021): Adjusts center control when the target is right.
+- `center_control_diagonal` (tactics, power 0.00015): Adjusts center control when the target is diagonal.
+- `center_control_sprinting` (tactics, power 0.000165): Adjusts center control when the target is sprinting.
+- `center_control_walking` (tactics, power 0.000135): Adjusts center control when the target is walking.
+- `center_control_jumping` (tactics, power 0.000135): Adjusts center control when the target is jumping.
+- `center_control_falling` (tactics, power 0.000135): Adjusts center control when the target is falling.
+- `center_control_stationary` (tactics, power 0.00018): Adjusts center control when the target is stationary.
+- `center_control_retreating` (tactics, power 0.00018): Adjusts center control when the target is retreating.
+- `center_control_approaching` (tactics, power 0.000195): Adjusts center control when the target is approaching.
+- `center_control_low_health` (tactics, power 0.00018): Adjusts center control when the target is low_health.
+- `center_control_high_health` (tactics, power 0.000195): Adjusts center control when the target is high_health.
+- `center_control_after_hit` (tactics, power 0.000165): Adjusts center control when the target is after_hit.
+- `edge_bait_close` (tactics, power 0.000135): Adjusts edge bait when the target is close.
+- `edge_bait_mid` (tactics, power 0.00021): Adjusts edge bait when the target is mid.
+- `edge_bait_far` (tactics, power 0.00021): Adjusts edge bait when the target is far.
+- `edge_bait_left` (tactics, power 0.00012): Adjusts edge bait when the target is left.
+- `edge_bait_right` (tactics, power 0.000135): Adjusts edge bait when the target is right.
+- `edge_bait_diagonal` (tactics, power 0.00018): Adjusts edge bait when the target is diagonal.
+- `edge_bait_sprinting` (tactics, power 0.000195): Adjusts edge bait when the target is sprinting.
+- `edge_bait_walking` (tactics, power 0.000165): Adjusts edge bait when the target is walking.
+- `edge_bait_jumping` (tactics, power 0.000165): Adjusts edge bait when the target is jumping.
+- `edge_bait_falling` (tactics, power 0.000165): Adjusts edge bait when the target is falling.
+- `edge_bait_stationary` (tactics, power 0.00021): Adjusts edge bait when the target is stationary.
+- `edge_bait_retreating` (tactics, power 0.00021): Adjusts edge bait when the target is retreating.
+- `edge_bait_approaching` (tactics, power 0.00012): Adjusts edge bait when the target is approaching.
+- `edge_bait_low_health` (tactics, power 0.00021): Adjusts edge bait when the target is low_health.
+- `edge_bait_high_health` (tactics, power 0.00012): Adjusts edge bait when the target is high_health.
+- `edge_bait_after_hit` (tactics, power 0.000195): Adjusts edge bait when the target is after_hit.
+- `fake_approach_close` (tactics, power 0.000195): Adjusts fake approach when the target is close.
+- `fake_approach_mid` (tactics, power 0.000165): Adjusts fake approach when the target is mid.
+- `fake_approach_far` (tactics, power 0.000165): Adjusts fake approach when the target is far.
+- `fake_approach_left` (tactics, power 0.00018): Adjusts fake approach when the target is left.
+- `fake_approach_right` (tactics, power 0.000195): Adjusts fake approach when the target is right.
+- `fake_approach_diagonal` (tactics, power 0.000135): Adjusts fake approach when the target is diagonal.
+- `fake_approach_sprinting` (tactics, power 0.00015): Adjusts fake approach when the target is sprinting.
+- `fake_approach_walking` (tactics, power 0.00012): Adjusts fake approach when the target is walking.
+- `fake_approach_jumping` (tactics, power 0.00012): Adjusts fake approach when the target is jumping.
+- `fake_approach_falling` (tactics, power 0.00012): Adjusts fake approach when the target is falling.
+- `fake_approach_stationary` (tactics, power 0.000165): Adjusts fake approach when the target is stationary.
+- `fake_approach_retreating` (tactics, power 0.000165): Adjusts fake approach when the target is retreating.
+- `fake_approach_approaching` (tactics, power 0.00018): Adjusts fake approach when the target is approaching.
+- `fake_approach_low_health` (tactics, power 0.000165): Adjusts fake approach when the target is low_health.
+- `fake_approach_high_health` (tactics, power 0.00018): Adjusts fake approach when the target is high_health.
+- `fake_approach_after_hit` (tactics, power 0.00015): Adjusts fake approach when the target is after_hit.
+- `reengage_delay_close` (tactics, power 0.00021): Adjusts reengage delay when the target is close.
+- `reengage_delay_mid` (tactics, power 0.00018): Adjusts reengage delay when the target is mid.
+- `reengage_delay_far` (tactics, power 0.00018): Adjusts reengage delay when the target is far.
+- `reengage_delay_left` (tactics, power 0.000195): Adjusts reengage delay when the target is left.
+- `reengage_delay_right` (tactics, power 0.00021): Adjusts reengage delay when the target is right.
+- `reengage_delay_diagonal` (tactics, power 0.00015): Adjusts reengage delay when the target is diagonal.
+- `reengage_delay_sprinting` (tactics, power 0.000165): Adjusts reengage delay when the target is sprinting.
+- `reengage_delay_walking` (tactics, power 0.000135): Adjusts reengage delay when the target is walking.
+- `reengage_delay_jumping` (tactics, power 0.000135): Adjusts reengage delay when the target is jumping.
+- `reengage_delay_falling` (tactics, power 0.000135): Adjusts reengage delay when the target is falling.
+- `reengage_delay_stationary` (tactics, power 0.00018): Adjusts reengage delay when the target is stationary.
+- `reengage_delay_retreating` (tactics, power 0.00018): Adjusts reengage delay when the target is retreating.
+- `reengage_delay_approaching` (tactics, power 0.000195): Adjusts reengage delay when the target is approaching.
+- `reengage_delay_low_health` (tactics, power 0.00018): Adjusts reengage delay when the target is low_health.
+- `reengage_delay_high_health` (tactics, power 0.000195): Adjusts reengage delay when the target is high_health.
+- `reengage_delay_after_hit` (tactics, power 0.000165): Adjusts reengage delay when the target is after_hit.
+- `target_rhythm_adaptation_close` (tactics, power 0.00015): Adjusts target rhythm adaptation when the target is close.
+- `target_rhythm_adaptation_mid` (tactics, power 0.00012): Adjusts target rhythm adaptation when the target is mid.
+- `target_rhythm_adaptation_far` (tactics, power 0.00012): Adjusts target rhythm adaptation when the target is far.
+- `target_rhythm_adaptation_left` (tactics, power 0.000135): Adjusts target rhythm adaptation when the target is left.
+- `target_rhythm_adaptation_right` (tactics, power 0.00015): Adjusts target rhythm adaptation when the target is right.
+- `target_rhythm_adaptation_diagonal` (tactics, power 0.000195): Adjusts target rhythm adaptation when the target is diagonal.
+- `target_rhythm_adaptation_sprinting` (tactics, power 0.00021): Adjusts target rhythm adaptation when the target is sprinting.
+- `target_rhythm_adaptation_walking` (tactics, power 0.00018): Adjusts target rhythm adaptation when the target is walking.
+- `target_rhythm_adaptation_jumping` (tactics, power 0.00018): Adjusts target rhythm adaptation when the target is jumping.
+- `target_rhythm_adaptation_falling` (tactics, power 0.00018): Adjusts target rhythm adaptation when the target is falling.
+- `target_rhythm_adaptation_stationary` (tactics, power 0.00012): Adjusts target rhythm adaptation when the target is stationary.
+- `target_rhythm_adaptation_retreating` (tactics, power 0.00012): Adjusts target rhythm adaptation when the target is retreating.
+- `target_rhythm_adaptation_approaching` (tactics, power 0.000135): Adjusts target rhythm adaptation when the target is approaching.
+- `target_rhythm_adaptation_low_health` (tactics, power 0.00012): Adjusts target rhythm adaptation when the target is low_health.
+- `target_rhythm_adaptation_high_health` (tactics, power 0.000135): Adjusts target rhythm adaptation when the target is high_health.
+- `target_rhythm_adaptation_after_hit` (tactics, power 0.00021): Adjusts target rhythm adaptation when the target is after_hit.
+- `reaction_jitter_close` (simulation, power 0.000165): Adjusts reaction jitter when the target is close.
+- `reaction_jitter_mid` (simulation, power 0.000135): Adjusts reaction jitter when the target is mid.
+- `reaction_jitter_far` (simulation, power 0.000135): Adjusts reaction jitter when the target is far.
+- `reaction_jitter_left` (simulation, power 0.00015): Adjusts reaction jitter when the target is left.
+- `reaction_jitter_right` (simulation, power 0.000165): Adjusts reaction jitter when the target is right.
+- `reaction_jitter_diagonal` (simulation, power 0.00021): Adjusts reaction jitter when the target is diagonal.
+- `reaction_jitter_sprinting` (simulation, power 0.00012): Adjusts reaction jitter when the target is sprinting.
+- `reaction_jitter_walking` (simulation, power 0.000195): Adjusts reaction jitter when the target is walking.
+- `reaction_jitter_jumping` (simulation, power 0.000195): Adjusts reaction jitter when the target is jumping.
+- `reaction_jitter_falling` (simulation, power 0.000195): Adjusts reaction jitter when the target is falling.
+- `reaction_jitter_stationary` (simulation, power 0.000135): Adjusts reaction jitter when the target is stationary.
+- `reaction_jitter_retreating` (simulation, power 0.000135): Adjusts reaction jitter when the target is retreating.
+- `reaction_jitter_approaching` (simulation, power 0.00015): Adjusts reaction jitter when the target is approaching.
+- `reaction_jitter_low_health` (simulation, power 0.000135): Adjusts reaction jitter when the target is low_health.
+- `reaction_jitter_high_health` (simulation, power 0.00015): Adjusts reaction jitter when the target is high_health.
+- `reaction_jitter_after_hit` (simulation, power 0.00012): Adjusts reaction jitter when the target is after_hit.
+- `decision_pause_close` (simulation, power 0.00015): Adjusts decision pause when the target is close.
+- `decision_pause_mid` (simulation, power 0.00012): Adjusts decision pause when the target is mid.
+- `decision_pause_far` (simulation, power 0.00012): Adjusts decision pause when the target is far.
+- `decision_pause_left` (simulation, power 0.000135): Adjusts decision pause when the target is left.
+- `decision_pause_right` (simulation, power 0.00015): Adjusts decision pause when the target is right.
+- `decision_pause_diagonal` (simulation, power 0.000195): Adjusts decision pause when the target is diagonal.
+- `decision_pause_sprinting` (simulation, power 0.00021): Adjusts decision pause when the target is sprinting.
+- `decision_pause_walking` (simulation, power 0.00018): Adjusts decision pause when the target is walking.
+- `decision_pause_jumping` (simulation, power 0.00018): Adjusts decision pause when the target is jumping.
+- `decision_pause_falling` (simulation, power 0.00018): Adjusts decision pause when the target is falling.
+- `decision_pause_stationary` (simulation, power 0.00012): Adjusts decision pause when the target is stationary.
+- `decision_pause_retreating` (simulation, power 0.00012): Adjusts decision pause when the target is retreating.
+- `decision_pause_approaching` (simulation, power 0.000135): Adjusts decision pause when the target is approaching.
+- `decision_pause_low_health` (simulation, power 0.00012): Adjusts decision pause when the target is low_health.
+- `decision_pause_high_health` (simulation, power 0.000135): Adjusts decision pause when the target is high_health.
+- `decision_pause_after_hit` (simulation, power 0.00021): Adjusts decision pause when the target is after_hit.
+- `input_latency_variance_close` (simulation, power 0.000165): Adjusts input latency variance when the target is close.
+- `input_latency_variance_mid` (simulation, power 0.000135): Adjusts input latency variance when the target is mid.
+- `input_latency_variance_far` (simulation, power 0.000135): Adjusts input latency variance when the target is far.
+- `input_latency_variance_left` (simulation, power 0.00015): Adjusts input latency variance when the target is left.
+- `input_latency_variance_right` (simulation, power 0.000165): Adjusts input latency variance when the target is right.
+- `input_latency_variance_diagonal` (simulation, power 0.00021): Adjusts input latency variance when the target is diagonal.
+- `input_latency_variance_sprinting` (simulation, power 0.00012): Adjusts input latency variance when the target is sprinting.
+- `input_latency_variance_walking` (simulation, power 0.000195): Adjusts input latency variance when the target is walking.
+- `input_latency_variance_jumping` (simulation, power 0.000195): Adjusts input latency variance when the target is jumping.
+- `input_latency_variance_falling` (simulation, power 0.000195): Adjusts input latency variance when the target is falling.
+- `input_latency_variance_stationary` (simulation, power 0.000135): Adjusts input latency variance when the target is stationary.
+- `input_latency_variance_retreating` (simulation, power 0.000135): Adjusts input latency variance when the target is retreating.
+- `input_latency_variance_approaching` (simulation, power 0.00015): Adjusts input latency variance when the target is approaching.
+- `input_latency_variance_low_health` (simulation, power 0.000135): Adjusts input latency variance when the target is low_health.
+- `input_latency_variance_high_health` (simulation, power 0.00015): Adjusts input latency variance when the target is high_health.
+- `input_latency_variance_after_hit` (simulation, power 0.00012): Adjusts input latency variance when the target is after_hit.
+- `turn_smoothing_close` (simulation, power 0.00015): Adjusts turn smoothing when the target is close.
+- `turn_smoothing_mid` (simulation, power 0.00012): Adjusts turn smoothing when the target is mid.
+- `turn_smoothing_far` (simulation, power 0.00012): Adjusts turn smoothing when the target is far.
+- `turn_smoothing_left` (simulation, power 0.000135): Adjusts turn smoothing when the target is left.
+- `turn_smoothing_right` (simulation, power 0.00015): Adjusts turn smoothing when the target is right.
+- `turn_smoothing_diagonal` (simulation, power 0.000195): Adjusts turn smoothing when the target is diagonal.
+- `turn_smoothing_sprinting` (simulation, power 0.00021): Adjusts turn smoothing when the target is sprinting.
+- `turn_smoothing_walking` (simulation, power 0.00018): Adjusts turn smoothing when the target is walking.
+- `turn_smoothing_jumping` (simulation, power 0.00018): Adjusts turn smoothing when the target is jumping.
+- `turn_smoothing_falling` (simulation, power 0.00018): Adjusts turn smoothing when the target is falling.
+- `turn_smoothing_stationary` (simulation, power 0.00012): Adjusts turn smoothing when the target is stationary.
+- `turn_smoothing_retreating` (simulation, power 0.00012): Adjusts turn smoothing when the target is retreating.
+- `turn_smoothing_approaching` (simulation, power 0.000135): Adjusts turn smoothing when the target is approaching.
+- `turn_smoothing_low_health` (simulation, power 0.00012): Adjusts turn smoothing when the target is low_health.
+- `turn_smoothing_high_health` (simulation, power 0.000135): Adjusts turn smoothing when the target is high_health.
+- `turn_smoothing_after_hit` (simulation, power 0.00021): Adjusts turn smoothing when the target is after_hit.
+- `movement_noise_close` (simulation, power 0.00015): Adjusts movement noise when the target is close.
+- `movement_noise_mid` (simulation, power 0.00012): Adjusts movement noise when the target is mid.
+- `movement_noise_far` (simulation, power 0.00012): Adjusts movement noise when the target is far.
+- `movement_noise_left` (simulation, power 0.000135): Adjusts movement noise when the target is left.
+- `movement_noise_right` (simulation, power 0.00015): Adjusts movement noise when the target is right.
+- `movement_noise_diagonal` (simulation, power 0.000195): Adjusts movement noise when the target is diagonal.
+- `movement_noise_sprinting` (simulation, power 0.00021): Adjusts movement noise when the target is sprinting.
+- `movement_noise_walking` (simulation, power 0.00018): Adjusts movement noise when the target is walking.
+- `movement_noise_jumping` (simulation, power 0.00018): Adjusts movement noise when the target is jumping.
+- `movement_noise_falling` (simulation, power 0.00018): Adjusts movement noise when the target is falling.
+- `movement_noise_stationary` (simulation, power 0.00012): Adjusts movement noise when the target is stationary.
+- `movement_noise_retreating` (simulation, power 0.00012): Adjusts movement noise when the target is retreating.
+- `movement_noise_approaching` (simulation, power 0.000135): Adjusts movement noise when the target is approaching.
+- `movement_noise_low_health` (simulation, power 0.00012): Adjusts movement noise when the target is low_health.
+- `movement_noise_high_health` (simulation, power 0.000135): Adjusts movement noise when the target is high_health.
+- `movement_noise_after_hit` (simulation, power 0.00021): Adjusts movement noise when the target is after_hit.
+- `aim_noise_phase_close` (simulation, power 0.000165): Adjusts aim noise phase when the target is close.
+- `aim_noise_phase_mid` (simulation, power 0.000135): Adjusts aim noise phase when the target is mid.
+- `aim_noise_phase_far` (simulation, power 0.000135): Adjusts aim noise phase when the target is far.
+- `aim_noise_phase_left` (simulation, power 0.00015): Adjusts aim noise phase when the target is left.
+- `aim_noise_phase_right` (simulation, power 0.000165): Adjusts aim noise phase when the target is right.
+- `aim_noise_phase_diagonal` (simulation, power 0.00021): Adjusts aim noise phase when the target is diagonal.
+- `aim_noise_phase_sprinting` (simulation, power 0.00012): Adjusts aim noise phase when the target is sprinting.
+- `aim_noise_phase_walking` (simulation, power 0.000195): Adjusts aim noise phase when the target is walking.
+- `aim_noise_phase_jumping` (simulation, power 0.000195): Adjusts aim noise phase when the target is jumping.
+- `aim_noise_phase_falling` (simulation, power 0.000195): Adjusts aim noise phase when the target is falling.
+- `aim_noise_phase_stationary` (simulation, power 0.000135): Adjusts aim noise phase when the target is stationary.
+- `aim_noise_phase_retreating` (simulation, power 0.000135): Adjusts aim noise phase when the target is retreating.
+- `aim_noise_phase_approaching` (simulation, power 0.00015): Adjusts aim noise phase when the target is approaching.
+- `aim_noise_phase_low_health` (simulation, power 0.000135): Adjusts aim noise phase when the target is low_health.
+- `aim_noise_phase_high_health` (simulation, power 0.00015): Adjusts aim noise phase when the target is high_health.
+- `aim_noise_phase_after_hit` (simulation, power 0.00012): Adjusts aim noise phase when the target is after_hit.
+- `idle_micro_pause_close` (simulation, power 0.00018): Adjusts idle micro pause when the target is close.
+- `idle_micro_pause_mid` (simulation, power 0.00015): Adjusts idle micro pause when the target is mid.
+- `idle_micro_pause_far` (simulation, power 0.00015): Adjusts idle micro pause when the target is far.
+- `idle_micro_pause_left` (simulation, power 0.000165): Adjusts idle micro pause when the target is left.
+- `idle_micro_pause_right` (simulation, power 0.00018): Adjusts idle micro pause when the target is right.
+- `idle_micro_pause_diagonal` (simulation, power 0.00012): Adjusts idle micro pause when the target is diagonal.
+- `idle_micro_pause_sprinting` (simulation, power 0.000135): Adjusts idle micro pause when the target is sprinting.
+- `idle_micro_pause_walking` (simulation, power 0.00021): Adjusts idle micro pause when the target is walking.
+- `idle_micro_pause_jumping` (simulation, power 0.00021): Adjusts idle micro pause when the target is jumping.
+- `idle_micro_pause_falling` (simulation, power 0.00021): Adjusts idle micro pause when the target is falling.
+- `idle_micro_pause_stationary` (simulation, power 0.00015): Adjusts idle micro pause when the target is stationary.
+- `idle_micro_pause_retreating` (simulation, power 0.00015): Adjusts idle micro pause when the target is retreating.
+- `idle_micro_pause_approaching` (simulation, power 0.000165): Adjusts idle micro pause when the target is approaching.
+- `idle_micro_pause_low_health` (simulation, power 0.00015): Adjusts idle micro pause when the target is low_health.
+- `idle_micro_pause_high_health` (simulation, power 0.000165): Adjusts idle micro pause when the target is high_health.
+- `idle_micro_pause_after_hit` (simulation, power 0.000135): Adjusts idle micro pause when the target is after_hit.
+- `human_timing_drift_close` (simulation, power 0.00021): Adjusts human timing drift when the target is close.
+- `human_timing_drift_mid` (simulation, power 0.00018): Adjusts human timing drift when the target is mid.
+- `human_timing_drift_far` (simulation, power 0.00018): Adjusts human timing drift when the target is far.
+- `human_timing_drift_left` (simulation, power 0.000195): Adjusts human timing drift when the target is left.
+- `human_timing_drift_right` (simulation, power 0.00021): Adjusts human timing drift when the target is right.
+- `human_timing_drift_diagonal` (simulation, power 0.00015): Adjusts human timing drift when the target is diagonal.
+- `human_timing_drift_sprinting` (simulation, power 0.000165): Adjusts human timing drift when the target is sprinting.
+- `human_timing_drift_walking` (simulation, power 0.000135): Adjusts human timing drift when the target is walking.
+- `human_timing_drift_jumping` (simulation, power 0.000135): Adjusts human timing drift when the target is jumping.
+- `human_timing_drift_falling` (simulation, power 0.000135): Adjusts human timing drift when the target is falling.
+- `human_timing_drift_stationary` (simulation, power 0.00018): Adjusts human timing drift when the target is stationary.
+- `human_timing_drift_retreating` (simulation, power 0.00018): Adjusts human timing drift when the target is retreating.
+- `human_timing_drift_approaching` (simulation, power 0.000195): Adjusts human timing drift when the target is approaching.
+- `human_timing_drift_low_health` (simulation, power 0.00018): Adjusts human timing drift when the target is low_health.
+- `human_timing_drift_high_health` (simulation, power 0.000195): Adjusts human timing drift when the target is high_health.
+- `human_timing_drift_after_hit` (simulation, power 0.000165): Adjusts human timing drift when the target is after_hit.

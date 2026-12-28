@@ -1,0 +1,420 @@
+# Built-in PvP Kit Catalog
+
+Total: **416 unique kit IDs**. Custom loadouts can also be saved in-game with `/pvp kit save <name>`.
+
+- `sword_classic` — **Sword Classic** (Sword): Classic Sword training loadout.
+- `sword_nodebuff` — **Sword NoDebuff** (Sword): NoDebuff Sword training loadout.
+- `sword_debuff` — **Sword Debuff** (Sword): Debuff Sword training loadout.
+- `sword_combo` — **Sword Combo** (Sword): Combo Sword training loadout.
+- `sword_gapple` — **Sword Gapple** (Sword): Gapple Sword training loadout.
+- `sword_shield` — **Sword Shield** (Sword): Shield Sword training loadout.
+- `sword_iron` — **Sword Iron** (Sword): Iron Sword training loadout.
+- `sword_diamond` — **Sword Diamond** (Sword): Diamond Sword training loadout.
+- `sword_netherite` — **Sword Netherite** (Sword): Netherite Sword training loadout.
+- `sword_speed` — **Sword Speed** (Sword): Speed Sword training loadout.
+- `sword_knockback` — **Sword Knockback** (Sword): Knockback Sword training loadout.
+- `sword_practice` — **Sword Practice** (Sword): Practice Sword training loadout.
+- `axe_classic` — **Axe Classic** (Axe): Classic Axe training loadout.
+- `axe_shield` — **Axe Shield** (Axe): Shield Axe training loadout.
+- `axe_iron` — **Axe Iron** (Axe): Iron Axe training loadout.
+- `axe_diamond` — **Axe Diamond** (Axe): Diamond Axe training loadout.
+- `axe_netherite` — **Axe Netherite** (Axe): Netherite Axe training loadout.
+- `axe_counter` — **Axe Counter** (Axe): Counter Axe training loadout.
+- `axe_combo` — **Axe Combo** (Axe): Combo Axe training loadout.
+- `axe_noshield` — **Axe NoShield** (Axe): NoShield Axe training loadout.
+- `axe_heavy` — **Axe Heavy** (Axe): Heavy Axe training loadout.
+- `axe_speed` — **Axe Speed** (Axe): Speed Axe training loadout.
+- `axe_ranked` — **Axe Ranked** (Axe): Ranked Axe training loadout.
+- `axe_practice` — **Axe Practice** (Axe): Practice Axe training loadout.
+- `crystal_classic` — **Crystal Classic** (Crystal): Classic Crystal training loadout.
+- `crystal_anchor` — **Crystal Anchor** (Crystal): Anchor Crystal training loadout.
+- `crystal_totem` — **Crystal Totem** (Crystal): Totem Crystal training loadout.
+- `crystal_nototem` — **Crystal NoTotem** (Crystal): NoTotem Crystal training loadout.
+- `crystal_obsidian` — **Crystal Obsidian** (Crystal): Obsidian Crystal training loadout.
+- `crystal_obbyless` — **Crystal Obbyless** (Crystal): Obbyless Crystal training loadout.
+- `crystal_ender` — **Crystal Ender** (Crystal): Ender Crystal training loadout.
+- `crystal_speed` — **Crystal Speed** (Crystal): Speed Crystal training loadout.
+- `crystal_lowgear` — **Crystal LowGear** (Crystal): LowGear Crystal training loadout.
+- `crystal_fullgear` — **Crystal FullGear** (Crystal): FullGear Crystal training loadout.
+- `crystal_ranked` — **Crystal Ranked** (Crystal): Ranked Crystal training loadout.
+- `crystal_practice` — **Crystal Practice** (Crystal): Practice Crystal training loadout.
+- `uhc_classic` — **UHC Classic** (UHC): Classic UHC training loadout.
+- `uhc_iron` — **UHC Iron** (UHC): Iron UHC training loadout.
+- `uhc_diamond` — **UHC Diamond** (UHC): Diamond UHC training loadout.
+- `uhc_norod` — **UHC NoRod** (UHC): NoRod UHC training loadout.
+- `uhc_rod` — **UHC Rod** (UHC): Rod UHC training loadout.
+- `uhc_build` — **UHC Build** (UHC): Build UHC training loadout.
+- `uhc_nobuild` — **UHC NoBuild** (UHC): NoBuild UHC training loadout.
+- `uhc_archer` — **UHC Archer** (UHC): Archer UHC training loadout.
+- `uhc_gapple` — **UHC Gapple** (UHC): Gapple UHC training loadout.
+- `uhc_speed` — **UHC Speed** (UHC): Speed UHC training loadout.
+- `uhc_ranked` — **UHC Ranked** (UHC): Ranked UHC training loadout.
+- `uhc_practice` — **UHC Practice** (UHC): Practice UHC training loadout.
+- `potion_nodebuff` — **Potion NoDebuff** (Potion): NoDebuff Potion training loadout.
+- `potion_debuff` — **Potion Debuff** (Potion): Debuff Potion training loadout.
+- `potion_archer` — **Potion Archer** (Potion): Archer Potion training loadout.
+- `potion_speed` — **Potion Speed** (Potion): Speed Potion training loadout.
+- `potion_strength` — **Potion Strength** (Potion): Strength Potion training loadout.
+- `potion_slow` — **Potion Slow** (Potion): Slow Potion training loadout.
+- `potion_classic` — **Potion Classic** (Potion): Classic Potion training loadout.
+- `potion_combo` — **Potion Combo** (Potion): Combo Potion training loadout.
+- `potion_iron` — **Potion Iron** (Potion): Iron Potion training loadout.
+- `potion_diamond` — **Potion Diamond** (Potion): Diamond Potion training loadout.
+- `potion_ranked` — **Potion Ranked** (Potion): Ranked Potion training loadout.
+- `potion_practice` — **Potion Practice** (Potion): Practice Potion training loadout.
+- `smp_classic` — **SMP Classic** (SMP): Classic SMP training loadout.
+- `smp_survival` — **SMP Survival** (SMP): Survival SMP training loadout.
+- `smp_diamond` — **SMP Diamond** (SMP): Diamond SMP training loadout.
+- `smp_netherite` — **SMP Netherite** (SMP): Netherite SMP training loadout.
+- `smp_shield` — **SMP Shield** (SMP): Shield SMP training loadout.
+- `smp_trident` — **SMP Trident** (SMP): Trident SMP training loadout.
+- `smp_bow` — **SMP Bow** (SMP): Bow SMP training loadout.
+- `smp_crossbow` — **SMP Crossbow** (SMP): Crossbow SMP training loadout.
+- `smp_pearl` — **SMP Pearl** (SMP): Pearl SMP training loadout.
+- `smp_totem` — **SMP Totem** (SMP): Totem SMP training loadout.
+- `smp_ranked` — **SMP Ranked** (SMP): Ranked SMP training loadout.
+- `smp_practice` — **SMP Practice** (SMP): Practice SMP training loadout.
+- `mace_wind` — **Mace Wind** (Mace): Wind Mace training loadout.
+- `mace_heavy` — **Mace Heavy** (Mace): Heavy Mace training loadout.
+- `mace_shield` — **Mace Shield** (Mace): Shield Mace training loadout.
+- `mace_noshield` — **Mace NoShield** (Mace): NoShield Mace training loadout.
+- `mace_crystal` — **Mace Crystal** (Mace): Crystal Mace training loadout.
+- `mace_clutch` — **Mace Clutch** (Mace): Clutch Mace training loadout.
+- `mace_parkour` — **Mace Parkour** (Mace): Parkour Mace training loadout.
+- `mace_highground` — **Mace HighGround** (Mace): HighGround Mace training loadout.
+- `mace_lowgear` — **Mace LowGear** (Mace): LowGear Mace training loadout.
+- `mace_fullgear` — **Mace FullGear** (Mace): FullGear Mace training loadout.
+- `mace_ranked` — **Mace Ranked** (Mace): Ranked Mace training loadout.
+- `mace_practice` — **Mace Practice** (Mace): Practice Mace training loadout.
+- `trident_classic` — **Trident Classic** (Trident): Classic Trident training loadout.
+- `trident_riptide` — **Trident Riptide** (Trident): Riptide Trident training loadout.
+- `trident_channeling` — **Trident Channeling** (Trident): Channeling Trident training loadout.
+- `trident_loyalty` — **Trident Loyalty** (Trident): Loyalty Trident training loadout.
+- `trident_water` — **Trident Water** (Trident): Water Trident training loadout.
+- `trident_storm` — **Trident Storm** (Trident): Storm Trident training loadout.
+- `trident_shield` — **Trident Shield** (Trident): Shield Trident training loadout.
+- `trident_bow` — **Trident Bow** (Trident): Bow Trident training loadout.
+- `trident_combo` — **Trident Combo** (Trident): Combo Trident training loadout.
+- `trident_ranked` — **Trident Ranked** (Trident): Ranked Trident training loadout.
+- `trident_practice` — **Trident Practice** (Trident): Practice Trident training loadout.
+- `minecart_classic` — **Minecart Classic** (Minecart): Classic Minecart training loadout.
+- `minecart_tnt` — **Minecart TNT** (Minecart): TNT Minecart training loadout.
+- `minecart_crystal` — **Minecart Crystal** (Minecart): Crystal Minecart training loadout.
+- `minecart_trap` — **Minecart Trap** (Minecart): Trap Minecart training loadout.
+- `minecart_quick` — **Minecart Quick** (Minecart): Quick Minecart training loadout.
+- `minecart_defensive` — **Minecart Defensive** (Minecart): Defensive Minecart training loadout.
+- `minecart_offensive` — **Minecart Offensive** (Minecart): Offensive Minecart training loadout.
+- `minecart_nototem` — **Minecart NoTotem** (Minecart): NoTotem Minecart training loadout.
+- `minecart_totem` — **Minecart Totem** (Minecart): Totem Minecart training loadout.
+- `minecart_ranked` — **Minecart Ranked** (Minecart): Ranked Minecart training loadout.
+- `minecart_practice` — **Minecart Practice** (Minecart): Practice Minecart training loadout.
+- `minecart_training` — **Minecart Training** (Minecart): Training Minecart training loadout.
+- `bow_classic` — **Bow Classic** (Bow): Classic Bow training loadout.
+- `bow_crossbow` — **Bow Crossbow** (Bow): Crossbow Bow training loadout.
+- `bow_power` — **Bow Power** (Bow): Power Bow training loadout.
+- `bow_multishot` — **Bow Multishot** (Bow): Multishot Bow training loadout.
+- `bow_punch` — **Bow Punch** (Bow): Punch Bow training loadout.
+- `bow_closerange` — **Bow CloseRange** (Bow): CloseRange Bow training loadout.
+- `bow_longrange` — **Bow LongRange** (Bow): LongRange Bow training loadout.
+- `bow_moving` — **Bow Moving** (Bow): Moving Bow training loadout.
+- `bow_jump` — **Bow Jump** (Bow): Jump Bow training loadout.
+- `bow_ranked` — **Bow Ranked** (Bow): Ranked Bow training loadout.
+- `bow_practice` — **Bow Practice** (Bow): Practice Bow training loadout.
+- `bedwars_rush` — **BedWars Rush** (BedWars): Rush BedWars training loadout.
+- `bedwars_defence` — **BedWars Defence** (BedWars): Defence BedWars training loadout.
+- `bedwars_bridge` — **BedWars Bridge** (BedWars): Bridge BedWars training loadout.
+- `bedwars_iron` — **BedWars Iron** (BedWars): Iron BedWars training loadout.
+- `bedwars_diamond` — **BedWars Diamond** (BedWars): Diamond BedWars training loadout.
+- `bedwars_emerald` — **BedWars Emerald** (BedWars): Emerald BedWars training loadout.
+- `bedwars_knockback` — **BedWars Knockback** (BedWars): Knockback BedWars training loadout.
+- `bedwars_fireball` — **BedWars Fireball** (BedWars): Fireball BedWars training loadout.
+- `bedwars_classic` — **BedWars Classic** (BedWars): Classic BedWars training loadout.
+- `bedwars_ranked` — **BedWars Ranked** (BedWars): Ranked BedWars training loadout.
+- `sword_classic_expanded` — **Sword Classic** (Sword): Classic balanced setup
+- `sword_iron_beginner` — **Sword Iron Beginner** (Sword): Lower gear beginner setup
+- `sword_diamond_practice` — **Sword Diamond Practice** (Sword): Diamond gear practice setup
+- `sword_netherite_ranked` — **Sword Netherite Ranked** (Sword): Ranked netherite setup
+- `sword_speed_pearl` — **Sword Speed Pearl** (Sword): Speed and pearl pressure setup
+- `sword_gapple_sustain` — **Sword Gapple Sustain** (Sword): Golden apple sustain setup
+- `sword_shield_defence` — **Sword Shield Defence** (Sword): Shield-focused defence setup
+- `sword_no_shield_aggressive` — **Sword No Shield Aggressive** (Sword): Aggressive no-shield setup
+- `sword_combo_training` — **Sword Combo Training** (Sword): Combo and movement training setup
+- `sword_debuff_control` — **Sword Debuff Control** (Sword): Debuff control setup
+- `sword_knockback_spacing` — **Sword Knockback Spacing** (Sword): Knockback and spacing practice setup
+- `sword_lowgear_clutch` — **Sword Lowgear Clutch** (Sword): Low gear clutch practice setup
+- `sword_diamond_gapple` — **Sword Diamond Gapple** (Sword): Diamond gear with extra healing
+- `sword_iron_speed` — **Sword Iron Speed** (Sword): Iron gear speed practice setup
+- `sword_totem_survival` — **Sword Totem Survival** (Sword): Totem survival practice setup
+- `sword_no_totem_risk` — **Sword No Totem Risk** (Sword): High-risk no-totem setup
+- `sword_anchor_control` — **Sword Anchor Control** (Sword): Anchor and glowstone practice setup
+- `sword_obbyless_precision` — **Sword Obbyless Precision** (Sword): Precision placement practice setup
+- `sword_bow_crossbow` — **Sword Bow Crossbow** (Sword): Bow and crossbow pressure setup
+- `sword_bridge_rush` — **Sword Bridge Rush** (Sword): Bridge and rush practice setup
+- `sword_fireball_defence` — **Sword Fireball Defence** (Sword): Fireball and defence practice setup
+- `sword_emerald_economy` — **Sword Emerald Economy** (Sword): Emerald and resource management setup
+- `sword_water_clutch` — **Sword Water Clutch** (Sword): Water clutch and recovery setup
+- `sword_parkour_movement` — **Sword Parkour Movement** (Sword): Parkour and movement practice setup
+- `axe_classic_expanded` — **Axe Classic** (Axe): Classic balanced setup
+- `axe_iron_beginner` — **Axe Iron Beginner** (Axe): Lower gear beginner setup
+- `axe_diamond_practice` — **Axe Diamond Practice** (Axe): Diamond gear practice setup
+- `axe_netherite_ranked` — **Axe Netherite Ranked** (Axe): Ranked netherite setup
+- `axe_speed_pearl` — **Axe Speed Pearl** (Axe): Speed and pearl pressure setup
+- `axe_gapple_sustain` — **Axe Gapple Sustain** (Axe): Golden apple sustain setup
+- `axe_shield_defence` — **Axe Shield Defence** (Axe): Shield-focused defence setup
+- `axe_no_shield_aggressive` — **Axe No Shield Aggressive** (Axe): Aggressive no-shield setup
+- `axe_combo_training` — **Axe Combo Training** (Axe): Combo and movement training setup
+- `axe_debuff_control` — **Axe Debuff Control** (Axe): Debuff control setup
+- `axe_knockback_spacing` — **Axe Knockback Spacing** (Axe): Knockback and spacing practice setup
+- `axe_lowgear_clutch` — **Axe Lowgear Clutch** (Axe): Low gear clutch practice setup
+- `axe_diamond_gapple` — **Axe Diamond Gapple** (Axe): Diamond gear with extra healing
+- `axe_iron_speed` — **Axe Iron Speed** (Axe): Iron gear speed practice setup
+- `axe_totem_survival` — **Axe Totem Survival** (Axe): Totem survival practice setup
+- `axe_no_totem_risk` — **Axe No Totem Risk** (Axe): High-risk no-totem setup
+- `axe_anchor_control` — **Axe Anchor Control** (Axe): Anchor and glowstone practice setup
+- `axe_obbyless_precision` — **Axe Obbyless Precision** (Axe): Precision placement practice setup
+- `axe_bow_crossbow` — **Axe Bow Crossbow** (Axe): Bow and crossbow pressure setup
+- `axe_bridge_rush` — **Axe Bridge Rush** (Axe): Bridge and rush practice setup
+- `axe_fireball_defence` — **Axe Fireball Defence** (Axe): Fireball and defence practice setup
+- `axe_emerald_economy` — **Axe Emerald Economy** (Axe): Emerald and resource management setup
+- `axe_water_clutch` — **Axe Water Clutch** (Axe): Water clutch and recovery setup
+- `axe_parkour_movement` — **Axe Parkour Movement** (Axe): Parkour and movement practice setup
+- `crystal_classic_expanded` — **Crystal Classic** (Crystal): Classic balanced setup
+- `crystal_iron_beginner` — **Crystal Iron Beginner** (Crystal): Lower gear beginner setup
+- `crystal_diamond_practice` — **Crystal Diamond Practice** (Crystal): Diamond gear practice setup
+- `crystal_netherite_ranked` — **Crystal Netherite Ranked** (Crystal): Ranked netherite setup
+- `crystal_speed_pearl` — **Crystal Speed Pearl** (Crystal): Speed and pearl pressure setup
+- `crystal_gapple_sustain` — **Crystal Gapple Sustain** (Crystal): Golden apple sustain setup
+- `crystal_shield_defence` — **Crystal Shield Defence** (Crystal): Shield-focused defence setup
+- `crystal_no_shield_aggressive` — **Crystal No Shield Aggressive** (Crystal): Aggressive no-shield setup
+- `crystal_combo_training` — **Crystal Combo Training** (Crystal): Combo and movement training setup
+- `crystal_debuff_control` — **Crystal Debuff Control** (Crystal): Debuff control setup
+- `crystal_knockback_spacing` — **Crystal Knockback Spacing** (Crystal): Knockback and spacing practice setup
+- `crystal_lowgear_clutch` — **Crystal Lowgear Clutch** (Crystal): Low gear clutch practice setup
+- `crystal_diamond_gapple` — **Crystal Diamond Gapple** (Crystal): Diamond gear with extra healing
+- `crystal_iron_speed` — **Crystal Iron Speed** (Crystal): Iron gear speed practice setup
+- `crystal_totem_survival` — **Crystal Totem Survival** (Crystal): Totem survival practice setup
+- `crystal_no_totem_risk` — **Crystal No Totem Risk** (Crystal): High-risk no-totem setup
+- `crystal_anchor_control` — **Crystal Anchor Control** (Crystal): Anchor and glowstone practice setup
+- `crystal_obbyless_precision` — **Crystal Obbyless Precision** (Crystal): Precision placement practice setup
+- `crystal_bow_crossbow` — **Crystal Bow Crossbow** (Crystal): Bow and crossbow pressure setup
+- `crystal_bridge_rush` — **Crystal Bridge Rush** (Crystal): Bridge and rush practice setup
+- `crystal_fireball_defence` — **Crystal Fireball Defence** (Crystal): Fireball and defence practice setup
+- `crystal_emerald_economy` — **Crystal Emerald Economy** (Crystal): Emerald and resource management setup
+- `crystal_water_clutch` — **Crystal Water Clutch** (Crystal): Water clutch and recovery setup
+- `crystal_parkour_movement` — **Crystal Parkour Movement** (Crystal): Parkour and movement practice setup
+- `uhc_classic_expanded` — **UHC Classic** (UHC): Classic balanced setup
+- `uhc_iron_beginner` — **UHC Iron Beginner** (UHC): Lower gear beginner setup
+- `uhc_diamond_practice` — **UHC Diamond Practice** (UHC): Diamond gear practice setup
+- `uhc_netherite_ranked` — **UHC Netherite Ranked** (UHC): Ranked netherite setup
+- `uhc_speed_pearl` — **UHC Speed Pearl** (UHC): Speed and pearl pressure setup
+- `uhc_gapple_sustain` — **UHC Gapple Sustain** (UHC): Golden apple sustain setup
+- `uhc_shield_defence` — **UHC Shield Defence** (UHC): Shield-focused defence setup
+- `uhc_no_shield_aggressive` — **UHC No Shield Aggressive** (UHC): Aggressive no-shield setup
+- `uhc_combo_training` — **UHC Combo Training** (UHC): Combo and movement training setup
+- `uhc_debuff_control` — **UHC Debuff Control** (UHC): Debuff control setup
+- `uhc_knockback_spacing` — **UHC Knockback Spacing** (UHC): Knockback and spacing practice setup
+- `uhc_lowgear_clutch` — **UHC Lowgear Clutch** (UHC): Low gear clutch practice setup
+- `uhc_diamond_gapple` — **UHC Diamond Gapple** (UHC): Diamond gear with extra healing
+- `uhc_iron_speed` — **UHC Iron Speed** (UHC): Iron gear speed practice setup
+- `uhc_totem_survival` — **UHC Totem Survival** (UHC): Totem survival practice setup
+- `uhc_no_totem_risk` — **UHC No Totem Risk** (UHC): High-risk no-totem setup
+- `uhc_anchor_control` — **UHC Anchor Control** (UHC): Anchor and glowstone practice setup
+- `uhc_obbyless_precision` — **UHC Obbyless Precision** (UHC): Precision placement practice setup
+- `uhc_bow_crossbow` — **UHC Bow Crossbow** (UHC): Bow and crossbow pressure setup
+- `uhc_bridge_rush` — **UHC Bridge Rush** (UHC): Bridge and rush practice setup
+- `uhc_fireball_defence` — **UHC Fireball Defence** (UHC): Fireball and defence practice setup
+- `uhc_emerald_economy` — **UHC Emerald Economy** (UHC): Emerald and resource management setup
+- `uhc_water_clutch` — **UHC Water Clutch** (UHC): Water clutch and recovery setup
+- `uhc_parkour_movement` — **UHC Parkour Movement** (UHC): Parkour and movement practice setup
+- `potion_classic_expanded` — **Potion Classic** (Potion): Classic balanced setup
+- `potion_iron_beginner` — **Potion Iron Beginner** (Potion): Lower gear beginner setup
+- `potion_diamond_practice` — **Potion Diamond Practice** (Potion): Diamond gear practice setup
+- `potion_netherite_ranked` — **Potion Netherite Ranked** (Potion): Ranked netherite setup
+- `potion_speed_pearl` — **Potion Speed Pearl** (Potion): Speed and pearl pressure setup
+- `potion_gapple_sustain` — **Potion Gapple Sustain** (Potion): Golden apple sustain setup
+- `potion_shield_defence` — **Potion Shield Defence** (Potion): Shield-focused defence setup
+- `potion_no_shield_aggressive` — **Potion No Shield Aggressive** (Potion): Aggressive no-shield setup
+- `potion_combo_training` — **Potion Combo Training** (Potion): Combo and movement training setup
+- `potion_debuff_control` — **Potion Debuff Control** (Potion): Debuff control setup
+- `potion_knockback_spacing` — **Potion Knockback Spacing** (Potion): Knockback and spacing practice setup
+- `potion_lowgear_clutch` — **Potion Lowgear Clutch** (Potion): Low gear clutch practice setup
+- `potion_diamond_gapple` — **Potion Diamond Gapple** (Potion): Diamond gear with extra healing
+- `potion_iron_speed` — **Potion Iron Speed** (Potion): Iron gear speed practice setup
+- `potion_totem_survival` — **Potion Totem Survival** (Potion): Totem survival practice setup
+- `potion_no_totem_risk` — **Potion No Totem Risk** (Potion): High-risk no-totem setup
+- `potion_anchor_control` — **Potion Anchor Control** (Potion): Anchor and glowstone practice setup
+- `potion_obbyless_precision` — **Potion Obbyless Precision** (Potion): Precision placement practice setup
+- `potion_bow_crossbow` — **Potion Bow Crossbow** (Potion): Bow and crossbow pressure setup
+- `potion_bridge_rush` — **Potion Bridge Rush** (Potion): Bridge and rush practice setup
+- `potion_fireball_defence` — **Potion Fireball Defence** (Potion): Fireball and defence practice setup
+- `potion_emerald_economy` — **Potion Emerald Economy** (Potion): Emerald and resource management setup
+- `potion_water_clutch` — **Potion Water Clutch** (Potion): Water clutch and recovery setup
+- `potion_parkour_movement` — **Potion Parkour Movement** (Potion): Parkour and movement practice setup
+- `smp_classic_expanded` — **SMP Classic** (SMP): Classic balanced setup
+- `smp_iron_beginner` — **SMP Iron Beginner** (SMP): Lower gear beginner setup
+- `smp_diamond_practice` — **SMP Diamond Practice** (SMP): Diamond gear practice setup
+- `smp_netherite_ranked` — **SMP Netherite Ranked** (SMP): Ranked netherite setup
+- `smp_speed_pearl` — **SMP Speed Pearl** (SMP): Speed and pearl pressure setup
+- `smp_gapple_sustain` — **SMP Gapple Sustain** (SMP): Golden apple sustain setup
+- `smp_shield_defence` — **SMP Shield Defence** (SMP): Shield-focused defence setup
+- `smp_no_shield_aggressive` — **SMP No Shield Aggressive** (SMP): Aggressive no-shield setup
+- `smp_combo_training` — **SMP Combo Training** (SMP): Combo and movement training setup
+- `smp_debuff_control` — **SMP Debuff Control** (SMP): Debuff control setup
+- `smp_knockback_spacing` — **SMP Knockback Spacing** (SMP): Knockback and spacing practice setup
+- `smp_lowgear_clutch` — **SMP Lowgear Clutch** (SMP): Low gear clutch practice setup
+- `smp_diamond_gapple` — **SMP Diamond Gapple** (SMP): Diamond gear with extra healing
+- `smp_iron_speed` — **SMP Iron Speed** (SMP): Iron gear speed practice setup
+- `smp_totem_survival` — **SMP Totem Survival** (SMP): Totem survival practice setup
+- `smp_no_totem_risk` — **SMP No Totem Risk** (SMP): High-risk no-totem setup
+- `smp_anchor_control` — **SMP Anchor Control** (SMP): Anchor and glowstone practice setup
+- `smp_obbyless_precision` — **SMP Obbyless Precision** (SMP): Precision placement practice setup
+- `smp_bow_crossbow` — **SMP Bow Crossbow** (SMP): Bow and crossbow pressure setup
+- `smp_bridge_rush` — **SMP Bridge Rush** (SMP): Bridge and rush practice setup
+- `smp_fireball_defence` — **SMP Fireball Defence** (SMP): Fireball and defence practice setup
+- `smp_emerald_economy` — **SMP Emerald Economy** (SMP): Emerald and resource management setup
+- `smp_water_clutch` — **SMP Water Clutch** (SMP): Water clutch and recovery setup
+- `smp_parkour_movement` — **SMP Parkour Movement** (SMP): Parkour and movement practice setup
+- `mace_classic` — **Mace Classic** (Mace): Classic balanced setup
+- `mace_iron_beginner` — **Mace Iron Beginner** (Mace): Lower gear beginner setup
+- `mace_diamond_practice` — **Mace Diamond Practice** (Mace): Diamond gear practice setup
+- `mace_netherite_ranked` — **Mace Netherite Ranked** (Mace): Ranked netherite setup
+- `mace_speed_pearl` — **Mace Speed Pearl** (Mace): Speed and pearl pressure setup
+- `mace_gapple_sustain` — **Mace Gapple Sustain** (Mace): Golden apple sustain setup
+- `mace_shield_defence` — **Mace Shield Defence** (Mace): Shield-focused defence setup
+- `mace_no_shield_aggressive` — **Mace No Shield Aggressive** (Mace): Aggressive no-shield setup
+- `mace_combo_training` — **Mace Combo Training** (Mace): Combo and movement training setup
+- `mace_debuff_control` — **Mace Debuff Control** (Mace): Debuff control setup
+- `mace_knockback_spacing` — **Mace Knockback Spacing** (Mace): Knockback and spacing practice setup
+- `mace_lowgear_clutch` — **Mace Lowgear Clutch** (Mace): Low gear clutch practice setup
+- `mace_diamond_gapple` — **Mace Diamond Gapple** (Mace): Diamond gear with extra healing
+- `mace_iron_speed` — **Mace Iron Speed** (Mace): Iron gear speed practice setup
+- `mace_totem_survival` — **Mace Totem Survival** (Mace): Totem survival practice setup
+- `mace_no_totem_risk` — **Mace No Totem Risk** (Mace): High-risk no-totem setup
+- `mace_anchor_control` — **Mace Anchor Control** (Mace): Anchor and glowstone practice setup
+- `mace_obbyless_precision` — **Mace Obbyless Precision** (Mace): Precision placement practice setup
+- `mace_bow_crossbow` — **Mace Bow Crossbow** (Mace): Bow and crossbow pressure setup
+- `mace_bridge_rush` — **Mace Bridge Rush** (Mace): Bridge and rush practice setup
+- `mace_fireball_defence` — **Mace Fireball Defence** (Mace): Fireball and defence practice setup
+- `mace_emerald_economy` — **Mace Emerald Economy** (Mace): Emerald and resource management setup
+- `mace_water_clutch` — **Mace Water Clutch** (Mace): Water clutch and recovery setup
+- `mace_parkour_movement` — **Mace Parkour Movement** (Mace): Parkour and movement practice setup
+- `trident_classic_expanded` — **Trident Classic** (Trident): Classic balanced setup
+- `trident_iron_beginner` — **Trident Iron Beginner** (Trident): Lower gear beginner setup
+- `trident_diamond_practice` — **Trident Diamond Practice** (Trident): Diamond gear practice setup
+- `trident_netherite_ranked` — **Trident Netherite Ranked** (Trident): Ranked netherite setup
+- `trident_speed_pearl` — **Trident Speed Pearl** (Trident): Speed and pearl pressure setup
+- `trident_gapple_sustain` — **Trident Gapple Sustain** (Trident): Golden apple sustain setup
+- `trident_shield_defence` — **Trident Shield Defence** (Trident): Shield-focused defence setup
+- `trident_no_shield_aggressive` — **Trident No Shield Aggressive** (Trident): Aggressive no-shield setup
+- `trident_combo_training` — **Trident Combo Training** (Trident): Combo and movement training setup
+- `trident_debuff_control` — **Trident Debuff Control** (Trident): Debuff control setup
+- `trident_knockback_spacing` — **Trident Knockback Spacing** (Trident): Knockback and spacing practice setup
+- `trident_lowgear_clutch` — **Trident Lowgear Clutch** (Trident): Low gear clutch practice setup
+- `trident_diamond_gapple` — **Trident Diamond Gapple** (Trident): Diamond gear with extra healing
+- `trident_iron_speed` — **Trident Iron Speed** (Trident): Iron gear speed practice setup
+- `trident_totem_survival` — **Trident Totem Survival** (Trident): Totem survival practice setup
+- `trident_no_totem_risk` — **Trident No Totem Risk** (Trident): High-risk no-totem setup
+- `trident_anchor_control` — **Trident Anchor Control** (Trident): Anchor and glowstone practice setup
+- `trident_obbyless_precision` — **Trident Obbyless Precision** (Trident): Precision placement practice setup
+- `trident_bow_crossbow` — **Trident Bow Crossbow** (Trident): Bow and crossbow pressure setup
+- `trident_bridge_rush` — **Trident Bridge Rush** (Trident): Bridge and rush practice setup
+- `trident_fireball_defence` — **Trident Fireball Defence** (Trident): Fireball and defence practice setup
+- `trident_emerald_economy` — **Trident Emerald Economy** (Trident): Emerald and resource management setup
+- `trident_water_clutch` — **Trident Water Clutch** (Trident): Water clutch and recovery setup
+- `trident_parkour_movement` — **Trident Parkour Movement** (Trident): Parkour and movement practice setup
+- `minecart_classic_expanded` — **Minecart Classic** (Minecart): Classic balanced setup
+- `minecart_iron_beginner` — **Minecart Iron Beginner** (Minecart): Lower gear beginner setup
+- `minecart_diamond_practice` — **Minecart Diamond Practice** (Minecart): Diamond gear practice setup
+- `minecart_netherite_ranked` — **Minecart Netherite Ranked** (Minecart): Ranked netherite setup
+- `minecart_speed_pearl` — **Minecart Speed Pearl** (Minecart): Speed and pearl pressure setup
+- `minecart_gapple_sustain` — **Minecart Gapple Sustain** (Minecart): Golden apple sustain setup
+- `minecart_shield_defence` — **Minecart Shield Defence** (Minecart): Shield-focused defence setup
+- `minecart_no_shield_aggressive` — **Minecart No Shield Aggressive** (Minecart): Aggressive no-shield setup
+- `minecart_combo_training` — **Minecart Combo Training** (Minecart): Combo and movement training setup
+- `minecart_debuff_control` — **Minecart Debuff Control** (Minecart): Debuff control setup
+- `minecart_knockback_spacing` — **Minecart Knockback Spacing** (Minecart): Knockback and spacing practice setup
+- `minecart_lowgear_clutch` — **Minecart Lowgear Clutch** (Minecart): Low gear clutch practice setup
+- `minecart_diamond_gapple` — **Minecart Diamond Gapple** (Minecart): Diamond gear with extra healing
+- `minecart_iron_speed` — **Minecart Iron Speed** (Minecart): Iron gear speed practice setup
+- `minecart_totem_survival` — **Minecart Totem Survival** (Minecart): Totem survival practice setup
+- `minecart_no_totem_risk` — **Minecart No Totem Risk** (Minecart): High-risk no-totem setup
+- `minecart_anchor_control` — **Minecart Anchor Control** (Minecart): Anchor and glowstone practice setup
+- `minecart_obbyless_precision` — **Minecart Obbyless Precision** (Minecart): Precision placement practice setup
+- `minecart_bow_crossbow` — **Minecart Bow Crossbow** (Minecart): Bow and crossbow pressure setup
+- `minecart_bridge_rush` — **Minecart Bridge Rush** (Minecart): Bridge and rush practice setup
+- `minecart_fireball_defence` — **Minecart Fireball Defence** (Minecart): Fireball and defence practice setup
+- `minecart_emerald_economy` — **Minecart Emerald Economy** (Minecart): Emerald and resource management setup
+- `minecart_water_clutch` — **Minecart Water Clutch** (Minecart): Water clutch and recovery setup
+- `minecart_parkour_movement` — **Minecart Parkour Movement** (Minecart): Parkour and movement practice setup
+- `bow_classic_expanded` — **Bow Classic** (Bow): Classic balanced setup
+- `bow_iron_beginner` — **Bow Iron Beginner** (Bow): Lower gear beginner setup
+- `bow_diamond_practice` — **Bow Diamond Practice** (Bow): Diamond gear practice setup
+- `bow_netherite_ranked` — **Bow Netherite Ranked** (Bow): Ranked netherite setup
+- `bow_speed_pearl` — **Bow Speed Pearl** (Bow): Speed and pearl pressure setup
+- `bow_gapple_sustain` — **Bow Gapple Sustain** (Bow): Golden apple sustain setup
+- `bow_shield_defence` — **Bow Shield Defence** (Bow): Shield-focused defence setup
+- `bow_no_shield_aggressive` — **Bow No Shield Aggressive** (Bow): Aggressive no-shield setup
+- `bow_combo_training` — **Bow Combo Training** (Bow): Combo and movement training setup
+- `bow_debuff_control` — **Bow Debuff Control** (Bow): Debuff control setup
+- `bow_knockback_spacing` — **Bow Knockback Spacing** (Bow): Knockback and spacing practice setup
+- `bow_lowgear_clutch` — **Bow Lowgear Clutch** (Bow): Low gear clutch practice setup
+- `bow_diamond_gapple` — **Bow Diamond Gapple** (Bow): Diamond gear with extra healing
+- `bow_iron_speed` — **Bow Iron Speed** (Bow): Iron gear speed practice setup
+- `bow_totem_survival` — **Bow Totem Survival** (Bow): Totem survival practice setup
+- `bow_no_totem_risk` — **Bow No Totem Risk** (Bow): High-risk no-totem setup
+- `bow_anchor_control` — **Bow Anchor Control** (Bow): Anchor and glowstone practice setup
+- `bow_obbyless_precision` — **Bow Obbyless Precision** (Bow): Precision placement practice setup
+- `bow_bow_crossbow` — **Bow Bow Crossbow** (Bow): Bow and crossbow pressure setup
+- `bow_bridge_rush` — **Bow Bridge Rush** (Bow): Bridge and rush practice setup
+- `bow_fireball_defence` — **Bow Fireball Defence** (Bow): Fireball and defence practice setup
+- `bow_emerald_economy` — **Bow Emerald Economy** (Bow): Emerald and resource management setup
+- `bow_water_clutch` — **Bow Water Clutch** (Bow): Water clutch and recovery setup
+- `bow_parkour_movement` — **Bow Parkour Movement** (Bow): Parkour and movement practice setup
+- `bedwars_classic_expanded` — **BedWars Classic** (BedWars): Classic balanced setup
+- `bedwars_iron_beginner` — **BedWars Iron Beginner** (BedWars): Lower gear beginner setup
+- `bedwars_diamond_practice` — **BedWars Diamond Practice** (BedWars): Diamond gear practice setup
+- `bedwars_netherite_ranked` — **BedWars Netherite Ranked** (BedWars): Ranked netherite setup
+- `bedwars_speed_pearl` — **BedWars Speed Pearl** (BedWars): Speed and pearl pressure setup
+- `bedwars_gapple_sustain` — **BedWars Gapple Sustain** (BedWars): Golden apple sustain setup
+- `bedwars_shield_defence` — **BedWars Shield Defence** (BedWars): Shield-focused defence setup
+- `bedwars_no_shield_aggressive` — **BedWars No Shield Aggressive** (BedWars): Aggressive no-shield setup
+- `bedwars_combo_training` — **BedWars Combo Training** (BedWars): Combo and movement training setup
+- `bedwars_debuff_control` — **BedWars Debuff Control** (BedWars): Debuff control setup
+- `bedwars_knockback_spacing` — **BedWars Knockback Spacing** (BedWars): Knockback and spacing practice setup
+- `bedwars_lowgear_clutch` — **BedWars Lowgear Clutch** (BedWars): Low gear clutch practice setup
+- `bedwars_diamond_gapple` — **BedWars Diamond Gapple** (BedWars): Diamond gear with extra healing
+- `bedwars_iron_speed` — **BedWars Iron Speed** (BedWars): Iron gear speed practice setup
+- `bedwars_totem_survival` — **BedWars Totem Survival** (BedWars): Totem survival practice setup
+- `bedwars_no_totem_risk` — **BedWars No Totem Risk** (BedWars): High-risk no-totem setup
+- `bedwars_anchor_control` — **BedWars Anchor Control** (BedWars): Anchor and glowstone practice setup
+- `bedwars_obbyless_precision` — **BedWars Obbyless Precision** (BedWars): Precision placement practice setup
+- `bedwars_bow_crossbow` — **BedWars Bow Crossbow** (BedWars): Bow and crossbow pressure setup
+- `bedwars_bridge_rush` — **BedWars Bridge Rush** (BedWars): Bridge and rush practice setup
+- `bedwars_fireball_defence` — **BedWars Fireball Defence** (BedWars): Fireball and defence practice setup
+- `bedwars_emerald_economy` — **BedWars Emerald Economy** (BedWars): Emerald and resource management setup
+- `bedwars_water_clutch` — **BedWars Water Clutch** (BedWars): Water clutch and recovery setup
+- `bedwars_parkour_movement` — **BedWars Parkour Movement** (BedWars): Parkour and movement practice setup
+- `skywars_classic` — **SkyWars Classic** (SkyWars): Classic balanced setup
+- `skywars_iron_beginner` — **SkyWars Iron Beginner** (SkyWars): Lower gear beginner setup
+- `skywars_diamond_practice` — **SkyWars Diamond Practice** (SkyWars): Diamond gear practice setup
+- `skywars_netherite_ranked` — **SkyWars Netherite Ranked** (SkyWars): Ranked netherite setup
+- `skywars_speed_pearl` — **SkyWars Speed Pearl** (SkyWars): Speed and pearl pressure setup
+- `skywars_gapple_sustain` — **SkyWars Gapple Sustain** (SkyWars): Golden apple sustain setup
+- `skywars_shield_defence` — **SkyWars Shield Defence** (SkyWars): Shield-focused defence setup
+- `skywars_no_shield_aggressive` — **SkyWars No Shield Aggressive** (SkyWars): Aggressive no-shield setup
+- `skywars_combo_training` — **SkyWars Combo Training** (SkyWars): Combo and movement training setup
+- `skywars_debuff_control` — **SkyWars Debuff Control** (SkyWars): Debuff control setup
+- `skywars_knockback_spacing` — **SkyWars Knockback Spacing** (SkyWars): Knockback and spacing practice setup
+- `skywars_lowgear_clutch` — **SkyWars Lowgear Clutch** (SkyWars): Low gear clutch practice setup
+- `skywars_diamond_gapple` — **SkyWars Diamond Gapple** (SkyWars): Diamond gear with extra healing
+- `skywars_iron_speed` — **SkyWars Iron Speed** (SkyWars): Iron gear speed practice setup
+- `skywars_totem_survival` — **SkyWars Totem Survival** (SkyWars): Totem survival practice setup
+- `skywars_no_totem_risk` — **SkyWars No Totem Risk** (SkyWars): High-risk no-totem setup
+- `skywars_anchor_control` — **SkyWars Anchor Control** (SkyWars): Anchor and glowstone practice setup
+- `skywars_obbyless_precision` — **SkyWars Obbyless Precision** (SkyWars): Precision placement practice setup
+- `skywars_bow_crossbow` — **SkyWars Bow Crossbow** (SkyWars): Bow and crossbow pressure setup
+- `skywars_bridge_rush` — **SkyWars Bridge Rush** (SkyWars): Bridge and rush practice setup
+- `skywars_fireball_defence` — **SkyWars Fireball Defence** (SkyWars): Fireball and defence practice setup
+- `skywars_emerald_economy` — **SkyWars Emerald Economy** (SkyWars): Emerald and resource management setup
+- `skywars_water_clutch` — **SkyWars Water Clutch** (SkyWars): Water clutch and recovery setup
+- `skywars_parkour_movement` — **SkyWars Parkour Movement** (SkyWars): Parkour and movement practice setup

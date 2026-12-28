@@ -1,0 +1,16 @@
+{
+  "pack": {
+    "description": {
+      "text": "PvP Arena Training • Hub, map, kits and HeroBot controls",
+      "color": "gold"
+    },
+    "min_format": [
+      94,
+      1
+    ],
+    "max_format": [
+      94,
+      1
+    ]
+  }
+}

@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "combo_starter_001",
+    "name": "Combo Starter Drill 001",
+    "category": "combo",
+    "objective": "Complete 3 clean combo repetitions while maintaining movement and spacing.",
+    "description": "Starter combo routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 60
+  },
+  {
+    "id": "aim_standard_002",
+    "name": "Aim Standard Drill 002",
+    "category": "aim",
+    "objective": "Complete 4 clean aim repetitions while maintaining movement and spacing.",
+    "description": "Standard aim routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 77
+  },
+  {
+    "id": "movement_advanced_003",
+    "name": "Movement Advanced Drill 003",
+    "category": "movement",
+    "objective": "Complete 5 clean movement repetitions while maintaining movement and spacing.",
+    "description": "Advanced movement routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 94
+  },
+  {
+    "id": "defense_expert_004",
+    "name": "Defense Expert Drill 004",
+    "category": "defense",
+    "objective": "Complete 6 clean defense repetitions while maintaining movement and spacing.",
+    "description": "Expert defense routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 111
+  },
+  {
+    "id": "crystal_starter_005",
+    "name": "Crystal Starter Drill 005",
+    "category": "crystal",
+    "objective": "Complete 7 clean crystal repetitions while maintaining movement and spacing.",
+    "description": "Starter crystal routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 128
+  },
+  {
+    "id": "sword_standard_006",
+    "name": "Sword Standard Drill 006",
+    "category": "sword",
+    "objective": "Complete 8 clean sword repetitions while maintaining movement and spacing.",
+    "description": "Standard sword routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 145
+  },
+  {
+    "id": "axe_advanced_007",
+    "name": "Axe Advanced Drill 007",
+    "category": "axe",
+    "objective": "Complete 9 clean axe repetitions while maintaining movement and spacing.",
+    "description": "Advanced axe routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 162
+  },
+  {
+    "id": "mace_expert_008",
+    "name": "Mace Expert Drill 008",
+    "category": "mace",
+    "objective": "Complete 10 clean mace repetitions while maintaining movement and spacing.",
+    "description": "Expert mace routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 179
+  },
+  {
+    "id": "bow_starter_009",
+    "name": "Bow Starter Drill 009",
+    "category": "bow",
+    "objective": "Complete 3 clean bow repetitions while maintaining movement and spacing.",
+    "description": "Starter bow routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 196
+  },
+  {
+    "id": "trident_standard_010",
+    "name": "Trident Standard Drill 010",
+    "category": "trident",
+    "objective": "Complete 4 clean trident repetitions while maintaining movement and spacing.",
+    "description": "Standard trident routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 213
+  },
+  {
+    "id": "shield_advanced_011",
+    "name": "Shield Advanced Drill 011",
+    "category": "shield",
+    "objective": "Complete 5 clean shield repetitions while maintaining movement and spacing.",
+    "description": "Advanced shield routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 230
+  },
+  {
+    "id": "resource_expert_012",
+    "name": "Resource Expert Drill 012",
+    "category": "resource",
+    "objective": "Complete 6 clean resource repetitions while maintaining movement and spacing.",
+    "description": "Expert resource routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 247
+  },
+  {
+    "id": "clutch_starter_013",
+    "name": "Clutch Starter Drill 013",
+    "category": "clutch",
+    "objective": "Complete 7 clean clutch repetitions while maintaining movement and spacing.",
+    "description": "Starter clutch routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 264
+  },
+  {
+    "id": "parkour_standard_014",
+    "name": "Parkour Standard Drill 014",
+    "category": "parkour",
+    "objective": "Complete 8 clean parkour repetitions while maintaining movement and spacing.",
+    "description": "Standard parkour routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 281
+  },
+  {
+    "id": "spacing_advanced_015",
+    "name": "Spacing Advanced Drill 015",
+    "category": "spacing",
+    "objective": "Complete 9 clean spacing repetitions while maintaining movement and spacing.",
+    "description": "Advanced spacing routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 298
+  },
+  {
+    "id": "reaction_expert_016",
+    "name": "Reaction Expert Drill 016",
+    "category": "reaction",
+    "objective": "Complete 10 clean reaction repetitions while maintaining movement and spacing.",
+    "description": "Expert reaction routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 74
+  },
+  {
+    "id": "combo_starter_017",
+    "name": "Combo Starter Drill 017",
+    "category": "combo",
+    "objective": "Complete 3 clean combo repetitions while maintaining movement and spacing.",
+    "description": "Starter combo routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 91
+  },
+  {
+    "id": "aim_standard_018",
+    "name": "Aim Standard Drill 018",
+    "category": "aim",
+    "objective": "Complete 4 clean aim repetitions while maintaining movement and spacing.",
+    "description": "Standard aim routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 108
+  },
+  {
+    "id": "movement_advanced_019",
+    "name": "Movement Advanced Drill 019",
+    "category": "movement",
+    "objective": "Complete 5 clean movement repetitions while maintaining movement and spacing.",
+    "description": "Advanced movement routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 125
+  },
+  {
+    "id": "defense_expert_020",
+    "name": "Defense Expert Drill 020",
+    "category": "defense",
+    "objective": "Complete 6 clean defense repetitions while maintaining movement and spacing.",
+    "description": "Expert defense routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 142
+  },
+  {
+    "id": "crystal_starter_021",
+    "name": "Crystal Starter Drill 021",
+    "category": "crystal",
+    "objective": "Complete 7 clean crystal repetitions while maintaining movement and spacing.",
+    "description": "Starter crystal routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 159
+  },
+  {
+    "id": "sword_standard_022",
+    "name": "Sword Standard Drill 022",
+    "category": "sword",
+    "objective": "Complete 8 clean sword repetitions while maintaining movement and spacing.",
+    "description": "Standard sword routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 176
+  },
+  {
+    "id": "axe_advanced_023",
+    "name": "Axe Advanced Drill 023",
+    "category": "axe",
+    "objective": "Complete 9 clean axe repetitions while maintaining movement and spacing.",
+    "description": "Advanced axe routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 193
+  },
+  {
+    "id": "mace_expert_024",
+    "name": "Mace Expert Drill 024",
+    "category": "mace",
+    "objective": "Complete 10 clean mace repetitions while maintaining movement and spacing.",
+    "description": "Expert mace routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 210
+  },
+  {
+    "id": "bow_starter_025",
+    "name": "Bow Starter Drill 025",
+    "category": "bow",
+    "objective": "Complete 3 clean bow repetitions while maintaining movement and spacing.",
+    "description": "Starter bow routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 227
+  },
+  {
+    "id": "trident_standard_026",
+    "name": "Trident Standard Drill 026",
+    "category": "trident",
+    "objective": "Complete 4 clean trident repetitions while maintaining movement and spacing.",
+    "description": "Standard trident routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 244
+  },
+  {
+    "id": "shield_advanced_027",
+    "name": "Shield Advanced Drill 027",
+    "category": "shield",
+    "objective": "Complete 5 clean shield repetitions while maintaining movement and spacing.",
+    "description": "Advanced shield routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 261
+  },
+  {
+    "id": "resource_expert_028",
+    "name": "Resource Expert Drill 028",
+    "category": "resource",
+    "objective": "Complete 6 clean resource repetitions while maintaining movement and spacing.",
+    "description": "Expert resource routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 278
+  },
+  {
+    "id": "clutch_starter_029",
+    "name": "Clutch Starter Drill 029",
+    "category": "clutch",
+    "objective": "Complete 7 clean clutch repetitions while maintaining movement and spacing.",
+    "description": "Starter clutch routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 295
+  },
+  {
+    "id": "parkour_standard_030",
+    "name": "Parkour Standard Drill 030",
+    "category": "parkour",
+    "objective": "Complete 8 clean parkour repetitions while maintaining movement and spacing.",
+    "description": "Standard parkour routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 71
+  },
+  {
+    "id": "spacing_advanced_031",
+    "name": "Spacing Advanced Drill 031",
+    "category": "spacing",
+    "objective": "Complete 9 clean spacing repetitions while maintaining movement and spacing.",
+    "description": "Advanced spacing routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 88
+  },
+  {
+    "id": "reaction_expert_032",
+    "name": "Reaction Expert Drill 032",
+    "category": "reaction",
+    "objective": "Complete 10 clean reaction repetitions while maintaining movement and spacing.",
+    "description": "Expert reaction routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 105
+  },
+  {
+    "id": "combo_starter_033",
+    "name": "Combo Starter Drill 033",
+    "category": "combo",
+    "objective": "Complete 3 clean combo repetitions while maintaining movement and spacing.",
+    "description": "Starter combo routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 122
+  },
+  {
+    "id": "aim_standard_034",
+    "name": "Aim Standard Drill 034",
+    "category": "aim",
+    "objective": "Complete 4 clean aim repetitions while maintaining movement and spacing.",
+    "description": "Standard aim routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 139
+  },
+  {
+    "id": "movement_advanced_035",
+    "name": "Movement Advanced Drill 035",
+    "category": "movement",
+    "objective": "Complete 5 clean movement repetitions while maintaining movement and spacing.",
+    "description": "Advanced movement routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 156
+  },
+  {
+    "id": "defense_expert_036",
+    "name": "Defense Expert Drill 036",
+    "category": "defense",
+    "objective": "Complete 6 clean defense repetitions while maintaining movement and spacing.",
+    "description": "Expert defense routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 173
+  },
+  {
+    "id": "crystal_starter_037",
+    "name": "Crystal Starter Drill 037",
+    "category": "crystal",
+    "objective": "Complete 7 clean crystal repetitions while maintaining movement and spacing.",
+    "description": "Starter crystal routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 190
+  },
+  {
+    "id": "sword_standard_038",
+    "name": "Sword Standard Drill 038",
+    "category": "sword",
+    "objective": "Complete 8 clean sword repetitions while maintaining movement and spacing.",
+    "description": "Standard sword routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 207
+  },
+  {
+    "id": "axe_advanced_039",
+    "name": "Axe Advanced Drill 039",
+    "category": "axe",
+    "objective": "Complete 9 clean axe repetitions while maintaining movement and spacing.",
+    "description": "Advanced axe routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 224
+  },
+  {
+    "id": "mace_expert_040",
+    "name": "Mace Expert Drill 040",
+    "category": "mace",
+    "objective": "Complete 10 clean mace repetitions while maintaining movement and spacing.",
+    "description": "Expert mace routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 241
+  },
+  {
+    "id": "bow_starter_041",
+    "name": "Bow Starter Drill 041",
+    "category": "bow",
+    "objective": "Complete 3 clean bow repetitions while maintaining movement and spacing.",
+    "description": "Starter bow routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 258
+  },
+  {
+    "id": "trident_standard_042",
+    "name": "Trident Standard Drill 042",
+    "category": "trident",
+    "objective": "Complete 4 clean trident repetitions while maintaining movement and spacing.",
+    "description": "Standard trident routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 275
+  },
+  {
+    "id": "shield_advanced_043",
+    "name": "Shield Advanced Drill 043",
+    "category": "shield",
+    "objective": "Complete 5 clean shield repetitions while maintaining movement and spacing.",
+    "description": "Advanced shield routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 292
+  },
+  {
+    "id": "resource_expert_044",
+    "name": "Resource Expert Drill 044",
+    "category": "resource",
+    "objective": "Complete 6 clean resource repetitions while maintaining movement and spacing.",
+    "description": "Expert resource routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 68
+  },
+  {
+    "id": "clutch_starter_045",
+    "name": "Clutch Starter Drill 045",
+    "category": "clutch",
+    "objective": "Complete 7 clean clutch repetitions while maintaining movement and spacing.",
+    "description": "Starter clutch routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 85
+  },
+  {
+    "id": "parkour_standard_046",
+    "name": "Parkour Standard Drill 046",
+    "category": "parkour",
+    "objective": "Complete 8 clean parkour repetitions while maintaining movement and spacing.",
+    "description": "Standard parkour routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 102
+  },
+  {
+    "id": "spacing_advanced_047",
+    "name": "Spacing Advanced Drill 047",
+    "category": "spacing",
+    "objective": "Complete 9 clean spacing repetitions while maintaining movement and spacing.",
+    "description": "Advanced spacing routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 119
+  },
+  {
+    "id": "reaction_expert_048",
+    "name": "Reaction Expert Drill 048",
+    "category": "reaction",
+    "objective": "Complete 10 clean reaction repetitions while maintaining movement and spacing.",
+    "description": "Expert reaction routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 136
+  },
+  {
+    "id": "combo_starter_049",
+    "name": "Combo Starter Drill 049",
+    "category": "combo",
+    "objective": "Complete 3 clean combo repetitions while maintaining movement and spacing.",
+    "description": "Starter combo routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 153
+  },
+  {
+    "id": "aim_standard_050",
+    "name": "Aim Standard Drill 050",
+    "category": "aim",
+    "objective": "Complete 4 clean aim repetitions while maintaining movement and spacing.",
+    "description": "Standard aim routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 170
+  },
+  {
+    "id": "movement_advanced_051",
+    "name": "Movement Advanced Drill 051",
+    "category": "movement",
+    "objective": "Complete 5 clean movement repetitions while maintaining movement and spacing.",
+    "description": "Advanced movement routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 187
+  },
+  {
+    "id": "defense_expert_052",
+    "name": "Defense Expert Drill 052",
+    "category": "defense",
+    "objective": "Complete 6 clean defense repetitions while maintaining movement and spacing.",
+    "description": "Expert defense routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 204
+  },
+  {
+    "id": "crystal_starter_053",
+    "name": "Crystal Starter Drill 053",
+    "category": "crystal",
+    "objective": "Complete 7 clean crystal repetitions while maintaining movement and spacing.",
+    "description": "Starter crystal routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 221
+  },
+  {
+    "id": "sword_standard_054",
+    "name": "Sword Standard Drill 054",
+    "category": "sword",
+    "objective": "Complete 8 clean sword repetitions while maintaining movement and spacing.",
+    "description": "Standard sword routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 238
+  },
+  {
+    "id": "axe_advanced_055",
+    "name": "Axe Advanced Drill 055",
+    "category": "axe",
+    "objective": "Complete 9 clean axe repetitions while maintaining movement and spacing.",
+    "description": "Advanced axe routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 255
+  },
+  {
+    "id": "mace_expert_056",
+    "name": "Mace Expert Drill 056",
+    "category": "mace",
+    "objective": "Complete 10 clean mace repetitions while maintaining movement and spacing.",
+    "description": "Expert mace routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 272
+  },
+  {
+    "id": "bow_starter_057",
+    "name": "Bow Starter Drill 057",
+    "category": "bow",
+    "objective": "Complete 3 clean bow repetitions while maintaining movement and spacing.",
+    "description": "Starter bow routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 289
+  },
+  {
+    "id": "trident_standard_058",
+    "name": "Trident Standard Drill 058",
+    "category": "trident",
+    "objective": "Complete 4 clean trident repetitions while maintaining movement and spacing.",
+    "description": "Standard trident routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 65
+  },
+  {
+    "id": "shield_advanced_059",
+    "name": "Shield Advanced Drill 059",
+    "category": "shield",
+    "objective": "Complete 5 clean shield repetitions while maintaining movement and spacing.",
+    "description": "Advanced shield routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 82
+  },
+  {
+    "id": "resource_expert_060",
+    "name": "Resource Expert Drill 060",
+    "category": "resource",
+    "objective": "Complete 6 clean resource repetitions while maintaining movement and spacing.",
+    "description": "Expert resource routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 99
+  },
+  {
+    "id": "clutch_starter_061",
+    "name": "Clutch Starter Drill 061",
+    "category": "clutch",
+    "objective": "Complete 7 clean clutch repetitions while maintaining movement and spacing.",
+    "description": "Starter clutch routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 116
+  },
+  {
+    "id": "parkour_standard_062",
+    "name": "Parkour Standard Drill 062",
+    "category": "parkour",
+    "objective": "Complete 8 clean parkour repetitions while maintaining movement and spacing.",
+    "description": "Standard parkour routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 133
+  },
+  {
+    "id": "spacing_advanced_063",
+    "name": "Spacing Advanced Drill 063",
+    "category": "spacing",
+    "objective": "Complete 9 clean spacing repetitions while maintaining movement and spacing.",
+    "description": "Advanced spacing routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 150
+  },
+  {
+    "id": "reaction_expert_064",
+    "name": "Reaction Expert Drill 064",
+    "category": "reaction",
+    "objective": "Complete 10 clean reaction repetitions while maintaining movement and spacing.",
+    "description": "Expert reaction routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 167
+  },
+  {
+    "id": "combo_starter_065",
+    "name": "Combo Starter Drill 065",
+    "category": "combo",
+    "objective": "Complete 3 clean combo repetitions while maintaining movement and spacing.",
+    "description": "Starter combo routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 184
+  },
+  {
+    "id": "aim_standard_066",
+    "name": "Aim Standard Drill 066",
+    "category": "aim",
+    "objective": "Complete 4 clean aim repetitions while maintaining movement and spacing.",
+    "description": "Standard aim routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 201
+  },
+  {
+    "id": "movement_advanced_067",
+    "name": "Movement Advanced Drill 067",
+    "category": "movement",
+    "objective": "Complete 5 clean movement repetitions while maintaining movement and spacing.",
+    "description": "Advanced movement routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 218
+  },
+  {
+    "id": "defense_expert_068",
+    "name": "Defense Expert Drill 068",
+    "category": "defense",
+    "objective": "Complete 6 clean defense repetitions while maintaining movement and spacing.",
+    "description": "Expert defense routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 235
+  },
+  {
+    "id": "crystal_starter_069",
+    "name": "Crystal Starter Drill 069",
+    "category": "crystal",
+    "objective": "Complete 7 clean crystal repetitions while maintaining movement and spacing.",
+    "description": "Starter crystal routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 252
+  },
+  {
+    "id": "sword_standard_070",
+    "name": "Sword Standard Drill 070",
+    "category": "sword",
+    "objective": "Complete 8 clean sword repetitions while maintaining movement and spacing.",
+    "description": "Standard sword routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 269
+  },
+  {
+    "id": "axe_advanced_071",
+    "name": "Axe Advanced Drill 071",
+    "category": "axe",
+    "objective": "Complete 9 clean axe repetitions while maintaining movement and spacing.",
+    "description": "Advanced axe routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 286
+  },
+  {
+    "id": "mace_expert_072",
+    "name": "Mace Expert Drill 072",
+    "category": "mace",
+    "objective": "Complete 10 clean mace repetitions while maintaining movement and spacing.",
+    "description": "Expert mace routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 62
+  },
+  {
+    "id": "bow_starter_073",
+    "name": "Bow Starter Drill 073",
+    "category": "bow",
+    "objective": "Complete 3 clean bow repetitions while maintaining movement and spacing.",
+    "description": "Starter bow routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 79
+  },
+  {
+    "id": "trident_standard_074",
+    "name": "Trident Standard Drill 074",
+    "category": "trident",
+    "objective": "Complete 4 clean trident repetitions while maintaining movement and spacing.",
+    "description": "Standard trident routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 96
+  },
+  {
+    "id": "shield_advanced_075",
+    "name": "Shield Advanced Drill 075",
+    "category": "shield",
+    "objective": "Complete 5 clean shield repetitions while maintaining movement and spacing.",
+    "description": "Advanced shield routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 113
+  },
+  {
+    "id": "resource_expert_076",
+    "name": "Resource Expert Drill 076",
+    "category": "resource",
+    "objective": "Complete 6 clean resource repetitions while maintaining movement and spacing.",
+    "description": "Expert resource routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 130
+  },
+  {
+    "id": "clutch_starter_077",
+    "name": "Clutch Starter Drill 077",
+    "category": "clutch",
+    "objective": "Complete 7 clean clutch repetitions while maintaining movement and spacing.",
+    "description": "Starter clutch routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 147
+  },
+  {
+    "id": "parkour_standard_078",
+    "name": "Parkour Standard Drill 078",
+    "category": "parkour",
+    "objective": "Complete 8 clean parkour repetitions while maintaining movement and spacing.",
+    "description": "Standard parkour routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 164
+  },
+  {
+    "id": "spacing_advanced_079",
+    "name": "Spacing Advanced Drill 079",
+    "category": "spacing",
+    "objective": "Complete 9 clean spacing repetitions while maintaining movement and spacing.",
+    "description": "Advanced spacing routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 181
+  },
+  {
+    "id": "reaction_expert_080",
+    "name": "Reaction Expert Drill 080",
+    "category": "reaction",
+    "objective": "Complete 10 clean reaction repetitions while maintaining movement and spacing.",
+    "description": "Expert reaction routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 198
+  },
+  {
+    "id": "combo_starter_081",
+    "name": "Combo Starter Drill 081",
+    "category": "combo",
+    "objective": "Complete 3 clean combo repetitions while maintaining movement and spacing.",
+    "description": "Starter combo routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 215
+  },
+  {
+    "id": "aim_standard_082",
+    "name": "Aim Standard Drill 082",
+    "category": "aim",
+    "objective": "Complete 4 clean aim repetitions while maintaining movement and spacing.",
+    "description": "Standard aim routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 232
+  },
+  {
+    "id": "movement_advanced_083",
+    "name": "Movement Advanced Drill 083",
+    "category": "movement",
+    "objective": "Complete 5 clean movement repetitions while maintaining movement and spacing.",
+    "description": "Advanced movement routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 249
+  },
+  {
+    "id": "defense_expert_084",
+    "name": "Defense Expert Drill 084",
+    "category": "defense",
+    "objective": "Complete 6 clean defense repetitions while maintaining movement and spacing.",
+    "description": "Expert defense routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 266
+  },
+  {
+    "id": "crystal_starter_085",
+    "name": "Crystal Starter Drill 085",
+    "category": "crystal",
+    "objective": "Complete 7 clean crystal repetitions while maintaining movement and spacing.",
+    "description": "Starter crystal routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 283
+  },
+  {
+    "id": "sword_standard_086",
+    "name": "Sword Standard Drill 086",
+    "category": "sword",
+    "objective": "Complete 8 clean sword repetitions while maintaining movement and spacing.",
+    "description": "Standard sword routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 300
+  },
+  {
+    "id": "axe_advanced_087",
+    "name": "Axe Advanced Drill 087",
+    "category": "axe",
+    "objective": "Complete 9 clean axe repetitions while maintaining movement and spacing.",
+    "description": "Advanced axe routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 76
+  },
+  {
+    "id": "mace_expert_088",
+    "name": "Mace Expert Drill 088",
+    "category": "mace",
+    "objective": "Complete 10 clean mace repetitions while maintaining movement and spacing.",
+    "description": "Expert mace routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 93
+  },
+  {
+    "id": "bow_starter_089",
+    "name": "Bow Starter Drill 089",
+    "category": "bow",
+    "objective": "Complete 3 clean bow repetitions while maintaining movement and spacing.",
+    "description": "Starter bow routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 110
+  },
+  {
+    "id": "trident_standard_090",
+    "name": "Trident Standard Drill 090",
+    "category": "trident",
+    "objective": "Complete 4 clean trident repetitions while maintaining movement and spacing.",
+    "description": "Standard trident routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 127
+  },
+  {
+    "id": "shield_advanced_091",
+    "name": "Shield Advanced Drill 091",
+    "category": "shield",
+    "objective": "Complete 5 clean shield repetitions while maintaining movement and spacing.",
+    "description": "Advanced shield routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 144
+  },
+  {
+    "id": "resource_expert_092",
+    "name": "Resource Expert Drill 092",
+    "category": "resource",
+    "objective": "Complete 6 clean resource repetitions while maintaining movement and spacing.",
+    "description": "Expert resource routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 161
+  },
+  {
+    "id": "clutch_starter_093",
+    "name": "Clutch Starter Drill 093",
+    "category": "clutch",
+    "objective": "Complete 7 clean clutch repetitions while maintaining movement and spacing.",
+    "description": "Starter clutch routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 178
+  },
+  {
+    "id": "parkour_standard_094",
+    "name": "Parkour Standard Drill 094",
+    "category": "parkour",
+    "objective": "Complete 8 clean parkour repetitions while maintaining movement and spacing.",
+    "description": "Standard parkour routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 195
+  },
+  {
+    "id": "spacing_advanced_095",
+    "name": "Spacing Advanced Drill 095",
+    "category": "spacing",
+    "objective": "Complete 9 clean spacing repetitions while maintaining movement and spacing.",
+    "description": "Advanced spacing routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 212
+  },
+  {
+    "id": "reaction_expert_096",
+    "name": "Reaction Expert Drill 096",
+    "category": "reaction",
+    "objective": "Complete 10 clean reaction repetitions while maintaining movement and spacing.",
+    "description": "Expert reaction routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 229
+  },
+  {
+    "id": "combo_starter_097",
+    "name": "Combo Starter Drill 097",
+    "category": "combo",
+    "objective": "Complete 3 clean combo repetitions while maintaining movement and spacing.",
+    "description": "Starter combo routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 246
+  },
+  {
+    "id": "aim_standard_098",
+    "name": "Aim Standard Drill 098",
+    "category": "aim",
+    "objective": "Complete 4 clean aim repetitions while maintaining movement and spacing.",
+    "description": "Standard aim routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 263
+  },
+  {
+    "id": "movement_advanced_099",
+    "name": "Movement Advanced Drill 099",
+    "category": "movement",
+    "objective": "Complete 5 clean movement repetitions while maintaining movement and spacing.",
+    "description": "Advanced movement routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 280
+  },
+  {
+    "id": "defense_expert_100",
+    "name": "Defense Expert Drill 100",
+    "category": "defense",
+    "objective": "Complete 6 clean defense repetitions while maintaining movement and spacing.",
+    "description": "Expert defense routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 297
+  },
+  {
+    "id": "crystal_starter_101",
+    "name": "Crystal Starter Drill 101",
+    "category": "crystal",
+    "objective": "Complete 7 clean crystal repetitions while maintaining movement and spacing.",
+    "description": "Starter crystal routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 73
+  },
+  {
+    "id": "sword_standard_102",
+    "name": "Sword Standard Drill 102",
+    "category": "sword",
+    "objective": "Complete 8 clean sword repetitions while maintaining movement and spacing.",
+    "description": "Standard sword routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 90
+  },
+  {
+    "id": "axe_advanced_103",
+    "name": "Axe Advanced Drill 103",
+    "category": "axe",
+    "objective": "Complete 9 clean axe repetitions while maintaining movement and spacing.",
+    "description": "Advanced axe routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 107
+  },
+  {
+    "id": "mace_expert_104",
+    "name": "Mace Expert Drill 104",
+    "category": "mace",
+    "objective": "Complete 10 clean mace repetitions while maintaining movement and spacing.",
+    "description": "Expert mace routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 124
+  },
+  {
+    "id": "bow_starter_105",
+    "name": "Bow Starter Drill 105",
+    "category": "bow",
+    "objective": "Complete 3 clean bow repetitions while maintaining movement and spacing.",
+    "description": "Starter bow routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 141
+  },
+  {
+    "id": "trident_standard_106",
+    "name": "Trident Standard Drill 106",
+    "category": "trident",
+    "objective": "Complete 4 clean trident repetitions while maintaining movement and spacing.",
+    "description": "Standard trident routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 158
+  },
+  {
+    "id": "shield_advanced_107",
+    "name": "Shield Advanced Drill 107",
+    "category": "shield",
+    "objective": "Complete 5 clean shield repetitions while maintaining movement and spacing.",
+    "description": "Advanced shield routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 175
+  },
+  {
+    "id": "resource_expert_108",
+    "name": "Resource Expert Drill 108",
+    "category": "resource",
+    "objective": "Complete 6 clean resource repetitions while maintaining movement and spacing.",
+    "description": "Expert resource routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 192
+  },
+  {
+    "id": "clutch_starter_109",
+    "name": "Clutch Starter Drill 109",
+    "category": "clutch",
+    "objective": "Complete 7 clean clutch repetitions while maintaining movement and spacing.",
+    "description": "Starter clutch routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 209
+  },
+  {
+    "id": "parkour_standard_110",
+    "name": "Parkour Standard Drill 110",
+    "category": "parkour",
+    "objective": "Complete 8 clean parkour repetitions while maintaining movement and spacing.",
+    "description": "Standard parkour routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 226
+  },
+  {
+    "id": "spacing_advanced_111",
+    "name": "Spacing Advanced Drill 111",
+    "category": "spacing",
+    "objective": "Complete 9 clean spacing repetitions while maintaining movement and spacing.",
+    "description": "Advanced spacing routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 243
+  },
+  {
+    "id": "reaction_expert_112",
+    "name": "Reaction Expert Drill 112",
+    "category": "reaction",
+    "objective": "Complete 10 clean reaction repetitions while maintaining movement and spacing.",
+    "description": "Expert reaction routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 260
+  },
+  {
+    "id": "combo_starter_113",
+    "name": "Combo Starter Drill 113",
+    "category": "combo",
+    "objective": "Complete 3 clean combo repetitions while maintaining movement and spacing.",
+    "description": "Starter combo routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 277
+  },
+  {
+    "id": "aim_standard_114",
+    "name": "Aim Standard Drill 114",
+    "category": "aim",
+    "objective": "Complete 4 clean aim repetitions while maintaining movement and spacing.",
+    "description": "Standard aim routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 294
+  },
+  {
+    "id": "movement_advanced_115",
+    "name": "Movement Advanced Drill 115",
+    "category": "movement",
+    "objective": "Complete 5 clean movement repetitions while maintaining movement and spacing.",
+    "description": "Advanced movement routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 70
+  },
+  {
+    "id": "defense_expert_116",
+    "name": "Defense Expert Drill 116",
+    "category": "defense",
+    "objective": "Complete 6 clean defense repetitions while maintaining movement and spacing.",
+    "description": "Expert defense routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 87
+  },
+  {
+    "id": "crystal_starter_117",
+    "name": "Crystal Starter Drill 117",
+    "category": "crystal",
+    "objective": "Complete 7 clean crystal repetitions while maintaining movement and spacing.",
+    "description": "Starter crystal routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 104
+  },
+  {
+    "id": "sword_standard_118",
+    "name": "Sword Standard Drill 118",
+    "category": "sword",
+    "objective": "Complete 8 clean sword repetitions while maintaining movement and spacing.",
+    "description": "Standard sword routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 121
+  },
+  {
+    "id": "axe_advanced_119",
+    "name": "Axe Advanced Drill 119",
+    "category": "axe",
+    "objective": "Complete 9 clean axe repetitions while maintaining movement and spacing.",
+    "description": "Advanced axe routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 138
+  },
+  {
+    "id": "mace_expert_120",
+    "name": "Mace Expert Drill 120",
+    "category": "mace",
+    "objective": "Complete 10 clean mace repetitions while maintaining movement and spacing.",
+    "description": "Expert mace routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 155
+  },
+  {
+    "id": "bow_starter_121",
+    "name": "Bow Starter Drill 121",
+    "category": "bow",
+    "objective": "Complete 3 clean bow repetitions while maintaining movement and spacing.",
+    "description": "Starter bow routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 172
+  },
+  {
+    "id": "trident_standard_122",
+    "name": "Trident Standard Drill 122",
+    "category": "trident",
+    "objective": "Complete 4 clean trident repetitions while maintaining movement and spacing.",
+    "description": "Standard trident routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 189
+  },
+  {
+    "id": "shield_advanced_123",
+    "name": "Shield Advanced Drill 123",
+    "category": "shield",
+    "objective": "Complete 5 clean shield repetitions while maintaining movement and spacing.",
+    "description": "Advanced shield routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 206
+  },
+  {
+    "id": "resource_expert_124",
+    "name": "Resource Expert Drill 124",
+    "category": "resource",
+    "objective": "Complete 6 clean resource repetitions while maintaining movement and spacing.",
+    "description": "Expert resource routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 223
+  },
+  {
+    "id": "clutch_starter_125",
+    "name": "Clutch Starter Drill 125",
+    "category": "clutch",
+    "objective": "Complete 7 clean clutch repetitions while maintaining movement and spacing.",
+    "description": "Starter clutch routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 240
+  },
+  {
+    "id": "parkour_standard_126",
+    "name": "Parkour Standard Drill 126",
+    "category": "parkour",
+    "objective": "Complete 8 clean parkour repetitions while maintaining movement and spacing.",
+    "description": "Standard parkour routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 257
+  },
+  {
+    "id": "spacing_advanced_127",
+    "name": "Spacing Advanced Drill 127",
+    "category": "spacing",
+    "objective": "Complete 9 clean spacing repetitions while maintaining movement and spacing.",
+    "description": "Advanced spacing routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 274
+  },
+  {
+    "id": "reaction_expert_128",
+    "name": "Reaction Expert Drill 128",
+    "category": "reaction",
+    "objective": "Complete 10 clean reaction repetitions while maintaining movement and spacing.",
+    "description": "Expert reaction routine with varied timing and a self-check between attempts.",
+    "duration_seconds": 291
+  }
+]

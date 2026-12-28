@@ -1,0 +1,386 @@
+[
+  {
+    "id": "duel_casual_01",
+    "name": "Duel Casual 01",
+    "category": "duel",
+    "description": "Casual duel session preset for repeatable practice."
+  },
+  {
+    "id": "combo_ranked_02",
+    "name": "Combo Ranked 02",
+    "category": "combo",
+    "description": "Ranked combo session preset for repeatable practice."
+  },
+  {
+    "id": "survival_sudden_death_03",
+    "name": "Survival Sudden Death 03",
+    "category": "survival",
+    "description": "Sudden Death survival session preset for repeatable practice."
+  },
+  {
+    "id": "tournament_marathon_04",
+    "name": "Tournament Marathon 04",
+    "category": "tournament",
+    "description": "Marathon tournament session preset for repeatable practice."
+  },
+  {
+    "id": "warmup_casual_05",
+    "name": "Warmup Casual 05",
+    "category": "warmup",
+    "description": "Casual warmup session preset for repeatable practice."
+  },
+  {
+    "id": "reaction_ranked_06",
+    "name": "Reaction Ranked 06",
+    "category": "reaction",
+    "description": "Ranked reaction session preset for repeatable practice."
+  },
+  {
+    "id": "movement_sudden_death_07",
+    "name": "Movement Sudden Death 07",
+    "category": "movement",
+    "description": "Sudden Death movement session preset for repeatable practice."
+  },
+  {
+    "id": "endurance_marathon_08",
+    "name": "Endurance Marathon 08",
+    "category": "endurance",
+    "description": "Marathon endurance session preset for repeatable practice."
+  },
+  {
+    "id": "duel_casual_09",
+    "name": "Duel Casual 09",
+    "category": "duel",
+    "description": "Casual duel session preset for repeatable practice."
+  },
+  {
+    "id": "combo_ranked_10",
+    "name": "Combo Ranked 10",
+    "category": "combo",
+    "description": "Ranked combo session preset for repeatable practice."
+  },
+  {
+    "id": "survival_sudden_death_11",
+    "name": "Survival Sudden Death 11",
+    "category": "survival",
+    "description": "Sudden Death survival session preset for repeatable practice."
+  },
+  {
+    "id": "tournament_marathon_12",
+    "name": "Tournament Marathon 12",
+    "category": "tournament",
+    "description": "Marathon tournament session preset for repeatable practice."
+  },
+  {
+    "id": "warmup_casual_13",
+    "name": "Warmup Casual 13",
+    "category": "warmup",
+    "description": "Casual warmup session preset for repeatable practice."
+  },
+  {
+    "id": "reaction_ranked_14",
+    "name": "Reaction Ranked 14",
+    "category": "reaction",
+    "description": "Ranked reaction session preset for repeatable practice."
+  },
+  {
+    "id": "movement_sudden_death_15",
+    "name": "Movement Sudden Death 15",
+    "category": "movement",
+    "description": "Sudden Death movement session preset for repeatable practice."
+  },
+  {
+    "id": "endurance_marathon_16",
+    "name": "Endurance Marathon 16",
+    "category": "endurance",
+    "description": "Marathon endurance session preset for repeatable practice."
+  },
+  {
+    "id": "duel_casual_17",
+    "name": "Duel Casual 17",
+    "category": "duel",
+    "description": "Casual duel session preset for repeatable practice."
+  },
+  {
+    "id": "combo_ranked_18",
+    "name": "Combo Ranked 18",
+    "category": "combo",
+    "description": "Ranked combo session preset for repeatable practice."
+  },
+  {
+    "id": "survival_sudden_death_19",
+    "name": "Survival Sudden Death 19",
+    "category": "survival",
+    "description": "Sudden Death survival session preset for repeatable practice."
+  },
+  {
+    "id": "tournament_marathon_20",
+    "name": "Tournament Marathon 20",
+    "category": "tournament",
+    "description": "Marathon tournament session preset for repeatable practice."
+  },
+  {
+    "id": "warmup_casual_21",
+    "name": "Warmup Casual 21",
+    "category": "warmup",
+    "description": "Casual warmup session preset for repeatable practice."
+  },
+  {
+    "id": "reaction_ranked_22",
+    "name": "Reaction Ranked 22",
+    "category": "reaction",
+    "description": "Ranked reaction session preset for repeatable practice."
+  },
+  {
+    "id": "movement_sudden_death_23",
+    "name": "Movement Sudden Death 23",
+    "category": "movement",
+    "description": "Sudden Death movement session preset for repeatable practice."
+  },
+  {
+    "id": "endurance_marathon_24",
+    "name": "Endurance Marathon 24",
+    "category": "endurance",
+    "description": "Marathon endurance session preset for repeatable practice."
+  },
+  {
+    "id": "duel_casual_25",
+    "name": "Duel Casual 25",
+    "category": "duel",
+    "description": "Casual duel session preset for repeatable practice."
+  },
+  {
+    "id": "combo_ranked_26",
+    "name": "Combo Ranked 26",
+    "category": "combo",
+    "description": "Ranked combo session preset for repeatable practice."
+  },
+  {
+    "id": "survival_sudden_death_27",
+    "name": "Survival Sudden Death 27",
+    "category": "survival",
+    "description": "Sudden Death survival session preset for repeatable practice."
+  },
+  {
+    "id": "tournament_marathon_28",
+    "name": "Tournament Marathon 28",
+    "category": "tournament",
+    "description": "Marathon tournament session preset for repeatable practice."
+  },
+  {
+    "id": "warmup_casual_29",
+    "name": "Warmup Casual 29",
+    "category": "warmup",
+    "description": "Casual warmup session preset for repeatable practice."
+  },
+  {
+    "id": "reaction_ranked_30",
+    "name": "Reaction Ranked 30",
+    "category": "reaction",
+    "description": "Ranked reaction session preset for repeatable practice."
+  },
+  {
+    "id": "movement_sudden_death_31",
+    "name": "Movement Sudden Death 31",
+    "category": "movement",
+    "description": "Sudden Death movement session preset for repeatable practice."
+  },
+  {
+    "id": "endurance_marathon_32",
+    "name": "Endurance Marathon 32",
+    "category": "endurance",
+    "description": "Marathon endurance session preset for repeatable practice."
+  },
+  {
+    "id": "duel_casual_33",
+    "name": "Duel Casual 33",
+    "category": "duel",
+    "description": "Casual duel session preset for repeatable practice."
+  },
+  {
+    "id": "combo_ranked_34",
+    "name": "Combo Ranked 34",
+    "category": "combo",
+    "description": "Ranked combo session preset for repeatable practice."
+  },
+  {
+    "id": "survival_sudden_death_35",
+    "name": "Survival Sudden Death 35",
+    "category": "survival",
+    "description": "Sudden Death survival session preset for repeatable practice."
+  },
+  {
+    "id": "tournament_marathon_36",
+    "name": "Tournament Marathon 36",
+    "category": "tournament",
+    "description": "Marathon tournament session preset for repeatable practice."
+  },
+  {
+    "id": "warmup_casual_37",
+    "name": "Warmup Casual 37",
+    "category": "warmup",
+    "description": "Casual warmup session preset for repeatable practice."
+  },
+  {
+    "id": "reaction_ranked_38",
+    "name": "Reaction Ranked 38",
+    "category": "reaction",
+    "description": "Ranked reaction session preset for repeatable practice."
+  },
+  {
+    "id": "movement_sudden_death_39",
+    "name": "Movement Sudden Death 39",
+    "category": "movement",
+    "description": "Sudden Death movement session preset for repeatable practice."
+  },
+  {
+    "id": "endurance_marathon_40",
+    "name": "Endurance Marathon 40",
+    "category": "endurance",
+    "description": "Marathon endurance session preset for repeatable practice."
+  },
+  {
+    "id": "duel_casual_41",
+    "name": "Duel Casual 41",
+    "category": "duel",
+    "description": "Casual duel session preset for repeatable practice."
+  },
+  {
+    "id": "combo_ranked_42",
+    "name": "Combo Ranked 42",
+    "category": "combo",
+    "description": "Ranked combo session preset for repeatable practice."
+  },
+  {
+    "id": "survival_sudden_death_43",
+    "name": "Survival Sudden Death 43",
+    "category": "survival",
+    "description": "Sudden Death survival session preset for repeatable practice."
+  },
+  {
+    "id": "tournament_marathon_44",
+    "name": "Tournament Marathon 44",
+    "category": "tournament",
+    "description": "Marathon tournament session preset for repeatable practice."
+  },
+  {
+    "id": "warmup_casual_45",
+    "name": "Warmup Casual 45",
+    "category": "warmup",
+    "description": "Casual warmup session preset for repeatable practice."
+  },
+  {
+    "id": "reaction_ranked_46",
+    "name": "Reaction Ranked 46",
+    "category": "reaction",
+    "description": "Ranked reaction session preset for repeatable practice."
+  },
+  {
+    "id": "movement_sudden_death_47",
+    "name": "Movement Sudden Death 47",
+    "category": "movement",
+    "description": "Sudden Death movement session preset for repeatable practice."
+  },
+  {
+    "id": "endurance_marathon_48",
+    "name": "Endurance Marathon 48",
+    "category": "endurance",
+    "description": "Marathon endurance session preset for repeatable practice."
+  },
+  {
+    "id": "duel_casual_49",
+    "name": "Duel Casual 49",
+    "category": "duel",
+    "description": "Casual duel session preset for repeatable practice."
+  },
+  {
+    "id": "combo_ranked_50",
+    "name": "Combo Ranked 50",
+    "category": "combo",
+    "description": "Ranked combo session preset for repeatable practice."
+  },
+  {
+    "id": "survival_sudden_death_51",
+    "name": "Survival Sudden Death 51",
+    "category": "survival",
+    "description": "Sudden Death survival session preset for repeatable practice."
+  },
+  {
+    "id": "tournament_marathon_52",
+    "name": "Tournament Marathon 52",
+    "category": "tournament",
+    "description": "Marathon tournament session preset for repeatable practice."
+  },
+  {
+    "id": "warmup_casual_53",
+    "name": "Warmup Casual 53",
+    "category": "warmup",
+    "description": "Casual warmup session preset for repeatable practice."
+  },
+  {
+    "id": "reaction_ranked_54",
+    "name": "Reaction Ranked 54",
+    "category": "reaction",
+    "description": "Ranked reaction session preset for repeatable practice."
+  },
+  {
+    "id": "movement_sudden_death_55",
+    "name": "Movement Sudden Death 55",
+    "category": "movement",
+    "description": "Sudden Death movement session preset for repeatable practice."
+  },
+  {
+    "id": "endurance_marathon_56",
+    "name": "Endurance Marathon 56",
+    "category": "endurance",
+    "description": "Marathon endurance session preset for repeatable practice."
+  },
+  {
+    "id": "duel_casual_57",
+    "name": "Duel Casual 57",
+    "category": "duel",
+    "description": "Casual duel session preset for repeatable practice."
+  },
+  {
+    "id": "combo_ranked_58",
+    "name": "Combo Ranked 58",
+    "category": "combo",
+    "description": "Ranked combo session preset for repeatable practice."
+  },
+  {
+    "id": "survival_sudden_death_59",
+    "name": "Survival Sudden Death 59",
+    "category": "survival",
+    "description": "Sudden Death survival session preset for repeatable practice."
+  },
+  {
+    "id": "tournament_marathon_60",
+    "name": "Tournament Marathon 60",
+    "category": "tournament",
+    "description": "Marathon tournament session preset for repeatable practice."
+  },
+  {
+    "id": "warmup_casual_61",
+    "name": "Warmup Casual 61",
+    "category": "warmup",
+    "description": "Casual warmup session preset for repeatable practice."
+  },
+  {
+    "id": "reaction_ranked_62",
+    "name": "Reaction Ranked 62",
+    "category": "reaction",
+    "description": "Ranked reaction session preset for repeatable practice."
+  },
+  {
+    "id": "movement_sudden_death_63",
+    "name": "Movement Sudden Death 63",
+    "category": "movement",
+    "description": "Sudden Death movement session preset for repeatable practice."
+  },
+  {
+    "id": "endurance_marathon_64",
+    "name": "Endurance Marathon 64",
+    "category": "endurance",
+    "description": "Marathon endurance session preset for repeatable practice."
+  }
+]
