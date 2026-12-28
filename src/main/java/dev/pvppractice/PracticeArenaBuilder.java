@@ -5,6 +5,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.storage.LevelData;
 import net.minecraft.world.level.block.state.BlockState;
 
 import java.nio.file.Files;
@@ -134,7 +135,7 @@ public final class PracticeArenaBuilder {
         }
         if (QUEUE.isEmpty()) {
             running = false;
-            activeWorld.setDefaultSpawnPos(new BlockPos(0, FLOOR_Y + 1, 0), 0.0F);
+            activeWorld.setRespawnData(LevelData.RespawnData.of(activeWorld.dimension(), new BlockPos(0, FLOOR_Y + 1, 0), 0.0F, 0.0F));
             try {
                 Files.createDirectories(marker.getParent());
                 Files.writeString(marker, "PvP Practice AI generated; " + PracticeCatalog.platforms().size() + " platforms; Minecraft 1.21.11\n");
