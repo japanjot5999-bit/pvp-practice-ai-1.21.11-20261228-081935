@@ -144,7 +144,10 @@ public final class PvPPracticeMod implements ModInitializer {
     }
 
     private static int spawnBot(CommandSourceStack source,String difficulty,String kit) {
-        ServerPlayer player=source.getPlayerOrException();
+        if (!(source.getEntity() instanceof ServerPlayer player)) {
+            source.sendFailure(Component.literal("This command can only be used by a player."));
+            return 0;
+        }
         boolean spawned=BotManager.spawn(source.getLevel(),player,difficulty,kit);
         if(spawned){
             int count=BotManager.countOwned(player.getUUID());
