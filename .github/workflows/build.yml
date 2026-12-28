@@ -19,10 +19,10 @@ jobs:
       - name: Validate project data
         run: python3 scripts/validate_project.py
       - name: Build remapped Fabric mod
-        run: gradle --no-daemon clean build
+        run: gradle --no-daemon --stacktrace clean build
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
         with:
           name: pvp-practice-ai-1.21.11
-          path: 'build/libs/*.jar'
+          path: 'build/libs/pvp-practice-ai-1.1.0.jar'
           if-no-files-found: error
