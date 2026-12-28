@@ -32,7 +32,7 @@ This ZIP is the complete **mod source project**, not a precompiled JAR. The envi
 4. Put that JAR and Fabric API in the Minecraft `mods` folder.
 5. Launch Fabric 1.21.11, create a world with the save name exactly `PvP Practice`, and enter it. The mod builds the arenas automatically.
 
-The workflow uses Java 21, Gradle 9.2.1 and Fabric Loom 1.14.0. The build runs the catalog validator before compiling.
+The workflow uses Java 21, Gradle 9.2.1 and Fabric Loom 1.14.10. The build runs the catalog validator before compiling.
 
 ## In-game commands
 
