@@ -13,6 +13,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.storage.LevelResource;
+import net.minecraft.world.level.storage.LevelData;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -35,7 +36,7 @@ public final class PvPPracticeMod implements ModInitializer {
             if (!folder.equalsIgnoreCase("PvP Practice")) return;
             Path marker = root.resolve("pvppractice.generated");
             if (Files.exists(marker)) {
-                world.setDefaultSpawnPos(new BlockPos(0, PracticeArenaBuilder.FLOOR_Y + 1, 0), 0.0F);
+                world.setRespawnData(LevelData.RespawnData.of(world.dimension(), new BlockPos(0, PracticeArenaBuilder.FLOOR_Y + 1, 0), 0.0F, 0.0F));
                 LOGGER.info("PvP Practice world already generated.");
                 return;
             }
